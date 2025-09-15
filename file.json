@@ -1,0 +1,205 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created_at": "2025-09-14T08:00:00+05:30",
+    "currency": "USD",
+    "liability_rate": 0.015,
+    "notes": "This JSON DB models the Fund Management Policy & SOPs provided. All SOPs should be enforced by application logic; this file is a sample datastore structure similar to tau2-bench style repos."
+  },
+
+  "roles": [
+    { "role_id": "role_sysadmin", "name": "System Administrator" },
+    { "role_id": "role_fundmgr", "name": "Fund Manager" },
+    { "role_id": "role_compliance", "name": "Compliance Officer" },
+    { "role_id": "role_finance", "name": "Finance Officer" },
+    { "role_id": "role_trader", "name": "Trader" }
+  ],
+
+  "users": [
+    {
+      "user_id": "user_0001",
+      "username": "alice.sys",
+      "full_name": "Alice System",
+      "role_id": "role_sysadmin",
+      "email": "alice@example.com",
+      "active": true,
+      "created_at": "2025-01-10T09:00:00Z"
+    },
+    {
+      "user_id": "user_0002",
+      "username": "bob.fund",
+      "full_name": "Bob FundManager",
+      "role_id": "role_fundmgr",
+      "email": "bob@example.com",
+      "active": true,
+      "created_at": "2025-02-05T10:15:00Z"
+    }
+  ],
+
+  "investors": [
+    {
+      "investor_id": "inv_1001",
+      "type": "company",
+      "legal_name": "Global Capital LLC",
+      "registration_number": "REG-GB-20240123",
+      "incorporation_date": "2020-06-01",
+      "country": "GB",
+      "registered_address": "1 Finance St, London",
+      "tax_id": "GB123456789",
+      "source_of_funds": "institutional",
+      "kyc_status": "approved",
+      "kyc_fields_validated": true,
+      "compliance_approval_flag": {
+        "approved": true,
+        "approved_by": "user_0003",
+        "approved_at": "2025-03-01T12:00:00Z"
+      },
+      "portfolio_id": "port_2001",
+      "active": true
+    }
+  ],
+
+  "portfolios": [
+    {
+      "portfolio_id": "port_2001",
+      "investor_id": "inv_1001",
+      "name": "Global Capital - Core",
+      "created_at": "2025-03-02T08:00:00Z",
+      "holdings": [ "hold_3001", "hold_3002" ]
+    }
+  ],
+
+  "funds": [
+    {
+      "fund_id": "fund_4001",
+      "name": "Alpha Equity Fund",
+      "type": "equity",
+      "base_currency": "USD",
+      "initial_size": 10000000,
+      "manager_id": "user_0002",
+      "status": "active",
+      "created_at": "2025-02-15T09:30:00Z",
+      "compliance_review": { "approved": true, "by": "user_0004", "at": "2025-02-14T11:00:00Z" }
+    }
+  ],
+
+  "instruments": [
+    {
+      "instrument_id": "instr_5001",
+      "fund_id": "fund_4001",
+      "ticker": "ALEX",
+      "name": "Alpha Equity Share",
+      "closing_price": 25.5,
+      "active": true,
+      "last_price_date": "2025-09-12"
+    }
+  ],
+
+  "holdings": [
+    {
+      "holding_id": "hold_3001",
+      "portfolio_id": "port_2001",
+      "fund_id": "fund_4001",
+      "instrument_id": "instr_5001",
+      "units": 1000,
+      "average_price": 20.0,
+      "created_at": "2025-03-03T09:00:00Z"
+    }
+  ],
+
+  "subscriptions": [
+    {
+      "subscription_id": "sub_6001",
+      "investor_id": "inv_1001",
+      "fund_id": "fund_4001",
+      "amount": 250000,
+      "payment_details": { "method": "wire", "tx_ref": "wire-7890" },
+      "status": "approved",
+      "compliance_approval": { "approved": true, "by": "user_0004", "at": "2025-03-05T10:00:00Z" },
+      "created_at": "2025-03-05T09:50:00Z"
+    }
+  ],
+
+  "commitments": [
+    {
+      "commitment_id": "com_7001",
+      "investor_id": "inv_1001",
+      "fund_id": "fund_4001",
+      "amount": 500000,
+      "due_date": "2025-06-30",
+      "status": "pending",
+      "issued_by": "user_0002",
+      "created_at": "2025-03-06T12:00:00Z"
+    }
+  ],
+
+  "redemptions": [
+    {
+      "redemption_id": "red_8001",
+      "investor_id": "inv_1001",
+      "fund_id": "fund_4001",
+      "units": 200,
+      "requested_at": "2025-09-01T10:00:00Z",
+      "status": "processed",
+      "fees": { "redemption_fee_pct": 0.01, "fee_amount": 500 },
+      "processed_by": "user_0005",
+      "processed_at": "2025-09-05T15:00:00Z"
+    }
+  ],
+
+  "trades": [
+    {
+      "trade_id": "trade_9001",
+      "fund_id": "fund_4001",
+      "instrument_id": "instr_5001",
+      "trader_id": "user_0006",
+      "quantity": 500,
+      "price": 25.0,
+      "timestamp": "2025-09-12T14:30:00Z",
+      "counterparty": "BrokerXYZ",
+      "status": "executed"
+    }
+  ],
+
+  "documents": [
+    {
+      "doc_id": "doc_10001",
+      "uploaded_by": "user_0002",
+      "type": "KYC",
+      "file_name": "global_capital_kyc.pdf",
+      "size_bytes": 245000,
+      "confidentiality": "high",
+      "status": "available",
+      "created_at": "2025-03-01T11:30:00Z"
+    }
+  ],
+
+  "approvals": [
+    {
+      "approval_id": "app_11001",
+      "entity_type": "investor_onboarding",
+      "entity_id": "inv_1001",
+      "approved_by": "user_0004",
+      "role": "Compliance Officer",
+      "approval_code": "APP-COMP-0001",
+      "approved_at": "2025-03-01T12:00:00Z"
+    }
+  ],
+
+  "audit_trail": [
+    {
+      "audit_id": "audit_12001",
+      "actor_user_id": "user_0002",
+      "action": "create_fund",
+      "target_id": "fund_4001",
+      "timestamp": "2025-02-15T09:31:00Z",
+      "details": "Fund created after compliance approval"
+    }
+  ],
+
+  "settings": {
+    "nav_threshold_notify_pct": 0.05,
+    "nav_liability_rule": "liabilities = liability_rate * closing_price_per_instrument",
+    "redemption_fee_pct": 0.01
+  }
+}

@@ -1,0 +1,7 @@
+[
+  { "role_id": "role_sysadmin", "name": "System Administrator" },
+  { "role_id": "role_fundmgr", "name": "Fund Manager" },
+  { "role_id": "role_compliance", "name": "Compliance Officer" },
+  { "role_id": "role_finance", "name": "Finance Officer" },
+  { "role_id": "role_trader", "name": "Trader" }
+]

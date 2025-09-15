@@ -1,0 +1,4002 @@
+[
+  {
+    "portfolio_id": "port_2000",
+    "investor_id": "inv_1001",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2883955.66
+  },
+  {
+    "portfolio_id": "port_2001",
+    "investor_id": "inv_1002",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4998140.95
+  },
+  {
+    "portfolio_id": "port_2002",
+    "investor_id": "inv_1003",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3298913.47
+  },
+  {
+    "portfolio_id": "port_2003",
+    "investor_id": "inv_1004",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3270016.97
+  },
+  {
+    "portfolio_id": "port_2004",
+    "investor_id": "inv_1005",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3473656.01
+  },
+  {
+    "portfolio_id": "port_2005",
+    "investor_id": "inv_1006",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 87847.76
+  },
+  {
+    "portfolio_id": "port_2006",
+    "investor_id": "inv_1007",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2836737.61
+  },
+  {
+    "portfolio_id": "port_2007",
+    "investor_id": "inv_1008",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1385327.87
+  },
+  {
+    "portfolio_id": "port_2008",
+    "investor_id": "inv_1009",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 480993.63
+  },
+  {
+    "portfolio_id": "port_2009",
+    "investor_id": "inv_1010",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2516426.09
+  },
+  {
+    "portfolio_id": "port_2010",
+    "investor_id": "inv_1011",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3719879.31
+  },
+  {
+    "portfolio_id": "port_2011",
+    "investor_id": "inv_1012",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1982820.2
+  },
+  {
+    "portfolio_id": "port_2012",
+    "investor_id": "inv_1013",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4587012.47
+  },
+  {
+    "portfolio_id": "port_2013",
+    "investor_id": "inv_1014",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3301526.84
+  },
+  {
+    "portfolio_id": "port_2014",
+    "investor_id": "inv_1015",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4547720.17
+  },
+  {
+    "portfolio_id": "port_2015",
+    "investor_id": "inv_1016",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1906384.83
+  },
+  {
+    "portfolio_id": "port_2016",
+    "investor_id": "inv_1017",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2804643.47
+  },
+  {
+    "portfolio_id": "port_2017",
+    "investor_id": "inv_1018",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2341488.72
+  },
+  {
+    "portfolio_id": "port_2018",
+    "investor_id": "inv_1019",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1150035.82
+  },
+  {
+    "portfolio_id": "port_2019",
+    "investor_id": "inv_1020",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3667073.27
+  },
+  {
+    "portfolio_id": "port_2020",
+    "investor_id": "inv_1021",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3894420.75
+  },
+  {
+    "portfolio_id": "port_2021",
+    "investor_id": "inv_1022",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2188293.78
+  },
+  {
+    "portfolio_id": "port_2022",
+    "investor_id": "inv_1023",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3961760.96
+  },
+  {
+    "portfolio_id": "port_2023",
+    "investor_id": "inv_1024",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4270885.82
+  },
+  {
+    "portfolio_id": "port_2024",
+    "investor_id": "inv_1025",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1953573.14
+  },
+  {
+    "portfolio_id": "port_2025",
+    "investor_id": "inv_1026",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3429276.14
+  },
+  {
+    "portfolio_id": "port_2026",
+    "investor_id": "inv_1027",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 643080.28
+  },
+  {
+    "portfolio_id": "port_2027",
+    "investor_id": "inv_1028",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4793633.02
+  },
+  {
+    "portfolio_id": "port_2028",
+    "investor_id": "inv_1029",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3402787.75
+  },
+  {
+    "portfolio_id": "port_2029",
+    "investor_id": "inv_1030",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1920089.32
+  },
+  {
+    "portfolio_id": "port_2030",
+    "investor_id": "inv_1031",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2826956.83
+  },
+  {
+    "portfolio_id": "port_2031",
+    "investor_id": "inv_1032",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2093519.92
+  },
+  {
+    "portfolio_id": "port_2032",
+    "investor_id": "inv_1033",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3618116.9
+  },
+  {
+    "portfolio_id": "port_2033",
+    "investor_id": "inv_1034",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3188522.96
+  },
+  {
+    "portfolio_id": "port_2034",
+    "investor_id": "inv_1035",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 101956.6
+  },
+  {
+    "portfolio_id": "port_2035",
+    "investor_id": "inv_1036",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4002383.0
+  },
+  {
+    "portfolio_id": "port_2036",
+    "investor_id": "inv_1037",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4581322.56
+  },
+  {
+    "portfolio_id": "port_2037",
+    "investor_id": "inv_1038",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2367730.38
+  },
+  {
+    "portfolio_id": "port_2038",
+    "investor_id": "inv_1039",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3707525.47
+  },
+  {
+    "portfolio_id": "port_2039",
+    "investor_id": "inv_1040",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4484170.56
+  },
+  {
+    "portfolio_id": "port_2040",
+    "investor_id": "inv_1041",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4272698.82
+  },
+  {
+    "portfolio_id": "port_2041",
+    "investor_id": "inv_1042",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1308982.77
+  },
+  {
+    "portfolio_id": "port_2042",
+    "investor_id": "inv_1043",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4224662.19
+  },
+  {
+    "portfolio_id": "port_2043",
+    "investor_id": "inv_1044",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4159092.94
+  },
+  {
+    "portfolio_id": "port_2044",
+    "investor_id": "inv_1045",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3440735.76
+  },
+  {
+    "portfolio_id": "port_2045",
+    "investor_id": "inv_1046",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4924436.02
+  },
+  {
+    "portfolio_id": "port_2046",
+    "investor_id": "inv_1047",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3354926.48
+  },
+  {
+    "portfolio_id": "port_2047",
+    "investor_id": "inv_1048",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1190347.47
+  },
+  {
+    "portfolio_id": "port_2048",
+    "investor_id": "inv_1049",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2340396.96
+  },
+  {
+    "portfolio_id": "port_2049",
+    "investor_id": "inv_1050",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3552552.54
+  },
+  {
+    "portfolio_id": "port_2050",
+    "investor_id": "inv_1051",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3092658.99
+  },
+  {
+    "portfolio_id": "port_2051",
+    "investor_id": "inv_1052",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2265430.57
+  },
+  {
+    "portfolio_id": "port_2052",
+    "investor_id": "inv_1053",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 879223.68
+  },
+  {
+    "portfolio_id": "port_2053",
+    "investor_id": "inv_1054",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2357935.52
+  },
+  {
+    "portfolio_id": "port_2054",
+    "investor_id": "inv_1055",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4107325.34
+  },
+  {
+    "portfolio_id": "port_2055",
+    "investor_id": "inv_1056",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1964718.65
+  },
+  {
+    "portfolio_id": "port_2056",
+    "investor_id": "inv_1057",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3644928.0
+  },
+  {
+    "portfolio_id": "port_2057",
+    "investor_id": "inv_1058",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2581844.81
+  },
+  {
+    "portfolio_id": "port_2058",
+    "investor_id": "inv_1059",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1951679.65
+  },
+  {
+    "portfolio_id": "port_2059",
+    "investor_id": "inv_1060",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3792416.76
+  },
+  {
+    "portfolio_id": "port_2060",
+    "investor_id": "inv_1061",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2575027.09
+  },
+  {
+    "portfolio_id": "port_2061",
+    "investor_id": "inv_1062",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4975284.47
+  },
+  {
+    "portfolio_id": "port_2062",
+    "investor_id": "inv_1063",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1860054.87
+  },
+  {
+    "portfolio_id": "port_2063",
+    "investor_id": "inv_1064",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3830235.32
+  },
+  {
+    "portfolio_id": "port_2064",
+    "investor_id": "inv_1065",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3287195.3
+  },
+  {
+    "portfolio_id": "port_2065",
+    "investor_id": "inv_1066",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4861433.25
+  },
+  {
+    "portfolio_id": "port_2066",
+    "investor_id": "inv_1067",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1885938.45
+  },
+  {
+    "portfolio_id": "port_2067",
+    "investor_id": "inv_1068",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2591282.45
+  },
+  {
+    "portfolio_id": "port_2068",
+    "investor_id": "inv_1069",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 233810.45
+  },
+  {
+    "portfolio_id": "port_2069",
+    "investor_id": "inv_1070",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4093390.74
+  },
+  {
+    "portfolio_id": "port_2070",
+    "investor_id": "inv_1071",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4248269.21
+  },
+  {
+    "portfolio_id": "port_2071",
+    "investor_id": "inv_1072",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1347483.45
+  },
+  {
+    "portfolio_id": "port_2072",
+    "investor_id": "inv_1073",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1220290.83
+  },
+  {
+    "portfolio_id": "port_2073",
+    "investor_id": "inv_1074",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2611215.87
+  },
+  {
+    "portfolio_id": "port_2074",
+    "investor_id": "inv_1075",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2119514.73
+  },
+  {
+    "portfolio_id": "port_2075",
+    "investor_id": "inv_1076",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1495939.32
+  },
+  {
+    "portfolio_id": "port_2076",
+    "investor_id": "inv_1077",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4190918.24
+  },
+  {
+    "portfolio_id": "port_2077",
+    "investor_id": "inv_1078",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1336138.04
+  },
+  {
+    "portfolio_id": "port_2078",
+    "investor_id": "inv_1079",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3963579.16
+  },
+  {
+    "portfolio_id": "port_2079",
+    "investor_id": "inv_1080",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4045119.97
+  },
+  {
+    "portfolio_id": "port_2080",
+    "investor_id": "inv_1081",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 129426.26
+  },
+  {
+    "portfolio_id": "port_2081",
+    "investor_id": "inv_1082",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4123213.5
+  },
+  {
+    "portfolio_id": "port_2082",
+    "investor_id": "inv_1083",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 800876.5
+  },
+  {
+    "portfolio_id": "port_2083",
+    "investor_id": "inv_1084",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4158433.48
+  },
+  {
+    "portfolio_id": "port_2084",
+    "investor_id": "inv_1085",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3409064.67
+  },
+  {
+    "portfolio_id": "port_2085",
+    "investor_id": "inv_1086",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4315719.18
+  },
+  {
+    "portfolio_id": "port_2086",
+    "investor_id": "inv_1087",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4854833.16
+  },
+  {
+    "portfolio_id": "port_2087",
+    "investor_id": "inv_1088",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 59399.67
+  },
+  {
+    "portfolio_id": "port_2088",
+    "investor_id": "inv_1089",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4656374.2
+  },
+  {
+    "portfolio_id": "port_2089",
+    "investor_id": "inv_1090",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 406443.12
+  },
+  {
+    "portfolio_id": "port_2090",
+    "investor_id": "inv_1091",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2815206.49
+  },
+  {
+    "portfolio_id": "port_2091",
+    "investor_id": "inv_1092",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2008140.4
+  },
+  {
+    "portfolio_id": "port_2092",
+    "investor_id": "inv_1093",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3037607.19
+  },
+  {
+    "portfolio_id": "port_2093",
+    "investor_id": "inv_1094",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4859422.78
+  },
+  {
+    "portfolio_id": "port_2094",
+    "investor_id": "inv_1095",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2883272.75
+  },
+  {
+    "portfolio_id": "port_2095",
+    "investor_id": "inv_1096",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 36540.91
+  },
+  {
+    "portfolio_id": "port_2096",
+    "investor_id": "inv_1097",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2746039.68
+  },
+  {
+    "portfolio_id": "port_2097",
+    "investor_id": "inv_1098",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1481446.76
+  },
+  {
+    "portfolio_id": "port_2098",
+    "investor_id": "inv_1099",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 976871.57
+  },
+  {
+    "portfolio_id": "port_2099",
+    "investor_id": "inv_1100",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 954581.25
+  },
+  {
+    "portfolio_id": "port_2100",
+    "investor_id": "inv_1101",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 970714.81
+  },
+  {
+    "portfolio_id": "port_2101",
+    "investor_id": "inv_1102",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 578896.22
+  },
+  {
+    "portfolio_id": "port_2102",
+    "investor_id": "inv_1103",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2395146.14
+  },
+  {
+    "portfolio_id": "port_2103",
+    "investor_id": "inv_1104",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 867790.94
+  },
+  {
+    "portfolio_id": "port_2104",
+    "investor_id": "inv_1105",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2488011.22
+  },
+  {
+    "portfolio_id": "port_2105",
+    "investor_id": "inv_1106",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1918768.19
+  },
+  {
+    "portfolio_id": "port_2106",
+    "investor_id": "inv_1107",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3349202.48
+  },
+  {
+    "portfolio_id": "port_2107",
+    "investor_id": "inv_1108",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2712572.87
+  },
+  {
+    "portfolio_id": "port_2108",
+    "investor_id": "inv_1109",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1469501.81
+  },
+  {
+    "portfolio_id": "port_2109",
+    "investor_id": "inv_1110",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 587066.39
+  },
+  {
+    "portfolio_id": "port_2110",
+    "investor_id": "inv_1111",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3384996.42
+  },
+  {
+    "portfolio_id": "port_2111",
+    "investor_id": "inv_1112",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 959555.19
+  },
+  {
+    "portfolio_id": "port_2112",
+    "investor_id": "inv_1113",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1832276.62
+  },
+  {
+    "portfolio_id": "port_2113",
+    "investor_id": "inv_1114",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3161455.41
+  },
+  {
+    "portfolio_id": "port_2114",
+    "investor_id": "inv_1115",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 563014.03
+  },
+  {
+    "portfolio_id": "port_2115",
+    "investor_id": "inv_1116",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2643287.14
+  },
+  {
+    "portfolio_id": "port_2116",
+    "investor_id": "inv_1117",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 372498.14
+  },
+  {
+    "portfolio_id": "port_2117",
+    "investor_id": "inv_1118",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2363435.88
+  },
+  {
+    "portfolio_id": "port_2118",
+    "investor_id": "inv_1119",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3383782.41
+  },
+  {
+    "portfolio_id": "port_2119",
+    "investor_id": "inv_1120",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2726746.9
+  },
+  {
+    "portfolio_id": "port_2120",
+    "investor_id": "inv_1121",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2238602.17
+  },
+  {
+    "portfolio_id": "port_2121",
+    "investor_id": "inv_1122",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1450012.4
+  },
+  {
+    "portfolio_id": "port_2122",
+    "investor_id": "inv_1123",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3199132.87
+  },
+  {
+    "portfolio_id": "port_2123",
+    "investor_id": "inv_1124",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2942084.19
+  },
+  {
+    "portfolio_id": "port_2124",
+    "investor_id": "inv_1125",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1860564.12
+  },
+  {
+    "portfolio_id": "port_2125",
+    "investor_id": "inv_1126",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1697852.11
+  },
+  {
+    "portfolio_id": "port_2126",
+    "investor_id": "inv_1127",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4834193.3
+  },
+  {
+    "portfolio_id": "port_2127",
+    "investor_id": "inv_1128",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1336251.55
+  },
+  {
+    "portfolio_id": "port_2128",
+    "investor_id": "inv_1129",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2082595.89
+  },
+  {
+    "portfolio_id": "port_2129",
+    "investor_id": "inv_1130",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2945732.24
+  },
+  {
+    "portfolio_id": "port_2130",
+    "investor_id": "inv_1131",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4797387.02
+  },
+  {
+    "portfolio_id": "port_2131",
+    "investor_id": "inv_1132",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3785690.55
+  },
+  {
+    "portfolio_id": "port_2132",
+    "investor_id": "inv_1133",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3798165.87
+  },
+  {
+    "portfolio_id": "port_2133",
+    "investor_id": "inv_1134",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3442842.63
+  },
+  {
+    "portfolio_id": "port_2134",
+    "investor_id": "inv_1135",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2414821.97
+  },
+  {
+    "portfolio_id": "port_2135",
+    "investor_id": "inv_1136",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2685402.77
+  },
+  {
+    "portfolio_id": "port_2136",
+    "investor_id": "inv_1137",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1299106.68
+  },
+  {
+    "portfolio_id": "port_2137",
+    "investor_id": "inv_1138",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3988622.37
+  },
+  {
+    "portfolio_id": "port_2138",
+    "investor_id": "inv_1139",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1134680.69
+  },
+  {
+    "portfolio_id": "port_2139",
+    "investor_id": "inv_1140",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3721780.94
+  },
+  {
+    "portfolio_id": "port_2140",
+    "investor_id": "inv_1141",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1375839.02
+  },
+  {
+    "portfolio_id": "port_2141",
+    "investor_id": "inv_1142",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2479006.65
+  },
+  {
+    "portfolio_id": "port_2142",
+    "investor_id": "inv_1143",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4010380.72
+  },
+  {
+    "portfolio_id": "port_2143",
+    "investor_id": "inv_1144",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2504330.64
+  },
+  {
+    "portfolio_id": "port_2144",
+    "investor_id": "inv_1145",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1218292.25
+  },
+  {
+    "portfolio_id": "port_2145",
+    "investor_id": "inv_1146",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1476842.39
+  },
+  {
+    "portfolio_id": "port_2146",
+    "investor_id": "inv_1147",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4814368.63
+  },
+  {
+    "portfolio_id": "port_2147",
+    "investor_id": "inv_1148",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 598666.14
+  },
+  {
+    "portfolio_id": "port_2148",
+    "investor_id": "inv_1149",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1713406.1
+  },
+  {
+    "portfolio_id": "port_2149",
+    "investor_id": "inv_1150",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2778627.49
+  },
+  {
+    "portfolio_id": "port_2150",
+    "investor_id": "inv_1151",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1379864.98
+  },
+  {
+    "portfolio_id": "port_2151",
+    "investor_id": "inv_1152",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3622140.42
+  },
+  {
+    "portfolio_id": "port_2152",
+    "investor_id": "inv_1153",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4551386.54
+  },
+  {
+    "portfolio_id": "port_2153",
+    "investor_id": "inv_1154",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4495609.6
+  },
+  {
+    "portfolio_id": "port_2154",
+    "investor_id": "inv_1155",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3110006.1
+  },
+  {
+    "portfolio_id": "port_2155",
+    "investor_id": "inv_1156",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4033366.5
+  },
+  {
+    "portfolio_id": "port_2156",
+    "investor_id": "inv_1157",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4338004.2
+  },
+  {
+    "portfolio_id": "port_2157",
+    "investor_id": "inv_1158",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2177079.0
+  },
+  {
+    "portfolio_id": "port_2158",
+    "investor_id": "inv_1159",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2180623.2
+  },
+  {
+    "portfolio_id": "port_2159",
+    "investor_id": "inv_1160",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4612849.83
+  },
+  {
+    "portfolio_id": "port_2160",
+    "investor_id": "inv_1161",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2616770.45
+  },
+  {
+    "portfolio_id": "port_2161",
+    "investor_id": "inv_1162",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4635248.09
+  },
+  {
+    "portfolio_id": "port_2162",
+    "investor_id": "inv_1163",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4084463.61
+  },
+  {
+    "portfolio_id": "port_2163",
+    "investor_id": "inv_1164",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2988506.38
+  },
+  {
+    "portfolio_id": "port_2164",
+    "investor_id": "inv_1165",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2965156.01
+  },
+  {
+    "portfolio_id": "port_2165",
+    "investor_id": "inv_1166",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3720286.08
+  },
+  {
+    "portfolio_id": "port_2166",
+    "investor_id": "inv_1167",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3977447.54
+  },
+  {
+    "portfolio_id": "port_2167",
+    "investor_id": "inv_1168",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4881254.72
+  },
+  {
+    "portfolio_id": "port_2168",
+    "investor_id": "inv_1169",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2161724.51
+  },
+  {
+    "portfolio_id": "port_2169",
+    "investor_id": "inv_1170",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 156317.68
+  },
+  {
+    "portfolio_id": "port_2170",
+    "investor_id": "inv_1171",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 497390.86
+  },
+  {
+    "portfolio_id": "port_2171",
+    "investor_id": "inv_1172",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1053653.82
+  },
+  {
+    "portfolio_id": "port_2172",
+    "investor_id": "inv_1173",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2953430.53
+  },
+  {
+    "portfolio_id": "port_2173",
+    "investor_id": "inv_1174",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3977024.72
+  },
+  {
+    "portfolio_id": "port_2174",
+    "investor_id": "inv_1175",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3428327.26
+  },
+  {
+    "portfolio_id": "port_2175",
+    "investor_id": "inv_1176",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2538201.57
+  },
+  {
+    "portfolio_id": "port_2176",
+    "investor_id": "inv_1177",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2753600.24
+  },
+  {
+    "portfolio_id": "port_2177",
+    "investor_id": "inv_1178",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 602458.42
+  },
+  {
+    "portfolio_id": "port_2178",
+    "investor_id": "inv_1179",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3673036.68
+  },
+  {
+    "portfolio_id": "port_2179",
+    "investor_id": "inv_1180",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1645579.13
+  },
+  {
+    "portfolio_id": "port_2180",
+    "investor_id": "inv_1181",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 478563.21
+  },
+  {
+    "portfolio_id": "port_2181",
+    "investor_id": "inv_1182",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1860330.92
+  },
+  {
+    "portfolio_id": "port_2182",
+    "investor_id": "inv_1183",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2433396.75
+  },
+  {
+    "portfolio_id": "port_2183",
+    "investor_id": "inv_1184",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4446731.94
+  },
+  {
+    "portfolio_id": "port_2184",
+    "investor_id": "inv_1185",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4498755.72
+  },
+  {
+    "portfolio_id": "port_2185",
+    "investor_id": "inv_1186",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1078985.86
+  },
+  {
+    "portfolio_id": "port_2186",
+    "investor_id": "inv_1187",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1407255.02
+  },
+  {
+    "portfolio_id": "port_2187",
+    "investor_id": "inv_1188",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1033249.29
+  },
+  {
+    "portfolio_id": "port_2188",
+    "investor_id": "inv_1189",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1777889.23
+  },
+  {
+    "portfolio_id": "port_2189",
+    "investor_id": "inv_1190",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3811591.96
+  },
+  {
+    "portfolio_id": "port_2190",
+    "investor_id": "inv_1191",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4516359.17
+  },
+  {
+    "portfolio_id": "port_2191",
+    "investor_id": "inv_1192",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2843435.53
+  },
+  {
+    "portfolio_id": "port_2192",
+    "investor_id": "inv_1193",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3937359.64
+  },
+  {
+    "portfolio_id": "port_2193",
+    "investor_id": "inv_1194",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 94497.37
+  },
+  {
+    "portfolio_id": "port_2194",
+    "investor_id": "inv_1195",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2884386.02
+  },
+  {
+    "portfolio_id": "port_2195",
+    "investor_id": "inv_1196",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4120381.36
+  },
+  {
+    "portfolio_id": "port_2196",
+    "investor_id": "inv_1197",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 48585.48
+  },
+  {
+    "portfolio_id": "port_2197",
+    "investor_id": "inv_1198",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2849535.67
+  },
+  {
+    "portfolio_id": "port_2198",
+    "investor_id": "inv_1199",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1558550.14
+  },
+  {
+    "portfolio_id": "port_2199",
+    "investor_id": "inv_1200",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4575836.14
+  },
+  {
+    "portfolio_id": "port_2200",
+    "investor_id": "inv_1201",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 435344.03
+  },
+  {
+    "portfolio_id": "port_2201",
+    "investor_id": "inv_1202",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3247219.19
+  },
+  {
+    "portfolio_id": "port_2202",
+    "investor_id": "inv_1203",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4064436.41
+  },
+  {
+    "portfolio_id": "port_2203",
+    "investor_id": "inv_1204",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3915362.47
+  },
+  {
+    "portfolio_id": "port_2204",
+    "investor_id": "inv_1205",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4991148.69
+  },
+  {
+    "portfolio_id": "port_2205",
+    "investor_id": "inv_1206",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2467814.97
+  },
+  {
+    "portfolio_id": "port_2206",
+    "investor_id": "inv_1207",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2514469.47
+  },
+  {
+    "portfolio_id": "port_2207",
+    "investor_id": "inv_1208",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1288215.55
+  },
+  {
+    "portfolio_id": "port_2208",
+    "investor_id": "inv_1209",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 420149.62
+  },
+  {
+    "portfolio_id": "port_2209",
+    "investor_id": "inv_1210",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1934430.81
+  },
+  {
+    "portfolio_id": "port_2210",
+    "investor_id": "inv_1211",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 327350.49
+  },
+  {
+    "portfolio_id": "port_2211",
+    "investor_id": "inv_1212",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 996388.0
+  },
+  {
+    "portfolio_id": "port_2212",
+    "investor_id": "inv_1213",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2729776.84
+  },
+  {
+    "portfolio_id": "port_2213",
+    "investor_id": "inv_1214",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3730126.5
+  },
+  {
+    "portfolio_id": "port_2214",
+    "investor_id": "inv_1215",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 107765.65
+  },
+  {
+    "portfolio_id": "port_2215",
+    "investor_id": "inv_1216",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1171353.05
+  },
+  {
+    "portfolio_id": "port_2216",
+    "investor_id": "inv_1217",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1740566.45
+  },
+  {
+    "portfolio_id": "port_2217",
+    "investor_id": "inv_1218",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3990940.78
+  },
+  {
+    "portfolio_id": "port_2218",
+    "investor_id": "inv_1219",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 819293.07
+  },
+  {
+    "portfolio_id": "port_2219",
+    "investor_id": "inv_1220",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3579454.02
+  },
+  {
+    "portfolio_id": "port_2220",
+    "investor_id": "inv_1221",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1587099.68
+  },
+  {
+    "portfolio_id": "port_2221",
+    "investor_id": "inv_1222",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3835117.6
+  },
+  {
+    "portfolio_id": "port_2222",
+    "investor_id": "inv_1223",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2908151.99
+  },
+  {
+    "portfolio_id": "port_2223",
+    "investor_id": "inv_1224",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 209365.75
+  },
+  {
+    "portfolio_id": "port_2224",
+    "investor_id": "inv_1225",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3815770.63
+  },
+  {
+    "portfolio_id": "port_2225",
+    "investor_id": "inv_1226",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 587908.39
+  },
+  {
+    "portfolio_id": "port_2226",
+    "investor_id": "inv_1227",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4467515.13
+  },
+  {
+    "portfolio_id": "port_2227",
+    "investor_id": "inv_1228",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3459271.81
+  },
+  {
+    "portfolio_id": "port_2228",
+    "investor_id": "inv_1229",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2801160.12
+  },
+  {
+    "portfolio_id": "port_2229",
+    "investor_id": "inv_1230",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3972247.36
+  },
+  {
+    "portfolio_id": "port_2230",
+    "investor_id": "inv_1231",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2075903.82
+  },
+  {
+    "portfolio_id": "port_2231",
+    "investor_id": "inv_1232",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 985951.18
+  },
+  {
+    "portfolio_id": "port_2232",
+    "investor_id": "inv_1233",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1548963.45
+  },
+  {
+    "portfolio_id": "port_2233",
+    "investor_id": "inv_1234",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4980773.75
+  },
+  {
+    "portfolio_id": "port_2234",
+    "investor_id": "inv_1235",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4166896.58
+  },
+  {
+    "portfolio_id": "port_2235",
+    "investor_id": "inv_1236",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 229451.74
+  },
+  {
+    "portfolio_id": "port_2236",
+    "investor_id": "inv_1237",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2959058.55
+  },
+  {
+    "portfolio_id": "port_2237",
+    "investor_id": "inv_1238",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3402659.4
+  },
+  {
+    "portfolio_id": "port_2238",
+    "investor_id": "inv_1239",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3325930.17
+  },
+  {
+    "portfolio_id": "port_2239",
+    "investor_id": "inv_1240",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 751927.62
+  },
+  {
+    "portfolio_id": "port_2240",
+    "investor_id": "inv_1241",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1693174.63
+  },
+  {
+    "portfolio_id": "port_2241",
+    "investor_id": "inv_1242",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2788008.93
+  },
+  {
+    "portfolio_id": "port_2242",
+    "investor_id": "inv_1243",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4623867.44
+  },
+  {
+    "portfolio_id": "port_2243",
+    "investor_id": "inv_1244",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2264087.7
+  },
+  {
+    "portfolio_id": "port_2244",
+    "investor_id": "inv_1245",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2822177.2
+  },
+  {
+    "portfolio_id": "port_2245",
+    "investor_id": "inv_1246",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1495185.97
+  },
+  {
+    "portfolio_id": "port_2246",
+    "investor_id": "inv_1247",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2276189.47
+  },
+  {
+    "portfolio_id": "port_2247",
+    "investor_id": "inv_1248",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2523365.55
+  },
+  {
+    "portfolio_id": "port_2248",
+    "investor_id": "inv_1249",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 685812.03
+  },
+  {
+    "portfolio_id": "port_2249",
+    "investor_id": "inv_1250",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1263345.55
+  },
+  {
+    "portfolio_id": "port_2250",
+    "investor_id": "inv_1251",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4390143.68
+  },
+  {
+    "portfolio_id": "port_2251",
+    "investor_id": "inv_1252",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3517849.25
+  },
+  {
+    "portfolio_id": "port_2252",
+    "investor_id": "inv_1253",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4878064.93
+  },
+  {
+    "portfolio_id": "port_2253",
+    "investor_id": "inv_1254",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 505542.79
+  },
+  {
+    "portfolio_id": "port_2254",
+    "investor_id": "inv_1255",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3331137.18
+  },
+  {
+    "portfolio_id": "port_2255",
+    "investor_id": "inv_1256",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2890717.1
+  },
+  {
+    "portfolio_id": "port_2256",
+    "investor_id": "inv_1257",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4427742.54
+  },
+  {
+    "portfolio_id": "port_2257",
+    "investor_id": "inv_1258",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 75271.36
+  },
+  {
+    "portfolio_id": "port_2258",
+    "investor_id": "inv_1259",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2489195.83
+  },
+  {
+    "portfolio_id": "port_2259",
+    "investor_id": "inv_1260",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4919528.1
+  },
+  {
+    "portfolio_id": "port_2260",
+    "investor_id": "inv_1261",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 625661.82
+  },
+  {
+    "portfolio_id": "port_2261",
+    "investor_id": "inv_1262",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2518498.68
+  },
+  {
+    "portfolio_id": "port_2262",
+    "investor_id": "inv_1263",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3550154.97
+  },
+  {
+    "portfolio_id": "port_2263",
+    "investor_id": "inv_1264",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1869381.07
+  },
+  {
+    "portfolio_id": "port_2264",
+    "investor_id": "inv_1265",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1580074.51
+  },
+  {
+    "portfolio_id": "port_2265",
+    "investor_id": "inv_1266",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4958741.21
+  },
+  {
+    "portfolio_id": "port_2266",
+    "investor_id": "inv_1267",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2170262.54
+  },
+  {
+    "portfolio_id": "port_2267",
+    "investor_id": "inv_1268",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1102497.11
+  },
+  {
+    "portfolio_id": "port_2268",
+    "investor_id": "inv_1269",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2342163.15
+  },
+  {
+    "portfolio_id": "port_2269",
+    "investor_id": "inv_1270",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4122372.49
+  },
+  {
+    "portfolio_id": "port_2270",
+    "investor_id": "inv_1271",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 99600.12
+  },
+  {
+    "portfolio_id": "port_2271",
+    "investor_id": "inv_1272",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1659723.6
+  },
+  {
+    "portfolio_id": "port_2272",
+    "investor_id": "inv_1273",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4077715.77
+  },
+  {
+    "portfolio_id": "port_2273",
+    "investor_id": "inv_1274",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2718890.65
+  },
+  {
+    "portfolio_id": "port_2274",
+    "investor_id": "inv_1275",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1820779.69
+  },
+  {
+    "portfolio_id": "port_2275",
+    "investor_id": "inv_1276",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2660658.12
+  },
+  {
+    "portfolio_id": "port_2276",
+    "investor_id": "inv_1277",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3862180.48
+  },
+  {
+    "portfolio_id": "port_2277",
+    "investor_id": "inv_1278",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2873380.73
+  },
+  {
+    "portfolio_id": "port_2278",
+    "investor_id": "inv_1279",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4843754.84
+  },
+  {
+    "portfolio_id": "port_2279",
+    "investor_id": "inv_1280",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2119825.69
+  },
+  {
+    "portfolio_id": "port_2280",
+    "investor_id": "inv_1281",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1801494.0
+  },
+  {
+    "portfolio_id": "port_2281",
+    "investor_id": "inv_1282",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3738986.46
+  },
+  {
+    "portfolio_id": "port_2282",
+    "investor_id": "inv_1283",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 868921.23
+  },
+  {
+    "portfolio_id": "port_2283",
+    "investor_id": "inv_1284",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3045034.05
+  },
+  {
+    "portfolio_id": "port_2284",
+    "investor_id": "inv_1285",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4879730.97
+  },
+  {
+    "portfolio_id": "port_2285",
+    "investor_id": "inv_1286",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 992204.91
+  },
+  {
+    "portfolio_id": "port_2286",
+    "investor_id": "inv_1287",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2981683.97
+  },
+  {
+    "portfolio_id": "port_2287",
+    "investor_id": "inv_1288",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3560349.59
+  },
+  {
+    "portfolio_id": "port_2288",
+    "investor_id": "inv_1289",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4172311.5
+  },
+  {
+    "portfolio_id": "port_2289",
+    "investor_id": "inv_1290",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1763937.54
+  },
+  {
+    "portfolio_id": "port_2290",
+    "investor_id": "inv_1291",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2627732.16
+  },
+  {
+    "portfolio_id": "port_2291",
+    "investor_id": "inv_1292",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 986287.87
+  },
+  {
+    "portfolio_id": "port_2292",
+    "investor_id": "inv_1293",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2756531.16
+  },
+  {
+    "portfolio_id": "port_2293",
+    "investor_id": "inv_1294",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3242567.7
+  },
+  {
+    "portfolio_id": "port_2294",
+    "investor_id": "inv_1295",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4904551.4
+  },
+  {
+    "portfolio_id": "port_2295",
+    "investor_id": "inv_1296",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1945251.24
+  },
+  {
+    "portfolio_id": "port_2296",
+    "investor_id": "inv_1297",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4996038.84
+  },
+  {
+    "portfolio_id": "port_2297",
+    "investor_id": "inv_1298",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4226445.52
+  },
+  {
+    "portfolio_id": "port_2298",
+    "investor_id": "inv_1299",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4436527.1
+  },
+  {
+    "portfolio_id": "port_2299",
+    "investor_id": "inv_1300",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 852322.02
+  },
+  {
+    "portfolio_id": "port_2300",
+    "investor_id": "inv_1301",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4141979.22
+  },
+  {
+    "portfolio_id": "port_2301",
+    "investor_id": "inv_1302",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1590567.64
+  },
+  {
+    "portfolio_id": "port_2302",
+    "investor_id": "inv_1303",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2429405.0
+  },
+  {
+    "portfolio_id": "port_2303",
+    "investor_id": "inv_1304",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2247016.73
+  },
+  {
+    "portfolio_id": "port_2304",
+    "investor_id": "inv_1305",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 344608.86
+  },
+  {
+    "portfolio_id": "port_2305",
+    "investor_id": "inv_1306",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 55410.24
+  },
+  {
+    "portfolio_id": "port_2306",
+    "investor_id": "inv_1307",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 202613.02
+  },
+  {
+    "portfolio_id": "port_2307",
+    "investor_id": "inv_1308",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1699333.24
+  },
+  {
+    "portfolio_id": "port_2308",
+    "investor_id": "inv_1309",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3737123.11
+  },
+  {
+    "portfolio_id": "port_2309",
+    "investor_id": "inv_1310",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4852712.68
+  },
+  {
+    "portfolio_id": "port_2310",
+    "investor_id": "inv_1311",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 318624.53
+  },
+  {
+    "portfolio_id": "port_2311",
+    "investor_id": "inv_1312",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3686020.04
+  },
+  {
+    "portfolio_id": "port_2312",
+    "investor_id": "inv_1313",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3391100.65
+  },
+  {
+    "portfolio_id": "port_2313",
+    "investor_id": "inv_1314",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2504559.06
+  },
+  {
+    "portfolio_id": "port_2314",
+    "investor_id": "inv_1315",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2330634.28
+  },
+  {
+    "portfolio_id": "port_2315",
+    "investor_id": "inv_1316",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4460829.47
+  },
+  {
+    "portfolio_id": "port_2316",
+    "investor_id": "inv_1317",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1934182.2
+  },
+  {
+    "portfolio_id": "port_2317",
+    "investor_id": "inv_1318",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4061645.08
+  },
+  {
+    "portfolio_id": "port_2318",
+    "investor_id": "inv_1319",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 381677.0
+  },
+  {
+    "portfolio_id": "port_2319",
+    "investor_id": "inv_1320",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2664192.57
+  },
+  {
+    "portfolio_id": "port_2320",
+    "investor_id": "inv_1321",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2851469.01
+  },
+  {
+    "portfolio_id": "port_2321",
+    "investor_id": "inv_1322",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4843713.37
+  },
+  {
+    "portfolio_id": "port_2322",
+    "investor_id": "inv_1323",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3333002.64
+  },
+  {
+    "portfolio_id": "port_2323",
+    "investor_id": "inv_1324",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4605622.8
+  },
+  {
+    "portfolio_id": "port_2324",
+    "investor_id": "inv_1325",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3500191.46
+  },
+  {
+    "portfolio_id": "port_2325",
+    "investor_id": "inv_1326",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3052582.51
+  },
+  {
+    "portfolio_id": "port_2326",
+    "investor_id": "inv_1327",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2337797.83
+  },
+  {
+    "portfolio_id": "port_2327",
+    "investor_id": "inv_1328",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 935509.59
+  },
+  {
+    "portfolio_id": "port_2328",
+    "investor_id": "inv_1329",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4188093.29
+  },
+  {
+    "portfolio_id": "port_2329",
+    "investor_id": "inv_1330",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2241638.47
+  },
+  {
+    "portfolio_id": "port_2330",
+    "investor_id": "inv_1331",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3463630.5
+  },
+  {
+    "portfolio_id": "port_2331",
+    "investor_id": "inv_1332",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1545404.73
+  },
+  {
+    "portfolio_id": "port_2332",
+    "investor_id": "inv_1333",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 567468.82
+  },
+  {
+    "portfolio_id": "port_2333",
+    "investor_id": "inv_1334",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2582040.88
+  },
+  {
+    "portfolio_id": "port_2334",
+    "investor_id": "inv_1335",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4689909.78
+  },
+  {
+    "portfolio_id": "port_2335",
+    "investor_id": "inv_1336",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4280705.82
+  },
+  {
+    "portfolio_id": "port_2336",
+    "investor_id": "inv_1337",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1168442.2
+  },
+  {
+    "portfolio_id": "port_2337",
+    "investor_id": "inv_1338",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2044816.47
+  },
+  {
+    "portfolio_id": "port_2338",
+    "investor_id": "inv_1339",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 414623.71
+  },
+  {
+    "portfolio_id": "port_2339",
+    "investor_id": "inv_1340",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 772426.36
+  },
+  {
+    "portfolio_id": "port_2340",
+    "investor_id": "inv_1341",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3079862.61
+  },
+  {
+    "portfolio_id": "port_2341",
+    "investor_id": "inv_1342",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2019487.19
+  },
+  {
+    "portfolio_id": "port_2342",
+    "investor_id": "inv_1343",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 52871.89
+  },
+  {
+    "portfolio_id": "port_2343",
+    "investor_id": "inv_1344",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3311471.07
+  },
+  {
+    "portfolio_id": "port_2344",
+    "investor_id": "inv_1345",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 869015.4
+  },
+  {
+    "portfolio_id": "port_2345",
+    "investor_id": "inv_1346",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1003881.15
+  },
+  {
+    "portfolio_id": "port_2346",
+    "investor_id": "inv_1347",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2536066.56
+  },
+  {
+    "portfolio_id": "port_2347",
+    "investor_id": "inv_1348",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4449372.8
+  },
+  {
+    "portfolio_id": "port_2348",
+    "investor_id": "inv_1349",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2064629.02
+  },
+  {
+    "portfolio_id": "port_2349",
+    "investor_id": "inv_1350",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1149108.09
+  },
+  {
+    "portfolio_id": "port_2350",
+    "investor_id": "inv_1351",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1673219.98
+  },
+  {
+    "portfolio_id": "port_2351",
+    "investor_id": "inv_1352",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4837651.59
+  },
+  {
+    "portfolio_id": "port_2352",
+    "investor_id": "inv_1353",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1013288.55
+  },
+  {
+    "portfolio_id": "port_2353",
+    "investor_id": "inv_1354",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 510329.33
+  },
+  {
+    "portfolio_id": "port_2354",
+    "investor_id": "inv_1355",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 432756.4
+  },
+  {
+    "portfolio_id": "port_2355",
+    "investor_id": "inv_1356",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3995884.8
+  },
+  {
+    "portfolio_id": "port_2356",
+    "investor_id": "inv_1357",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3595709.28
+  },
+  {
+    "portfolio_id": "port_2357",
+    "investor_id": "inv_1358",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4895088.73
+  },
+  {
+    "portfolio_id": "port_2358",
+    "investor_id": "inv_1359",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3607954.23
+  },
+  {
+    "portfolio_id": "port_2359",
+    "investor_id": "inv_1360",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3159394.85
+  },
+  {
+    "portfolio_id": "port_2360",
+    "investor_id": "inv_1361",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4827008.53
+  },
+  {
+    "portfolio_id": "port_2361",
+    "investor_id": "inv_1362",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1890504.01
+  },
+  {
+    "portfolio_id": "port_2362",
+    "investor_id": "inv_1363",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3695898.93
+  },
+  {
+    "portfolio_id": "port_2363",
+    "investor_id": "inv_1364",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4512294.29
+  },
+  {
+    "portfolio_id": "port_2364",
+    "investor_id": "inv_1365",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3899610.04
+  },
+  {
+    "portfolio_id": "port_2365",
+    "investor_id": "inv_1366",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2761911.66
+  },
+  {
+    "portfolio_id": "port_2366",
+    "investor_id": "inv_1367",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4278333.47
+  },
+  {
+    "portfolio_id": "port_2367",
+    "investor_id": "inv_1368",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4880407.91
+  },
+  {
+    "portfolio_id": "port_2368",
+    "investor_id": "inv_1369",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 833171.87
+  },
+  {
+    "portfolio_id": "port_2369",
+    "investor_id": "inv_1370",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 594703.66
+  },
+  {
+    "portfolio_id": "port_2370",
+    "investor_id": "inv_1371",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2541485.96
+  },
+  {
+    "portfolio_id": "port_2371",
+    "investor_id": "inv_1372",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4757248.35
+  },
+  {
+    "portfolio_id": "port_2372",
+    "investor_id": "inv_1373",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4883323.46
+  },
+  {
+    "portfolio_id": "port_2373",
+    "investor_id": "inv_1374",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 186577.52
+  },
+  {
+    "portfolio_id": "port_2374",
+    "investor_id": "inv_1375",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3766777.06
+  },
+  {
+    "portfolio_id": "port_2375",
+    "investor_id": "inv_1376",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2117695.51
+  },
+  {
+    "portfolio_id": "port_2376",
+    "investor_id": "inv_1377",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1821135.03
+  },
+  {
+    "portfolio_id": "port_2377",
+    "investor_id": "inv_1378",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4387212.15
+  },
+  {
+    "portfolio_id": "port_2378",
+    "investor_id": "inv_1379",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3891284.16
+  },
+  {
+    "portfolio_id": "port_2379",
+    "investor_id": "inv_1380",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 483313.24
+  },
+  {
+    "portfolio_id": "port_2380",
+    "investor_id": "inv_1381",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 128502.02
+  },
+  {
+    "portfolio_id": "port_2381",
+    "investor_id": "inv_1382",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3769790.01
+  },
+  {
+    "portfolio_id": "port_2382",
+    "investor_id": "inv_1383",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3326650.32
+  },
+  {
+    "portfolio_id": "port_2383",
+    "investor_id": "inv_1384",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2471205.87
+  },
+  {
+    "portfolio_id": "port_2384",
+    "investor_id": "inv_1385",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3342859.24
+  },
+  {
+    "portfolio_id": "port_2385",
+    "investor_id": "inv_1386",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1218525.22
+  },
+  {
+    "portfolio_id": "port_2386",
+    "investor_id": "inv_1387",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2255799.12
+  },
+  {
+    "portfolio_id": "port_2387",
+    "investor_id": "inv_1388",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4349402.3
+  },
+  {
+    "portfolio_id": "port_2388",
+    "investor_id": "inv_1389",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3923396.94
+  },
+  {
+    "portfolio_id": "port_2389",
+    "investor_id": "inv_1390",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1505589.83
+  },
+  {
+    "portfolio_id": "port_2390",
+    "investor_id": "inv_1391",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2551575.28
+  },
+  {
+    "portfolio_id": "port_2391",
+    "investor_id": "inv_1392",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2202822.44
+  },
+  {
+    "portfolio_id": "port_2392",
+    "investor_id": "inv_1393",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4321814.01
+  },
+  {
+    "portfolio_id": "port_2393",
+    "investor_id": "inv_1394",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4464798.41
+  },
+  {
+    "portfolio_id": "port_2394",
+    "investor_id": "inv_1395",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3388780.48
+  },
+  {
+    "portfolio_id": "port_2395",
+    "investor_id": "inv_1396",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1048121.55
+  },
+  {
+    "portfolio_id": "port_2396",
+    "investor_id": "inv_1397",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3429055.11
+  },
+  {
+    "portfolio_id": "port_2397",
+    "investor_id": "inv_1398",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2438169.93
+  },
+  {
+    "portfolio_id": "port_2398",
+    "investor_id": "inv_1399",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 945288.48
+  },
+  {
+    "portfolio_id": "port_2399",
+    "investor_id": "inv_1400",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3778404.39
+  },
+  {
+    "portfolio_id": "port_2400",
+    "investor_id": "inv_1401",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3538710.93
+  },
+  {
+    "portfolio_id": "port_2401",
+    "investor_id": "inv_1402",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2881472.69
+  },
+  {
+    "portfolio_id": "port_2402",
+    "investor_id": "inv_1403",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1047787.66
+  },
+  {
+    "portfolio_id": "port_2403",
+    "investor_id": "inv_1404",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1357765.93
+  },
+  {
+    "portfolio_id": "port_2404",
+    "investor_id": "inv_1405",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3703554.37
+  },
+  {
+    "portfolio_id": "port_2405",
+    "investor_id": "inv_1406",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2429303.58
+  },
+  {
+    "portfolio_id": "port_2406",
+    "investor_id": "inv_1407",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3926941.94
+  },
+  {
+    "portfolio_id": "port_2407",
+    "investor_id": "inv_1408",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2634547.14
+  },
+  {
+    "portfolio_id": "port_2408",
+    "investor_id": "inv_1409",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1131919.95
+  },
+  {
+    "portfolio_id": "port_2409",
+    "investor_id": "inv_1410",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1599857.89
+  },
+  {
+    "portfolio_id": "port_2410",
+    "investor_id": "inv_1411",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1596372.29
+  },
+  {
+    "portfolio_id": "port_2411",
+    "investor_id": "inv_1412",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1639591.45
+  },
+  {
+    "portfolio_id": "port_2412",
+    "investor_id": "inv_1413",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4395316.83
+  },
+  {
+    "portfolio_id": "port_2413",
+    "investor_id": "inv_1414",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2516254.09
+  },
+  {
+    "portfolio_id": "port_2414",
+    "investor_id": "inv_1415",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3142090.24
+  },
+  {
+    "portfolio_id": "port_2415",
+    "investor_id": "inv_1416",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2177279.25
+  },
+  {
+    "portfolio_id": "port_2416",
+    "investor_id": "inv_1417",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4668434.48
+  },
+  {
+    "portfolio_id": "port_2417",
+    "investor_id": "inv_1418",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4463700.94
+  },
+  {
+    "portfolio_id": "port_2418",
+    "investor_id": "inv_1419",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4136950.16
+  },
+  {
+    "portfolio_id": "port_2419",
+    "investor_id": "inv_1420",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2333181.09
+  },
+  {
+    "portfolio_id": "port_2420",
+    "investor_id": "inv_1421",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2095173.09
+  },
+  {
+    "portfolio_id": "port_2421",
+    "investor_id": "inv_1422",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 19464.32
+  },
+  {
+    "portfolio_id": "port_2422",
+    "investor_id": "inv_1423",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2021292.32
+  },
+  {
+    "portfolio_id": "port_2423",
+    "investor_id": "inv_1424",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2093064.73
+  },
+  {
+    "portfolio_id": "port_2424",
+    "investor_id": "inv_1425",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 662221.67
+  },
+  {
+    "portfolio_id": "port_2425",
+    "investor_id": "inv_1426",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3776301.4
+  },
+  {
+    "portfolio_id": "port_2426",
+    "investor_id": "inv_1427",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4927157.24
+  },
+  {
+    "portfolio_id": "port_2427",
+    "investor_id": "inv_1428",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 19235.34
+  },
+  {
+    "portfolio_id": "port_2428",
+    "investor_id": "inv_1429",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2911237.28
+  },
+  {
+    "portfolio_id": "port_2429",
+    "investor_id": "inv_1430",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4414059.29
+  },
+  {
+    "portfolio_id": "port_2430",
+    "investor_id": "inv_1431",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2268589.81
+  },
+  {
+    "portfolio_id": "port_2431",
+    "investor_id": "inv_1432",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4998953.16
+  },
+  {
+    "portfolio_id": "port_2432",
+    "investor_id": "inv_1433",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2037424.49
+  },
+  {
+    "portfolio_id": "port_2433",
+    "investor_id": "inv_1434",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1286857.94
+  },
+  {
+    "portfolio_id": "port_2434",
+    "investor_id": "inv_1435",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1494451.3
+  },
+  {
+    "portfolio_id": "port_2435",
+    "investor_id": "inv_1436",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4384804.37
+  },
+  {
+    "portfolio_id": "port_2436",
+    "investor_id": "inv_1437",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 914232.04
+  },
+  {
+    "portfolio_id": "port_2437",
+    "investor_id": "inv_1438",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2470717.09
+  },
+  {
+    "portfolio_id": "port_2438",
+    "investor_id": "inv_1439",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2781043.82
+  },
+  {
+    "portfolio_id": "port_2439",
+    "investor_id": "inv_1440",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 995106.14
+  },
+  {
+    "portfolio_id": "port_2440",
+    "investor_id": "inv_1441",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4065085.64
+  },
+  {
+    "portfolio_id": "port_2441",
+    "investor_id": "inv_1442",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 666237.91
+  },
+  {
+    "portfolio_id": "port_2442",
+    "investor_id": "inv_1443",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4985180.89
+  },
+  {
+    "portfolio_id": "port_2443",
+    "investor_id": "inv_1444",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1453877.6
+  },
+  {
+    "portfolio_id": "port_2444",
+    "investor_id": "inv_1445",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3499918.71
+  },
+  {
+    "portfolio_id": "port_2445",
+    "investor_id": "inv_1446",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2241980.17
+  },
+  {
+    "portfolio_id": "port_2446",
+    "investor_id": "inv_1447",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3402278.22
+  },
+  {
+    "portfolio_id": "port_2447",
+    "investor_id": "inv_1448",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3273426.41
+  },
+  {
+    "portfolio_id": "port_2448",
+    "investor_id": "inv_1449",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3208757.22
+  },
+  {
+    "portfolio_id": "port_2449",
+    "investor_id": "inv_1450",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 548369.8
+  },
+  {
+    "portfolio_id": "port_2450",
+    "investor_id": "inv_1451",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2098691.99
+  },
+  {
+    "portfolio_id": "port_2451",
+    "investor_id": "inv_1452",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 98877.27
+  },
+  {
+    "portfolio_id": "port_2452",
+    "investor_id": "inv_1453",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2082728.82
+  },
+  {
+    "portfolio_id": "port_2453",
+    "investor_id": "inv_1454",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2407287.6
+  },
+  {
+    "portfolio_id": "port_2454",
+    "investor_id": "inv_1455",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3430742.27
+  },
+  {
+    "portfolio_id": "port_2455",
+    "investor_id": "inv_1456",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2195497.85
+  },
+  {
+    "portfolio_id": "port_2456",
+    "investor_id": "inv_1457",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3609855.57
+  },
+  {
+    "portfolio_id": "port_2457",
+    "investor_id": "inv_1458",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3723054.13
+  },
+  {
+    "portfolio_id": "port_2458",
+    "investor_id": "inv_1459",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2935037.12
+  },
+  {
+    "portfolio_id": "port_2459",
+    "investor_id": "inv_1460",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4424364.63
+  },
+  {
+    "portfolio_id": "port_2460",
+    "investor_id": "inv_1461",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1420710.54
+  },
+  {
+    "portfolio_id": "port_2461",
+    "investor_id": "inv_1462",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1565562.62
+  },
+  {
+    "portfolio_id": "port_2462",
+    "investor_id": "inv_1463",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4834356.81
+  },
+  {
+    "portfolio_id": "port_2463",
+    "investor_id": "inv_1464",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1642148.51
+  },
+  {
+    "portfolio_id": "port_2464",
+    "investor_id": "inv_1465",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 3733917.26
+  },
+  {
+    "portfolio_id": "port_2465",
+    "investor_id": "inv_1466",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 1656112.45
+  },
+  {
+    "portfolio_id": "port_2466",
+    "investor_id": "inv_1467",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4393825.25
+  },
+  {
+    "portfolio_id": "port_2467",
+    "investor_id": "inv_1468",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 173173.67
+  },
+  {
+    "portfolio_id": "port_2468",
+    "investor_id": "inv_1469",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 318427.79
+  },
+  {
+    "portfolio_id": "port_2469",
+    "investor_id": "inv_1470",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4178518.49
+  },
+  {
+    "portfolio_id": "port_2470",
+    "investor_id": "inv_1471",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2045979.41
+  },
+  {
+    "portfolio_id": "port_2471",
+    "investor_id": "inv_1472",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 3180633.76
+  },
+  {
+    "portfolio_id": "port_2472",
+    "investor_id": "inv_1473",
+    "currency": "JPY",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2241252.21
+  },
+  {
+    "portfolio_id": "port_2473",
+    "investor_id": "inv_1474",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 4479259.84
+  },
+  {
+    "portfolio_id": "port_2474",
+    "investor_id": "inv_1475",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1696497.19
+  },
+  {
+    "portfolio_id": "port_2475",
+    "investor_id": "inv_1476",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2973936.74
+  },
+  {
+    "portfolio_id": "port_2476",
+    "investor_id": "inv_1477",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2174622.53
+  },
+  {
+    "portfolio_id": "port_2477",
+    "investor_id": "inv_1478",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1963000.17
+  },
+  {
+    "portfolio_id": "port_2478",
+    "investor_id": "inv_1479",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 653824.66
+  },
+  {
+    "portfolio_id": "port_2479",
+    "investor_id": "inv_1480",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 384896.67
+  },
+  {
+    "portfolio_id": "port_2480",
+    "investor_id": "inv_1481",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 786262.45
+  },
+  {
+    "portfolio_id": "port_2481",
+    "investor_id": "inv_1482",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 431466.67
+  },
+  {
+    "portfolio_id": "port_2482",
+    "investor_id": "inv_1483",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2079680.58
+  },
+  {
+    "portfolio_id": "port_2483",
+    "investor_id": "inv_1484",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1749887.52
+  },
+  {
+    "portfolio_id": "port_2484",
+    "investor_id": "inv_1485",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2834373.78
+  },
+  {
+    "portfolio_id": "port_2485",
+    "investor_id": "inv_1486",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 2365135.85
+  },
+  {
+    "portfolio_id": "port_2486",
+    "investor_id": "inv_1487",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2052720.65
+  },
+  {
+    "portfolio_id": "port_2487",
+    "investor_id": "inv_1488",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 447616.55
+  },
+  {
+    "portfolio_id": "port_2488",
+    "investor_id": "inv_1489",
+    "currency": "EUR",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4632052.52
+  },
+  {
+    "portfolio_id": "port_2489",
+    "investor_id": "inv_1490",
+    "currency": "AED",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 25737.37
+  },
+  {
+    "portfolio_id": "port_2490",
+    "investor_id": "inv_1491",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 1033963.97
+  },
+  {
+    "portfolio_id": "port_2491",
+    "investor_id": "inv_1492",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2650587.54
+  },
+  {
+    "portfolio_id": "port_2492",
+    "investor_id": "inv_1493",
+    "currency": "USD",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3852388.6
+  },
+  {
+    "portfolio_id": "port_2493",
+    "investor_id": "inv_1494",
+    "currency": "INR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 3640606.81
+  },
+  {
+    "portfolio_id": "port_2494",
+    "investor_id": "inv_1495",
+    "currency": "GBP",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 610320.11
+  },
+  {
+    "portfolio_id": "port_2495",
+    "investor_id": "inv_1496",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 1433629.49
+  },
+  {
+    "portfolio_id": "port_2496",
+    "investor_id": "inv_1497",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 4281098.65
+  },
+  {
+    "portfolio_id": "port_2497",
+    "investor_id": "inv_1498",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "suspended",
+    "total_value": 2153184.6
+  },
+  {
+    "portfolio_id": "port_2498",
+    "investor_id": "inv_1499",
+    "currency": "SGD",
+    "created_at": "2025-09-14",
+    "status": "active",
+    "total_value": 4706786.38
+  },
+  {
+    "portfolio_id": "port_2499",
+    "investor_id": "inv_1500",
+    "currency": "ZAR",
+    "created_at": "2025-09-14",
+    "status": "inactive",
+    "total_value": 2403679.56
+  }
+]

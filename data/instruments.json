@@ -1,0 +1,482 @@
+[
+  {
+    "instrument_id": "instr_5001",
+    "fund_type": "Mutual Fund",
+    "instrument_name": "Equities (common & preferred shares)",
+    "growth_rate": 0.0804,
+    "risk_rating": "Low",
+    "currency": "AED",
+    "last_price": 144.76,
+    "created_at": "2025-05-14T14:12:27Z"
+  },
+  {
+    "instrument_id": "instr_5002",
+    "fund_type": "Mutual Fund",
+    "instrument_name": "Bonds (corporate, municipal, government)",
+    "growth_rate": 0.0346,
+    "risk_rating": "High",
+    "currency": "USD",
+    "last_price": 341.58,
+    "created_at": "2025-06-09T09:29:52Z"
+  },
+  {
+    "instrument_id": "instr_5003",
+    "fund_type": "Mutual Fund",
+    "instrument_name": "Money market instruments (T-bills, etc.)",
+    "growth_rate": 0.0203,
+    "risk_rating": "Low",
+    "currency": "INR",
+    "last_price": 216.74,
+    "created_at": "2025-01-28T00:08:01Z"
+  },
+  {
+    "instrument_id": "instr_5004",
+    "fund_type": "Mutual Fund",
+    "instrument_name": "Hybrid securities (convertible bonds, etc.)",
+    "growth_rate": 0.054,
+    "risk_rating": "Low",
+    "currency": "EUR",
+    "last_price": 257.62,
+    "created_at": "2025-07-15T21:00:53Z"
+  },
+  {
+    "instrument_id": "instr_5005",
+    "fund_type": "Mutual Fund",
+    "instrument_name": "Mutual fund units (fund-of-funds)",
+    "growth_rate": 0.0638,
+    "risk_rating": "Low",
+    "currency": "AED",
+    "last_price": 328.44,
+    "created_at": "2025-01-21T20:39:00Z"
+  },
+  {
+    "instrument_id": "instr_5006",
+    "fund_type": "Exchange-Traded Fund",
+    "instrument_name": "Equities (S&P 500, MSCI)",
+    "growth_rate": 0.0801,
+    "risk_rating": "Low",
+    "currency": "JPY",
+    "last_price": 298.74,
+    "created_at": "2025-05-16T18:42:39Z"
+  },
+  {
+    "instrument_id": "instr_5007",
+    "fund_type": "Exchange-Traded Fund",
+    "instrument_name": "Bonds (government, corporate)",
+    "growth_rate": 0.0304,
+    "risk_rating": "Low",
+    "currency": "EUR",
+    "last_price": 352.09,
+    "created_at": "2025-06-21T05:36:06Z"
+  },
+  {
+    "instrument_id": "instr_5008",
+    "fund_type": "Exchange-Traded Fund",
+    "instrument_name": "Commodities (gold, oil futures)",
+    "growth_rate": 0.0497,
+    "risk_rating": "Low",
+    "currency": "EUR",
+    "last_price": 479.03,
+    "created_at": "2025-06-13T19:29:27Z"
+  },
+  {
+    "instrument_id": "instr_5009",
+    "fund_type": "Exchange-Traded Fund",
+    "instrument_name": "Derivatives (options, futures)",
+    "growth_rate": -0.0654,
+    "risk_rating": "Low",
+    "currency": "JPY",
+    "last_price": 57.39,
+    "created_at": "2025-04-10T10:24:45Z"
+  },
+  {
+    "instrument_id": "instr_5010",
+    "fund_type": "Pension Fund",
+    "instrument_name": "Equities (domestic & international)",
+    "growth_rate": 0.071,
+    "risk_rating": "High",
+    "currency": "GBP",
+    "last_price": 405.49,
+    "created_at": "2025-07-05T21:27:29Z"
+  },
+  {
+    "instrument_id": "instr_5011",
+    "fund_type": "Pension Fund",
+    "instrument_name": "Bonds (government, corporate)",
+    "growth_rate": 0.0303,
+    "risk_rating": "High",
+    "currency": "USD",
+    "last_price": 486.83,
+    "created_at": "2025-02-24T19:09:46Z"
+  },
+  {
+    "instrument_id": "instr_5012",
+    "fund_type": "Pension Fund",
+    "instrument_name": "Real estate (REITs, direct property)",
+    "growth_rate": 0.0647,
+    "risk_rating": "High",
+    "currency": "GBP",
+    "last_price": 416.41,
+    "created_at": "2025-04-15T15:25:17Z"
+  },
+  {
+    "instrument_id": "instr_5013",
+    "fund_type": "Pension Fund",
+    "instrument_name": "Private equity (PE funds)",
+    "growth_rate": 0.1608,
+    "risk_rating": "Medium",
+    "currency": "INR",
+    "last_price": 104.22,
+    "created_at": "2025-06-08T14:21:43Z"
+  },
+  {
+    "instrument_id": "instr_5014",
+    "fund_type": "Pension Fund",
+    "instrument_name": "Infrastructure debt/equity",
+    "growth_rate": 0.1572,
+    "risk_rating": "High",
+    "currency": "EUR",
+    "last_price": 388.8,
+    "created_at": "2025-04-02T02:51:51Z"
+  },
+  {
+    "instrument_id": "instr_5015",
+    "fund_type": "Pension Fund",
+    "instrument_name": "Alternative assets (hedge funds, commodities)",
+    "growth_rate": 0.0765,
+    "risk_rating": "Low",
+    "currency": "USD",
+    "last_price": 196.26,
+    "created_at": "2025-05-02T15:19:40Z"
+  },
+  {
+    "instrument_id": "instr_5016",
+    "fund_type": "Private Equity Fund",
+    "instrument_name": "Equity stakes in private companies",
+    "growth_rate": 0.1996,
+    "risk_rating": "Medium",
+    "currency": "EUR",
+    "last_price": 191.39,
+    "created_at": "2025-02-21T01:36:01Z"
+  },
+  {
+    "instrument_id": "instr_5017",
+    "fund_type": "Private Equity Fund",
+    "instrument_name": "Mezzanine financing",
+    "growth_rate": 0.1581,
+    "risk_rating": "Medium",
+    "currency": "AED",
+    "last_price": 468.96,
+    "created_at": "2025-03-19T18:22:56Z"
+  },
+  {
+    "instrument_id": "instr_5018",
+    "fund_type": "Private Equity Fund",
+    "instrument_name": "Convertible preferred stock",
+    "growth_rate": 0.1609,
+    "risk_rating": "High",
+    "currency": "AED",
+    "last_price": 93.86,
+    "created_at": "2025-04-04T00:12:07Z"
+  },
+  {
+    "instrument_id": "instr_5019",
+    "fund_type": "Private Equity Fund",
+    "instrument_name": "Leveraged buyout debt",
+    "growth_rate": 0.1867,
+    "risk_rating": "Low",
+    "currency": "JPY",
+    "last_price": 195.93,
+    "created_at": "2025-05-03T14:04:21Z"
+  },
+  {
+    "instrument_id": "instr_5020",
+    "fund_type": "Private Equity Fund",
+    "instrument_name": "Distressed debt",
+    "growth_rate": 0.1631,
+    "risk_rating": "High",
+    "currency": "AED",
+    "last_price": 282.91,
+    "created_at": "2025-02-27T04:26:05Z"
+  },
+  {
+    "instrument_id": "instr_5021",
+    "fund_type": "Hedge Fund",
+    "instrument_name": "Equities (long/short)",
+    "growth_rate": 0.1007,
+    "risk_rating": "Low",
+    "currency": "EUR",
+    "last_price": 412.68,
+    "created_at": "2025-01-10T02:22:18Z"
+  },
+  {
+    "instrument_id": "instr_5022",
+    "fund_type": "Hedge Fund",
+    "instrument_name": "Bonds (high-yield, distressed)",
+    "growth_rate": 0.081,
+    "risk_rating": "Medium",
+    "currency": "GBP",
+    "last_price": 42.43,
+    "created_at": "2025-05-30T11:20:21Z"
+  },
+  {
+    "instrument_id": "instr_5023",
+    "fund_type": "Hedge Fund",
+    "instrument_name": "Derivatives (options, futures)",
+    "growth_rate": 0.1239,
+    "risk_rating": "High",
+    "currency": "AED",
+    "last_price": 164.19,
+    "created_at": "2025-01-27T04:05:48Z"
+  },
+  {
+    "instrument_id": "instr_5024",
+    "fund_type": "Hedge Fund",
+    "instrument_name": "Commodities (spot or derivatives)",
+    "growth_rate": 0.0252,
+    "risk_rating": "Medium",
+    "currency": "AED",
+    "last_price": 234.84,
+    "created_at": "2025-06-11T20:56:49Z"
+  },
+  {
+    "instrument_id": "instr_5025",
+    "fund_type": "Hedge Fund",
+    "instrument_name": "Structured products (CDOs, CLOs)",
+    "growth_rate": 0.0842,
+    "risk_rating": "Low",
+    "currency": "AED",
+    "last_price": 285.07,
+    "created_at": "2025-05-19T11:49:09Z"
+  },
+  {
+    "instrument_id": "instr_5026",
+    "fund_type": "Sovereign Wealth Fund",
+    "instrument_name": "Global equities (public companies)",
+    "growth_rate": 0.0693,
+    "risk_rating": "High",
+    "currency": "JPY",
+    "last_price": 449.93,
+    "created_at": "2025-06-02T08:08:55Z"
+  },
+  {
+    "instrument_id": "instr_5027",
+    "fund_type": "Sovereign Wealth Fund",
+    "instrument_name": "Fixed income (sovereign & corporate bonds)",
+    "growth_rate": 0.0299,
+    "risk_rating": "Low",
+    "currency": "EUR",
+    "last_price": 259.67,
+    "created_at": "2025-03-19T13:53:28Z"
+  },
+  {
+    "instrument_id": "instr_5028",
+    "fund_type": "Sovereign Wealth Fund",
+    "instrument_name": "Private equity (direct or via PE funds)",
+    "growth_rate": 0.1574,
+    "risk_rating": "Low",
+    "currency": "USD",
+    "last_price": 84.89,
+    "created_at": "2025-09-04T16:20:11Z"
+  },
+  {
+    "instrument_id": "instr_5029",
+    "fund_type": "Sovereign Wealth Fund",
+    "instrument_name": "Real estate (commercial, residential)",
+    "growth_rate": 0.0641,
+    "risk_rating": "High",
+    "currency": "JPY",
+    "last_price": 302.24,
+    "created_at": "2025-09-05T05:14:26Z"
+  },
+  {
+    "instrument_id": "instr_5030",
+    "fund_type": "Sovereign Wealth Fund",
+    "instrument_name": "Infrastructure projects",
+    "growth_rate": 0.0796,
+    "risk_rating": "High",
+    "currency": "JPY",
+    "last_price": 269.27,
+    "created_at": "2025-04-29T05:54:25Z"
+  },
+  {
+    "instrument_id": "instr_5031",
+    "fund_type": "Sovereign Wealth Fund",
+    "instrument_name": "Alternative assets (hedge funds, commodities)",
+    "growth_rate": 0.0764,
+    "risk_rating": "Low",
+    "currency": "AED",
+    "last_price": 363.15,
+    "created_at": "2025-06-28T04:49:27Z"
+  },
+  {
+    "instrument_id": "instr_5032",
+    "fund_type": "Money Market Fund",
+    "instrument_name": "Treasury bills",
+    "growth_rate": 0.0151,
+    "risk_rating": "High",
+    "currency": "GBP",
+    "last_price": 386.61,
+    "created_at": "2025-01-10T08:53:08Z"
+  },
+  {
+    "instrument_id": "instr_5033",
+    "fund_type": "Money Market Fund",
+    "instrument_name": "Commercial paper",
+    "growth_rate": 0.0199,
+    "risk_rating": "Medium",
+    "currency": "JPY",
+    "last_price": 87.5,
+    "created_at": "2025-05-17T00:55:58Z"
+  },
+  {
+    "instrument_id": "instr_5034",
+    "fund_type": "Money Market Fund",
+    "instrument_name": "Certificates of deposit (CDs)",
+    "growth_rate": 0.0196,
+    "risk_rating": "High",
+    "currency": "AED",
+    "last_price": 139.06,
+    "created_at": "2025-02-10T08:17:34Z"
+  },
+  {
+    "instrument_id": "instr_5035",
+    "fund_type": "Money Market Fund",
+    "instrument_name": "Repurchase agreements (repos)",
+    "growth_rate": 0.015,
+    "risk_rating": "Low",
+    "currency": "INR",
+    "last_price": 457.19,
+    "created_at": "2025-07-04T04:31:45Z"
+  },
+  {
+    "instrument_id": "instr_5036",
+    "fund_type": "Money Market Fund",
+    "instrument_name": "Short-term municipal notes",
+    "growth_rate": 0.0203,
+    "risk_rating": "Medium",
+    "currency": "AED",
+    "last_price": 258.75,
+    "created_at": "2025-08-26T04:49:09Z"
+  },
+  {
+    "instrument_id": "instr_5037",
+    "fund_type": "Money Market Fund",
+    "instrument_name": "Bankers' acceptances",
+    "growth_rate": 0.0198,
+    "risk_rating": "Medium",
+    "currency": "EUR",
+    "last_price": 274.3,
+    "created_at": "2025-03-14T22:30:59Z"
+  },
+  {
+    "instrument_id": "instr_5038",
+    "fund_type": "REIT",
+    "instrument_name": "Direct property holdings",
+    "growth_rate": 0.0657,
+    "risk_rating": "High",
+    "currency": "USD",
+    "last_price": 303.48,
+    "created_at": "2025-07-03T03:34:20Z"
+  },
+  {
+    "instrument_id": "instr_5039",
+    "fund_type": "REIT",
+    "instrument_name": "Mortgage-backed securities (MBS)",
+    "growth_rate": 0.05,
+    "risk_rating": "Low",
+    "currency": "GBP",
+    "last_price": 440.57,
+    "created_at": "2025-02-22T09:08:07Z"
+  },
+  {
+    "instrument_id": "instr_5040",
+    "fund_type": "REIT",
+    "instrument_name": "Property development loans",
+    "growth_rate": 0.0811,
+    "risk_rating": "Medium",
+    "currency": "EUR",
+    "last_price": 38.38,
+    "created_at": "2025-02-06T03:21:18Z"
+  },
+  {
+    "instrument_id": "instr_5041",
+    "fund_type": "Infrastructure Fund",
+    "instrument_name": "Equity stakes in infrastructure assets",
+    "growth_rate": 0.0812,
+    "risk_rating": "Low",
+    "currency": "USD",
+    "last_price": 368.63,
+    "created_at": "2025-01-19T15:29:34Z"
+  },
+  {
+    "instrument_id": "instr_5042",
+    "fund_type": "Infrastructure Fund",
+    "instrument_name": "Project finance debt",
+    "growth_rate": 0.0658,
+    "risk_rating": "High",
+    "currency": "EUR",
+    "last_price": 72.91,
+    "created_at": "2025-04-20T11:37:04Z"
+  },
+  {
+    "instrument_id": "instr_5043",
+    "fund_type": "Infrastructure Fund",
+    "instrument_name": "Infrastructure bonds",
+    "growth_rate": 0.0649,
+    "risk_rating": "High",
+    "currency": "EUR",
+    "last_price": 139.88,
+    "created_at": "2025-05-02T19:29:53Z"
+  },
+  {
+    "instrument_id": "instr_5044",
+    "fund_type": "Infrastructure Fund",
+    "instrument_name": "Public-private partnership (PPP) investments",
+    "growth_rate": 0.0812,
+    "risk_rating": "Medium",
+    "currency": "EUR",
+    "last_price": 465.17,
+    "created_at": "2025-08-26T08:08:09Z"
+  },
+  {
+    "instrument_id": "instr_5045",
+    "fund_type": "Multi-Asset Fund",
+    "instrument_name": "Equities (domestic & global)",
+    "growth_rate": 0.0808,
+    "risk_rating": "High",
+    "currency": "EUR",
+    "last_price": 359.34,
+    "created_at": "2025-05-15T22:49:39Z"
+  },
+  {
+    "instrument_id": "instr_5046",
+    "fund_type": "Multi-Asset Fund",
+    "instrument_name": "Bonds (government, corporate)",
+    "growth_rate": 0.0349,
+    "risk_rating": "High",
+    "currency": "AED",
+    "last_price": 192.98,
+    "created_at": "2025-02-14T10:46:35Z"
+  },
+  {
+    "instrument_id": "instr_5047",
+    "fund_type": "Multi-Asset Fund",
+    "instrument_name": "Real estate (REITs or direct)",
+    "growth_rate": 0.066,
+    "risk_rating": "Medium",
+    "currency": "USD",
+    "last_price": 131.47,
+    "created_at": "2025-02-15T02:34:38Z"
+  },
+  {
+    "instrument_id": "instr_5048",
+    "fund_type": "Multi-Asset Fund",
+    "instrument_name": "Commodities (futures, ETFs)",
+    "growth_rate": 0.0491,
+    "risk_rating": "Low",
+    "currency": "INR",
+    "last_price": 281.42,
+    "created_at": "2025-05-08T05:43:54Z"
+  }
+]

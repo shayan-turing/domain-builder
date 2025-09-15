@@ -1,0 +1,6502 @@
+[
+  {
+    "redemption_id": "red_8001",
+    "investor_id": "inv_1001",
+    "fund_id": "fund_0000",
+    "units": 486,
+    "requested_at": "2025-09-15T23:13:30Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 310.36
+    },
+    "processed_at": "2025-05-22T21:16:18Z"
+  },
+  {
+    "redemption_id": "red_8002",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0001",
+    "units": 184,
+    "requested_at": "2025-09-15T23:12:21Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 339.09
+    },
+    "processed_at": "2025-01-28T07:04:17Z"
+  },
+  {
+    "redemption_id": "red_8003",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0000",
+    "units": 238,
+    "requested_at": "2025-09-15T23:14:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 167.48
+    },
+    "processed_at": "2025-07-06T05:09:10Z"
+  },
+  {
+    "redemption_id": "red_8004",
+    "investor_id": "inv_1003",
+    "fund_id": "fund_0002",
+    "units": 472,
+    "requested_at": "2025-09-15T23:14:54Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 938.48
+    },
+    "processed_at": "2025-09-01T19:47:14Z"
+  },
+  {
+    "redemption_id": "red_8005",
+    "investor_id": "inv_1003",
+    "fund_id": "fund_0002",
+    "units": 442,
+    "requested_at": "2025-09-15T23:14:42Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 661.98
+    },
+    "processed_at": "2025-04-22T04:10:01Z"
+  },
+  {
+    "redemption_id": "red_8006",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0005",
+    "units": 235,
+    "requested_at": "2025-09-15T23:12:16Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 299.27
+    },
+    "processed_at": "2025-04-14T21:53:08Z"
+  },
+  {
+    "redemption_id": "red_8007",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0001",
+    "units": 119,
+    "requested_at": "2025-09-15T23:13:22Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 212.77
+    },
+    "processed_at": "2025-08-11T05:59:42Z"
+  },
+  {
+    "redemption_id": "red_8008",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0009",
+    "units": 339,
+    "requested_at": "2025-09-15T23:13:13Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 44.41
+    },
+    "processed_at": "2025-04-09T12:18:06Z"
+  },
+  {
+    "redemption_id": "red_8009",
+    "investor_id": "inv_1006",
+    "fund_id": "fund_0011",
+    "units": 265,
+    "requested_at": "2025-09-15T23:14:40Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 132.95
+    },
+    "processed_at": "2025-01-07T05:56:01Z"
+  },
+  {
+    "redemption_id": "red_8010",
+    "investor_id": "inv_1001",
+    "fund_id": "fund_0008",
+    "units": 242,
+    "requested_at": "2025-09-15T23:14:02Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 177.1
+    },
+    "processed_at": "2025-02-09T06:09:47Z"
+  },
+  {
+    "redemption_id": "red_8011",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0005",
+    "units": 256,
+    "requested_at": "2025-09-15T23:14:23Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 296.65
+    },
+    "processed_at": "2025-02-07T11:56:24Z"
+  },
+  {
+    "redemption_id": "red_8012",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0016",
+    "units": 11,
+    "requested_at": "2025-09-15T23:12:27Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 10.26
+    },
+    "processed_at": "2025-08-30T12:01:19Z"
+  },
+  {
+    "redemption_id": "red_8013",
+    "investor_id": "inv_1012",
+    "fund_id": "fund_0021",
+    "units": 435,
+    "requested_at": "2025-09-15T23:14:18Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 736.5
+    },
+    "processed_at": "2025-05-07T23:49:46Z"
+  },
+  {
+    "redemption_id": "red_8014",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0015",
+    "units": 119,
+    "requested_at": "2025-09-15T23:12:10Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 166.75
+    },
+    "processed_at": "2025-06-08T02:47:46Z"
+  },
+  {
+    "redemption_id": "red_8015",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0010",
+    "units": 241,
+    "requested_at": "2025-09-15T23:12:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 209.09
+    },
+    "processed_at": "2025-05-28T00:31:12Z"
+  },
+  {
+    "redemption_id": "red_8016",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0017",
+    "units": 370,
+    "requested_at": "2025-09-15T23:13:59Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 555.22
+    },
+    "processed_at": "2025-08-30T13:29:03Z"
+  },
+  {
+    "redemption_id": "red_8017",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0012",
+    "units": 450,
+    "requested_at": "2025-09-15T23:14:00Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 541.8
+    },
+    "processed_at": "2025-03-06T00:13:48Z"
+  },
+  {
+    "redemption_id": "red_8018",
+    "investor_id": "inv_1003",
+    "fund_id": "fund_0024",
+    "units": 475,
+    "requested_at": "2025-09-15T23:13:33Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 341.81
+    },
+    "processed_at": "2025-03-26T03:26:02Z"
+  },
+  {
+    "redemption_id": "red_8019",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0011",
+    "units": 281,
+    "requested_at": "2025-09-15T23:13:48Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 399.78
+    },
+    "processed_at": "2025-06-28T19:42:01Z"
+  },
+  {
+    "redemption_id": "red_8020",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0018",
+    "units": 263,
+    "requested_at": "2025-09-15T23:12:11Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 433.06
+    },
+    "processed_at": "2025-03-04T20:15:24Z"
+  },
+  {
+    "redemption_id": "red_8021",
+    "investor_id": "inv_1001",
+    "fund_id": "fund_0007",
+    "units": 345,
+    "requested_at": "2025-09-15T23:13:24Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 334.03
+    },
+    "processed_at": "2025-05-20T15:54:44Z"
+  },
+  {
+    "redemption_id": "red_8022",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0034",
+    "units": 202,
+    "requested_at": "2025-09-15T23:14:34Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 228.06
+    },
+    "processed_at": "2025-07-04T13:07:06Z"
+  },
+  {
+    "redemption_id": "red_8023",
+    "investor_id": "inv_1020",
+    "fund_id": "fund_0024",
+    "units": 250,
+    "requested_at": "2025-09-15T23:13:50Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 439.85
+    },
+    "processed_at": "2025-02-05T13:04:13Z"
+  },
+  {
+    "redemption_id": "red_8024",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0017",
+    "units": 371,
+    "requested_at": "2025-09-15T23:15:00Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 88.63
+    },
+    "processed_at": "2025-02-25T22:18:27Z"
+  },
+  {
+    "redemption_id": "red_8025",
+    "investor_id": "inv_1003",
+    "fund_id": "fund_0014",
+    "units": 360,
+    "requested_at": "2025-09-15T23:14:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 381.6
+    },
+    "processed_at": "2025-07-08T22:10:21Z"
+  },
+  {
+    "redemption_id": "red_8026",
+    "investor_id": "inv_1022",
+    "fund_id": "fund_0030",
+    "units": 298,
+    "requested_at": "2025-09-15T23:12:40Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 126.11
+    },
+    "processed_at": "2025-03-08T19:48:10Z"
+  },
+  {
+    "redemption_id": "red_8027",
+    "investor_id": "inv_1019",
+    "fund_id": "fund_0048",
+    "units": 199,
+    "requested_at": "2025-09-15T23:13:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 92.65
+    },
+    "processed_at": "2025-03-29T02:30:24Z"
+  },
+  {
+    "redemption_id": "red_8028",
+    "investor_id": "inv_1015",
+    "fund_id": "fund_0007",
+    "units": 46,
+    "requested_at": "2025-09-15T23:12:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 70.43
+    },
+    "processed_at": "2025-03-09T23:29:37Z"
+  },
+  {
+    "redemption_id": "red_8029",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0004",
+    "units": 43,
+    "requested_at": "2025-09-15T23:12:58Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 53.59
+    },
+    "processed_at": "2025-05-18T10:51:53Z"
+  },
+  {
+    "redemption_id": "red_8030",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0031",
+    "units": 61,
+    "requested_at": "2025-09-15T23:13:00Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 94.8
+    },
+    "processed_at": "2025-01-17T13:54:43Z"
+  },
+  {
+    "redemption_id": "red_8031",
+    "investor_id": "inv_1006",
+    "fund_id": "fund_0036",
+    "units": 365,
+    "requested_at": "2025-09-15T23:14:48Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 635.1
+    },
+    "processed_at": "2025-03-15T00:30:50Z"
+  },
+  {
+    "redemption_id": "red_8032",
+    "investor_id": "inv_1016",
+    "fund_id": "fund_0054",
+    "units": 50,
+    "requested_at": "2025-09-15T23:12:16Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 54.12
+    },
+    "processed_at": "2025-08-28T05:34:01Z"
+  },
+  {
+    "redemption_id": "red_8033",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0004",
+    "units": 199,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 49.57
+    },
+    "processed_at": "2025-04-30T22:29:28Z"
+  },
+  {
+    "redemption_id": "red_8034",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0055",
+    "units": 158,
+    "requested_at": "2025-09-15T23:12:01Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 32.82
+    },
+    "processed_at": "2025-08-12T21:37:38Z"
+  },
+  {
+    "redemption_id": "red_8035",
+    "investor_id": "inv_1013",
+    "fund_id": "fund_0008",
+    "units": 190,
+    "requested_at": "2025-09-15T23:14:39Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 201.23
+    },
+    "processed_at": "2025-01-16T00:21:32Z"
+  },
+  {
+    "redemption_id": "red_8036",
+    "investor_id": "inv_1032",
+    "fund_id": "fund_0028",
+    "units": 259,
+    "requested_at": "2025-09-15T23:12:20Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 383.32
+    },
+    "processed_at": "2025-06-10T09:13:41Z"
+  },
+  {
+    "redemption_id": "red_8037",
+    "investor_id": "inv_1006",
+    "fund_id": "fund_0051",
+    "units": 148,
+    "requested_at": "2025-09-15T23:12:07Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 291.57
+    },
+    "processed_at": "2025-02-17T15:37:35Z"
+  },
+  {
+    "redemption_id": "red_8038",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0048",
+    "units": 420,
+    "requested_at": "2025-09-15T23:12:40Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 617.27
+    },
+    "processed_at": "2025-06-11T10:18:05Z"
+  },
+  {
+    "redemption_id": "red_8039",
+    "investor_id": "inv_1026",
+    "fund_id": "fund_0009",
+    "units": 22,
+    "requested_at": "2025-09-15T23:14:32Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 24.64
+    },
+    "processed_at": "2025-08-24T23:09:49Z"
+  },
+  {
+    "redemption_id": "red_8040",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0069",
+    "units": 130,
+    "requested_at": "2025-09-15T23:12:43Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 83.63
+    },
+    "processed_at": "2025-06-08T20:52:15Z"
+  },
+  {
+    "redemption_id": "red_8041",
+    "investor_id": "inv_1023",
+    "fund_id": "fund_0005",
+    "units": 144,
+    "requested_at": "2025-09-15T23:13:47Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 211.33
+    },
+    "processed_at": "2025-03-03T07:36:55Z"
+  },
+  {
+    "redemption_id": "red_8042",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0073",
+    "units": 422,
+    "requested_at": "2025-09-15T23:14:57Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 100.56
+    },
+    "processed_at": "2025-04-20T17:12:32Z"
+  },
+  {
+    "redemption_id": "red_8043",
+    "investor_id": "inv_1015",
+    "fund_id": "fund_0045",
+    "units": 390,
+    "requested_at": "2025-09-15T23:12:44Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 230.14
+    },
+    "processed_at": "2025-03-11T15:15:03Z"
+  },
+  {
+    "redemption_id": "red_8044",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0008",
+    "units": 391,
+    "requested_at": "2025-09-15T23:13:25Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 713.77
+    },
+    "processed_at": "2025-09-06T15:04:52Z"
+  },
+  {
+    "redemption_id": "red_8045",
+    "investor_id": "inv_1030",
+    "fund_id": "fund_0065",
+    "units": 454,
+    "requested_at": "2025-09-15T23:13:28Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 896.6
+    },
+    "processed_at": "2025-02-20T22:01:00Z"
+  },
+  {
+    "redemption_id": "red_8046",
+    "investor_id": "inv_1023",
+    "fund_id": "fund_0036",
+    "units": 394,
+    "requested_at": "2025-09-15T23:14:50Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 281.47
+    },
+    "processed_at": "2025-01-05T03:09:03Z"
+  },
+  {
+    "redemption_id": "red_8047",
+    "investor_id": "inv_1013",
+    "fund_id": "fund_0063",
+    "units": 258,
+    "requested_at": "2025-09-15T23:14:08Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 364.86
+    },
+    "processed_at": "2025-01-01T22:45:01Z"
+  },
+  {
+    "redemption_id": "red_8048",
+    "investor_id": "inv_1001",
+    "fund_id": "fund_0050",
+    "units": 46,
+    "requested_at": "2025-09-15T23:12:13Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 87.11
+    },
+    "processed_at": "2025-03-09T20:02:42Z"
+  },
+  {
+    "redemption_id": "red_8049",
+    "investor_id": "inv_1036",
+    "fund_id": "fund_0071",
+    "units": 379,
+    "requested_at": "2025-09-15T23:14:00Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 485.08
+    },
+    "processed_at": "2025-03-20T04:50:38Z"
+  },
+  {
+    "redemption_id": "red_8050",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0027",
+    "units": 61,
+    "requested_at": "2025-09-15T23:14:50Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 112.99
+    },
+    "processed_at": "2025-02-26T20:48:27Z"
+  },
+  {
+    "redemption_id": "red_8051",
+    "investor_id": "inv_1044",
+    "fund_id": "fund_0079",
+    "units": 447,
+    "requested_at": "2025-09-15T23:12:02Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 694.37
+    },
+    "processed_at": "2025-07-10T14:20:37Z"
+  },
+  {
+    "redemption_id": "red_8052",
+    "investor_id": "inv_1049",
+    "fund_id": "fund_0017",
+    "units": 368,
+    "requested_at": "2025-09-15T23:14:36Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 599.32
+    },
+    "processed_at": "2025-01-28T10:30:15Z"
+  },
+  {
+    "redemption_id": "red_8053",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0086",
+    "units": 336,
+    "requested_at": "2025-09-15T23:13:27Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 663.9
+    },
+    "processed_at": "2025-04-26T08:29:50Z"
+  },
+  {
+    "redemption_id": "red_8054",
+    "investor_id": "inv_1009",
+    "fund_id": "fund_0038",
+    "units": 460,
+    "requested_at": "2025-09-15T23:13:10Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 601.73
+    },
+    "processed_at": "2025-08-04T09:22:26Z"
+  },
+  {
+    "redemption_id": "red_8055",
+    "investor_id": "inv_1033",
+    "fund_id": "fund_0004",
+    "units": 496,
+    "requested_at": "2025-09-15T23:14:32Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 575.41
+    },
+    "processed_at": "2025-04-19T10:51:17Z"
+  },
+  {
+    "redemption_id": "red_8056",
+    "investor_id": "inv_1048",
+    "fund_id": "fund_0085",
+    "units": 257,
+    "requested_at": "2025-09-15T23:13:25Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 348.31
+    },
+    "processed_at": "2025-01-18T07:24:09Z"
+  },
+  {
+    "redemption_id": "red_8057",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0006",
+    "units": 201,
+    "requested_at": "2025-09-15T23:12:05Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 380.15
+    },
+    "processed_at": "2025-01-03T01:52:13Z"
+  },
+  {
+    "redemption_id": "red_8058",
+    "investor_id": "inv_1042",
+    "fund_id": "fund_0005",
+    "units": 13,
+    "requested_at": "2025-09-15T23:14:41Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 24.7
+    },
+    "processed_at": "2025-06-06T08:30:19Z"
+  },
+  {
+    "redemption_id": "red_8059",
+    "investor_id": "inv_1020",
+    "fund_id": "fund_0029",
+    "units": 107,
+    "requested_at": "2025-09-15T23:12:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 101.82
+    },
+    "processed_at": "2025-01-08T16:26:26Z"
+  },
+  {
+    "redemption_id": "red_8060",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0014",
+    "units": 399,
+    "requested_at": "2025-09-15T23:14:47Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 454.38
+    },
+    "processed_at": "2025-08-01T23:32:08Z"
+  },
+  {
+    "redemption_id": "red_8061",
+    "investor_id": "inv_1055",
+    "fund_id": "fund_0066",
+    "units": 64,
+    "requested_at": "2025-09-15T23:14:06Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 67.31
+    },
+    "processed_at": "2025-09-03T22:44:35Z"
+  },
+  {
+    "redemption_id": "red_8062",
+    "investor_id": "inv_1037",
+    "fund_id": "fund_0110",
+    "units": 29,
+    "requested_at": "2025-09-15T23:14:20Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 4.15
+    },
+    "processed_at": "2025-05-26T23:57:06Z"
+  },
+  {
+    "redemption_id": "red_8063",
+    "investor_id": "inv_1016",
+    "fund_id": "fund_0089",
+    "units": 428,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 537.4
+    },
+    "processed_at": "2025-02-05T20:30:14Z"
+  },
+  {
+    "redemption_id": "red_8064",
+    "investor_id": "inv_1031",
+    "fund_id": "fund_0089",
+    "units": 254,
+    "requested_at": "2025-09-15T23:12:10Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 461.82
+    },
+    "processed_at": "2025-07-31T12:17:48Z"
+  },
+  {
+    "redemption_id": "red_8065",
+    "investor_id": "inv_1045",
+    "fund_id": "fund_0052",
+    "units": 395,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 512.35
+    },
+    "processed_at": "2025-06-26T00:10:59Z"
+  },
+  {
+    "redemption_id": "red_8066",
+    "investor_id": "inv_1058",
+    "fund_id": "fund_0101",
+    "units": 37,
+    "requested_at": "2025-09-15T23:12:26Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 67.9
+    },
+    "processed_at": "2025-01-28T23:45:53Z"
+  },
+  {
+    "redemption_id": "red_8067",
+    "investor_id": "inv_1037",
+    "fund_id": "fund_0059",
+    "units": 302,
+    "requested_at": "2025-09-15T23:14:51Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 151.91
+    },
+    "processed_at": "2025-07-15T12:11:25Z"
+  },
+  {
+    "redemption_id": "red_8068",
+    "investor_id": "inv_1057",
+    "fund_id": "fund_0128",
+    "units": 418,
+    "requested_at": "2025-09-15T23:13:09Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 57.48
+    },
+    "processed_at": "2025-06-08T21:01:58Z"
+  },
+  {
+    "redemption_id": "red_8069",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0101",
+    "units": 70,
+    "requested_at": "2025-09-15T23:12:03Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 80.3
+    },
+    "processed_at": "2025-01-27T23:47:15Z"
+  },
+  {
+    "redemption_id": "red_8070",
+    "investor_id": "inv_1035",
+    "fund_id": "fund_0003",
+    "units": 378,
+    "requested_at": "2025-09-15T23:12:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 668.15
+    },
+    "processed_at": "2025-04-13T10:46:02Z"
+  },
+  {
+    "redemption_id": "red_8071",
+    "investor_id": "inv_1024",
+    "fund_id": "fund_0025",
+    "units": 198,
+    "requested_at": "2025-09-15T23:12:51Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 232.47
+    },
+    "processed_at": "2025-09-04T18:30:41Z"
+  },
+  {
+    "redemption_id": "red_8072",
+    "investor_id": "inv_1054",
+    "fund_id": "fund_0057",
+    "units": 438,
+    "requested_at": "2025-09-15T23:13:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 303.75
+    },
+    "processed_at": "2025-05-02T16:55:56Z"
+  },
+  {
+    "redemption_id": "red_8073",
+    "investor_id": "inv_1058",
+    "fund_id": "fund_0072",
+    "units": 433,
+    "requested_at": "2025-09-15T23:14:06Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 812.35
+    },
+    "processed_at": "2025-03-01T20:45:44Z"
+  },
+  {
+    "redemption_id": "red_8074",
+    "investor_id": "inv_1032",
+    "fund_id": "fund_0043",
+    "units": 284,
+    "requested_at": "2025-09-15T23:14:30Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 159.92
+    },
+    "processed_at": "2025-04-13T01:04:21Z"
+  },
+  {
+    "redemption_id": "red_8075",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0127",
+    "units": 488,
+    "requested_at": "2025-09-15T23:14:25Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 296.66
+    },
+    "processed_at": "2025-01-31T13:35:45Z"
+  },
+  {
+    "redemption_id": "red_8076",
+    "investor_id": "inv_1040",
+    "fund_id": "fund_0090",
+    "units": 135,
+    "requested_at": "2025-09-15T23:13:46Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 190.89
+    },
+    "processed_at": "2025-03-14T12:26:54Z"
+  },
+  {
+    "redemption_id": "red_8077",
+    "investor_id": "inv_1013",
+    "fund_id": "fund_0093",
+    "units": 197,
+    "requested_at": "2025-09-15T23:13:38Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 44.25
+    },
+    "processed_at": "2025-06-10T21:31:23Z"
+  },
+  {
+    "redemption_id": "red_8078",
+    "investor_id": "inv_1044",
+    "fund_id": "fund_0140",
+    "units": 168,
+    "requested_at": "2025-09-15T23:13:46Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 101.54
+    },
+    "processed_at": "2025-04-16T20:55:16Z"
+  },
+  {
+    "redemption_id": "red_8079",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0093",
+    "units": 243,
+    "requested_at": "2025-09-15T23:15:00Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 232.24
+    },
+    "processed_at": "2025-07-11T03:04:01Z"
+  },
+  {
+    "redemption_id": "red_8080",
+    "investor_id": "inv_1019",
+    "fund_id": "fund_0060",
+    "units": 440,
+    "requested_at": "2025-09-15T23:13:23Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 680.55
+    },
+    "processed_at": "2025-04-12T17:07:46Z"
+  },
+  {
+    "redemption_id": "red_8081",
+    "investor_id": "inv_1068",
+    "fund_id": "fund_0051",
+    "units": 55,
+    "requested_at": "2025-09-15T23:14:04Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 105.91
+    },
+    "processed_at": "2025-07-08T08:00:41Z"
+  },
+  {
+    "redemption_id": "red_8082",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0072",
+    "units": 163,
+    "requested_at": "2025-09-15T23:12:15Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 295.47
+    },
+    "processed_at": "2025-06-28T05:42:08Z"
+  },
+  {
+    "redemption_id": "red_8083",
+    "investor_id": "inv_1006",
+    "fund_id": "fund_0042",
+    "units": 260,
+    "requested_at": "2025-09-15T23:13:04Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 394.68
+    },
+    "processed_at": "2025-01-21T18:45:26Z"
+  },
+  {
+    "redemption_id": "red_8084",
+    "investor_id": "inv_1029",
+    "fund_id": "fund_0085",
+    "units": 12,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 22.84
+    },
+    "processed_at": "2025-04-21T16:50:56Z"
+  },
+  {
+    "redemption_id": "red_8085",
+    "investor_id": "inv_1036",
+    "fund_id": "fund_0128",
+    "units": 343,
+    "requested_at": "2025-09-15T23:15:01Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 359.6
+    },
+    "processed_at": "2025-06-17T04:56:24Z"
+  },
+  {
+    "redemption_id": "red_8086",
+    "investor_id": "inv_1049",
+    "fund_id": "fund_0144",
+    "units": 419,
+    "requested_at": "2025-09-15T23:14:07Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 196.13
+    },
+    "processed_at": "2025-08-04T03:35:13Z"
+  },
+  {
+    "redemption_id": "red_8087",
+    "investor_id": "inv_1073",
+    "fund_id": "fund_0089",
+    "units": 437,
+    "requested_at": "2025-09-15T23:12:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 737.61
+    },
+    "processed_at": "2025-02-27T06:57:34Z"
+  },
+  {
+    "redemption_id": "red_8088",
+    "investor_id": "inv_1050",
+    "fund_id": "fund_0011",
+    "units": 44,
+    "requested_at": "2025-09-15T23:14:23Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 42.07
+    },
+    "processed_at": "2025-05-28T08:34:35Z"
+  },
+  {
+    "redemption_id": "red_8089",
+    "investor_id": "inv_1067",
+    "fund_id": "fund_0119",
+    "units": 286,
+    "requested_at": "2025-09-15T23:14:01Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 110.77
+    },
+    "processed_at": "2025-05-02T10:58:47Z"
+  },
+  {
+    "redemption_id": "red_8090",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0065",
+    "units": 322,
+    "requested_at": "2025-09-15T23:14:53Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 298.27
+    },
+    "processed_at": "2025-06-18T16:05:14Z"
+  },
+  {
+    "redemption_id": "red_8091",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0026",
+    "units": 461,
+    "requested_at": "2025-09-15T23:12:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 165.08
+    },
+    "processed_at": "2025-07-26T15:37:37Z"
+  },
+  {
+    "redemption_id": "red_8092",
+    "investor_id": "inv_1062",
+    "fund_id": "fund_0121",
+    "units": 283,
+    "requested_at": "2025-09-15T23:14:03Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 444.17
+    },
+    "processed_at": "2025-04-22T14:33:22Z"
+  },
+  {
+    "redemption_id": "red_8093",
+    "investor_id": "inv_1089",
+    "fund_id": "fund_0149",
+    "units": 207,
+    "requested_at": "2025-09-15T23:14:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 395.02
+    },
+    "processed_at": "2025-06-19T12:39:36Z"
+  },
+  {
+    "redemption_id": "red_8094",
+    "investor_id": "inv_1021",
+    "fund_id": "fund_0141",
+    "units": 301,
+    "requested_at": "2025-09-15T23:14:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 65.35
+    },
+    "processed_at": "2025-01-22T19:04:53Z"
+  },
+  {
+    "redemption_id": "red_8095",
+    "investor_id": "inv_1085",
+    "fund_id": "fund_0135",
+    "units": 220,
+    "requested_at": "2025-09-15T23:14:23Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 120.82
+    },
+    "processed_at": "2025-01-15T01:02:35Z"
+  },
+  {
+    "redemption_id": "red_8096",
+    "investor_id": "inv_1032",
+    "fund_id": "fund_0109",
+    "units": 343,
+    "requested_at": "2025-09-15T23:14:22Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 447.68
+    },
+    "processed_at": "2025-06-03T00:11:12Z"
+  },
+  {
+    "redemption_id": "red_8097",
+    "investor_id": "inv_1038",
+    "fund_id": "fund_0083",
+    "units": 432,
+    "requested_at": "2025-09-15T23:15:00Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 632.79
+    },
+    "processed_at": "2025-09-08T06:00:10Z"
+  },
+  {
+    "redemption_id": "red_8098",
+    "investor_id": "inv_1020",
+    "fund_id": "fund_0011",
+    "units": 234,
+    "requested_at": "2025-09-15T23:12:26Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 443.31
+    },
+    "processed_at": "2025-04-21T02:03:40Z"
+  },
+  {
+    "redemption_id": "red_8099",
+    "investor_id": "inv_1029",
+    "fund_id": "fund_0039",
+    "units": 362,
+    "requested_at": "2025-09-15T23:13:11Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 270.67
+    },
+    "processed_at": "2025-05-27T20:55:10Z"
+  },
+  {
+    "redemption_id": "red_8100",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0169",
+    "units": 167,
+    "requested_at": "2025-09-15T23:12:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 150.45
+    },
+    "processed_at": "2025-07-31T13:02:13Z"
+  },
+  {
+    "redemption_id": "red_8101",
+    "investor_id": "inv_1009",
+    "fund_id": "fund_0049",
+    "units": 384,
+    "requested_at": "2025-09-15T23:12:26Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 62.17
+    },
+    "processed_at": "2025-02-15T17:44:47Z"
+  },
+  {
+    "redemption_id": "red_8102",
+    "investor_id": "inv_1093",
+    "fund_id": "fund_0159",
+    "units": 357,
+    "requested_at": "2025-09-15T23:12:04Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 607.11
+    },
+    "processed_at": "2025-03-19T15:51:34Z"
+  },
+  {
+    "redemption_id": "red_8103",
+    "investor_id": "inv_1038",
+    "fund_id": "fund_0018",
+    "units": 173,
+    "requested_at": "2025-09-15T23:13:12Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 287.51
+    },
+    "processed_at": "2025-06-04T13:56:45Z"
+  },
+  {
+    "redemption_id": "red_8104",
+    "investor_id": "inv_1047",
+    "fund_id": "fund_0138",
+    "units": 332,
+    "requested_at": "2025-09-15T23:12:27Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 384.36
+    },
+    "processed_at": "2025-08-10T22:18:51Z"
+  },
+  {
+    "redemption_id": "red_8105",
+    "investor_id": "inv_1088",
+    "fund_id": "fund_0162",
+    "units": 380,
+    "requested_at": "2025-09-15T23:12:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 311.87
+    },
+    "processed_at": "2025-06-07T02:58:53Z"
+  },
+  {
+    "redemption_id": "red_8106",
+    "investor_id": "inv_1065",
+    "fund_id": "fund_0099",
+    "units": 69,
+    "requested_at": "2025-09-15T23:13:06Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 124.1
+    },
+    "processed_at": "2025-05-11T23:04:05Z"
+  },
+  {
+    "redemption_id": "red_8107",
+    "investor_id": "inv_1029",
+    "fund_id": "fund_0043",
+    "units": 376,
+    "requested_at": "2025-09-15T23:12:30Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 638.9
+    },
+    "processed_at": "2025-03-21T14:23:26Z"
+  },
+  {
+    "redemption_id": "red_8108",
+    "investor_id": "inv_1061",
+    "fund_id": "fund_0047",
+    "units": 402,
+    "requested_at": "2025-09-15T23:12:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 480.11
+    },
+    "processed_at": "2025-04-05T21:45:33Z"
+  },
+  {
+    "redemption_id": "red_8109",
+    "investor_id": "inv_1049",
+    "fund_id": "fund_0045",
+    "units": 86,
+    "requested_at": "2025-09-15T23:12:44Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 147.63
+    },
+    "processed_at": "2025-02-11T10:56:40Z"
+  },
+  {
+    "redemption_id": "red_8110",
+    "investor_id": "inv_1022",
+    "fund_id": "fund_0017",
+    "units": 408,
+    "requested_at": "2025-09-15T23:13:29Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 574.59
+    },
+    "processed_at": "2025-05-16T23:28:45Z"
+  },
+  {
+    "redemption_id": "red_8111",
+    "investor_id": "inv_1106",
+    "fund_id": "fund_0058",
+    "units": 346,
+    "requested_at": "2025-09-15T23:13:25Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 379.22
+    },
+    "processed_at": "2025-02-23T16:10:04Z"
+  },
+  {
+    "redemption_id": "red_8112",
+    "investor_id": "inv_1057",
+    "fund_id": "fund_0042",
+    "units": 249,
+    "requested_at": "2025-09-15T23:14:04Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 261.28
+    },
+    "processed_at": "2025-09-01T21:38:34Z"
+  },
+  {
+    "redemption_id": "red_8113",
+    "investor_id": "inv_1105",
+    "fund_id": "fund_0094",
+    "units": 42,
+    "requested_at": "2025-09-15T23:14:33Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 34.26
+    },
+    "processed_at": "2025-03-27T23:45:55Z"
+  },
+  {
+    "redemption_id": "red_8114",
+    "investor_id": "inv_1088",
+    "fund_id": "fund_0158",
+    "units": 99,
+    "requested_at": "2025-09-15T23:12:07Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 124.12
+    },
+    "processed_at": "2025-04-05T05:35:42Z"
+  },
+  {
+    "redemption_id": "red_8115",
+    "investor_id": "inv_1081",
+    "fund_id": "fund_0205",
+    "units": 424,
+    "requested_at": "2025-09-15T23:12:29Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 176.89
+    },
+    "processed_at": "2025-01-31T22:26:33Z"
+  },
+  {
+    "redemption_id": "red_8116",
+    "investor_id": "inv_1054",
+    "fund_id": "fund_0080",
+    "units": 162,
+    "requested_at": "2025-09-15T23:14:48Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 320.57
+    },
+    "processed_at": "2025-07-29T11:11:22Z"
+  },
+  {
+    "redemption_id": "red_8117",
+    "investor_id": "inv_1018",
+    "fund_id": "fund_0186",
+    "units": 190,
+    "requested_at": "2025-09-15T23:13:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 19.57
+    },
+    "processed_at": "2025-06-06T02:01:44Z"
+  },
+  {
+    "redemption_id": "red_8118",
+    "investor_id": "inv_1001",
+    "fund_id": "fund_0003",
+    "units": 371,
+    "requested_at": "2025-09-15T23:14:53Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 64.0
+    },
+    "processed_at": "2025-05-05T23:38:16Z"
+  },
+  {
+    "redemption_id": "red_8119",
+    "investor_id": "inv_1009",
+    "fund_id": "fund_0193",
+    "units": 255,
+    "requested_at": "2025-09-15T23:13:32Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 235.16
+    },
+    "processed_at": "2025-08-01T23:59:37Z"
+  },
+  {
+    "redemption_id": "red_8120",
+    "investor_id": "inv_1079",
+    "fund_id": "fund_0057",
+    "units": 251,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 43.35
+    },
+    "processed_at": "2025-02-01T00:28:20Z"
+  },
+  {
+    "redemption_id": "red_8121",
+    "investor_id": "inv_1119",
+    "fund_id": "fund_0198",
+    "units": 340,
+    "requested_at": "2025-09-15T23:13:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 563.18
+    },
+    "processed_at": "2025-03-26T14:17:50Z"
+  },
+  {
+    "redemption_id": "red_8122",
+    "investor_id": "inv_1118",
+    "fund_id": "fund_0150",
+    "units": 207,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 340.35
+    },
+    "processed_at": "2025-04-03T16:28:01Z"
+  },
+  {
+    "redemption_id": "red_8123",
+    "investor_id": "inv_1105",
+    "fund_id": "fund_0073",
+    "units": 128,
+    "requested_at": "2025-09-15T23:13:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 77.17
+    },
+    "processed_at": "2025-06-13T21:34:30Z"
+  },
+  {
+    "redemption_id": "red_8124",
+    "investor_id": "inv_1115",
+    "fund_id": "fund_0078",
+    "units": 122,
+    "requested_at": "2025-09-15T23:14:07Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 46.56
+    },
+    "processed_at": "2025-09-05T12:47:10Z"
+  },
+  {
+    "redemption_id": "red_8125",
+    "investor_id": "inv_1115",
+    "fund_id": "fund_0082",
+    "units": 251,
+    "requested_at": "2025-09-15T23:12:12Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 341.28
+    },
+    "processed_at": "2025-05-30T23:52:03Z"
+  },
+  {
+    "redemption_id": "red_8126",
+    "investor_id": "inv_1104",
+    "fund_id": "fund_0212",
+    "units": 96,
+    "requested_at": "2025-09-15T23:12:54Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 176.88
+    },
+    "processed_at": "2025-08-21T13:30:48Z"
+  },
+  {
+    "redemption_id": "red_8127",
+    "investor_id": "inv_1057",
+    "fund_id": "fund_0069",
+    "units": 115,
+    "requested_at": "2025-09-15T23:14:10Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 65.54
+    },
+    "processed_at": "2025-07-14T23:57:16Z"
+  },
+  {
+    "redemption_id": "red_8128",
+    "investor_id": "inv_1056",
+    "fund_id": "fund_0081",
+    "units": 65,
+    "requested_at": "2025-09-15T23:13:33Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 9.31
+    },
+    "processed_at": "2025-07-04T06:18:42Z"
+  },
+  {
+    "redemption_id": "red_8129",
+    "investor_id": "inv_1061",
+    "fund_id": "fund_0007",
+    "units": 114,
+    "requested_at": "2025-09-15T23:14:49Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 209.93
+    },
+    "processed_at": "2025-03-24T04:57:04Z"
+  },
+  {
+    "redemption_id": "red_8130",
+    "investor_id": "inv_1059",
+    "fund_id": "fund_0045",
+    "units": 100,
+    "requested_at": "2025-09-15T23:14:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 40.69
+    },
+    "processed_at": "2025-02-14T06:00:11Z"
+  },
+  {
+    "redemption_id": "red_8131",
+    "investor_id": "inv_1038",
+    "fund_id": "fund_0006",
+    "units": 386,
+    "requested_at": "2025-09-15T23:14:30Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 583.28
+    },
+    "processed_at": "2025-06-26T20:47:22Z"
+  },
+  {
+    "redemption_id": "red_8132",
+    "investor_id": "inv_1093",
+    "fund_id": "fund_0015",
+    "units": 63,
+    "requested_at": "2025-09-15T23:15:00Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 70.36
+    },
+    "processed_at": "2025-01-21T16:08:40Z"
+  },
+  {
+    "redemption_id": "red_8133",
+    "investor_id": "inv_1099",
+    "fund_id": "fund_0076",
+    "units": 292,
+    "requested_at": "2025-09-15T23:13:47Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 456.16
+    },
+    "processed_at": "2025-01-14T08:43:07Z"
+  },
+  {
+    "redemption_id": "red_8134",
+    "investor_id": "inv_1020",
+    "fund_id": "fund_0134",
+    "units": 310,
+    "requested_at": "2025-09-15T23:14:47Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 182.25
+    },
+    "processed_at": "2025-04-19T01:59:23Z"
+  },
+  {
+    "redemption_id": "red_8135",
+    "investor_id": "inv_1003",
+    "fund_id": "fund_0175",
+    "units": 403,
+    "requested_at": "2025-09-15T23:13:50Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 306.68
+    },
+    "processed_at": "2025-01-30T21:11:42Z"
+  },
+  {
+    "redemption_id": "red_8136",
+    "investor_id": "inv_1036",
+    "fund_id": "fund_0103",
+    "units": 50,
+    "requested_at": "2025-09-15T23:14:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 65.52
+    },
+    "processed_at": "2025-09-14T14:11:24Z"
+  },
+  {
+    "redemption_id": "red_8137",
+    "investor_id": "inv_1122",
+    "fund_id": "fund_0068",
+    "units": 286,
+    "requested_at": "2025-09-15T23:14:15Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 158.13
+    },
+    "processed_at": "2025-01-16T16:29:13Z"
+  },
+  {
+    "redemption_id": "red_8138",
+    "investor_id": "inv_1102",
+    "fund_id": "fund_0107",
+    "units": 308,
+    "requested_at": "2025-09-15T23:12:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 479.37
+    },
+    "processed_at": "2025-02-22T11:54:07Z"
+  },
+  {
+    "redemption_id": "red_8139",
+    "investor_id": "inv_1132",
+    "fund_id": "fund_0004",
+    "units": 94,
+    "requested_at": "2025-09-15T23:13:48Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 174.75
+    },
+    "processed_at": "2025-07-16T21:48:13Z"
+  },
+  {
+    "redemption_id": "red_8140",
+    "investor_id": "inv_1117",
+    "fund_id": "fund_0026",
+    "units": 55,
+    "requested_at": "2025-09-15T23:14:48Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 20.85
+    },
+    "processed_at": "2025-02-24T11:25:52Z"
+  },
+  {
+    "redemption_id": "red_8141",
+    "investor_id": "inv_1083",
+    "fund_id": "fund_0092",
+    "units": 11,
+    "requested_at": "2025-09-15T23:13:55Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 6.49
+    },
+    "processed_at": "2025-01-18T09:42:16Z"
+  },
+  {
+    "redemption_id": "red_8142",
+    "investor_id": "inv_1070",
+    "fund_id": "fund_0223",
+    "units": 97,
+    "requested_at": "2025-09-15T23:13:46Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 73.33
+    },
+    "processed_at": "2025-01-05T22:02:29Z"
+  },
+  {
+    "redemption_id": "red_8143",
+    "investor_id": "inv_1112",
+    "fund_id": "fund_0101",
+    "units": 134,
+    "requested_at": "2025-09-15T23:13:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 114.05
+    },
+    "processed_at": "2025-01-09T23:35:58Z"
+  },
+  {
+    "redemption_id": "red_8144",
+    "investor_id": "inv_1043",
+    "fund_id": "fund_0072",
+    "units": 173,
+    "requested_at": "2025-09-15T23:12:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 241.32
+    },
+    "processed_at": "2025-03-23T01:12:49Z"
+  },
+  {
+    "redemption_id": "red_8145",
+    "investor_id": "inv_1049",
+    "fund_id": "fund_0175",
+    "units": 87,
+    "requested_at": "2025-09-15T23:12:35Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 105.05
+    },
+    "processed_at": "2025-01-27T16:07:12Z"
+  },
+  {
+    "redemption_id": "red_8146",
+    "investor_id": "inv_1093",
+    "fund_id": "fund_0034",
+    "units": 107,
+    "requested_at": "2025-09-15T23:13:47Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 12.51
+    },
+    "processed_at": "2025-05-04T16:42:21Z"
+  },
+  {
+    "redemption_id": "red_8147",
+    "investor_id": "inv_1055",
+    "fund_id": "fund_0270",
+    "units": 320,
+    "requested_at": "2025-09-15T23:12:57Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 463.36
+    },
+    "processed_at": "2025-01-23T23:05:04Z"
+  },
+  {
+    "redemption_id": "red_8148",
+    "investor_id": "inv_1032",
+    "fund_id": "fund_0040",
+    "units": 475,
+    "requested_at": "2025-09-15T23:13:25Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 433.06
+    },
+    "processed_at": "2025-03-19T01:32:51Z"
+  },
+  {
+    "redemption_id": "red_8149",
+    "investor_id": "inv_1144",
+    "fund_id": "fund_0245",
+    "units": 464,
+    "requested_at": "2025-09-15T23:12:05Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 431.8
+    },
+    "processed_at": "2025-02-15T14:20:10Z"
+  },
+  {
+    "redemption_id": "red_8150",
+    "investor_id": "inv_1146",
+    "fund_id": "fund_0243",
+    "units": 491,
+    "requested_at": "2025-09-15T23:12:04Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 86.61
+    },
+    "processed_at": "2025-03-02T19:20:10Z"
+  },
+  {
+    "redemption_id": "red_8151",
+    "investor_id": "inv_1039",
+    "fund_id": "fund_0053",
+    "units": 135,
+    "requested_at": "2025-09-15T23:13:13Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 23.68
+    },
+    "processed_at": "2025-08-12T05:04:36Z"
+  },
+  {
+    "redemption_id": "red_8152",
+    "investor_id": "inv_1055",
+    "fund_id": "fund_0287",
+    "units": 105,
+    "requested_at": "2025-09-15T23:13:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 148.69
+    },
+    "processed_at": "2025-07-24T01:52:15Z"
+  },
+  {
+    "redemption_id": "red_8153",
+    "investor_id": "inv_1105",
+    "fund_id": "fund_0025",
+    "units": 472,
+    "requested_at": "2025-09-15T23:14:40Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 241.43
+    },
+    "processed_at": "2025-05-27T00:37:04Z"
+  },
+  {
+    "redemption_id": "red_8154",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0150",
+    "units": 91,
+    "requested_at": "2025-09-15T23:12:36Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 77.02
+    },
+    "processed_at": "2025-08-10T21:49:45Z"
+  },
+  {
+    "redemption_id": "red_8155",
+    "investor_id": "inv_1045",
+    "fund_id": "fund_0186",
+    "units": 307,
+    "requested_at": "2025-09-15T23:13:05Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 95.14
+    },
+    "processed_at": "2025-06-03T21:51:24Z"
+  },
+  {
+    "redemption_id": "red_8156",
+    "investor_id": "inv_1002",
+    "fund_id": "fund_0051",
+    "units": 376,
+    "requested_at": "2025-09-15T23:13:18Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 410.14
+    },
+    "processed_at": "2025-04-04T07:13:36Z"
+  },
+  {
+    "redemption_id": "red_8157",
+    "investor_id": "inv_1122",
+    "fund_id": "fund_0145",
+    "units": 484,
+    "requested_at": "2025-09-15T23:14:28Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 441.07
+    },
+    "processed_at": "2025-03-26T13:13:57Z"
+  },
+  {
+    "redemption_id": "red_8158",
+    "investor_id": "inv_1015",
+    "fund_id": "fund_0028",
+    "units": 172,
+    "requested_at": "2025-09-15T23:13:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 108.08
+    },
+    "processed_at": "2025-08-21T03:22:41Z"
+  },
+  {
+    "redemption_id": "red_8159",
+    "investor_id": "inv_1119",
+    "fund_id": "fund_0267",
+    "units": 470,
+    "requested_at": "2025-09-15T23:12:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 769.72
+    },
+    "processed_at": "2025-08-07T18:41:58Z"
+  },
+  {
+    "redemption_id": "red_8160",
+    "investor_id": "inv_1101",
+    "fund_id": "fund_0211",
+    "units": 390,
+    "requested_at": "2025-09-15T23:12:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 488.51
+    },
+    "processed_at": "2025-04-29T08:09:55Z"
+  },
+  {
+    "redemption_id": "red_8161",
+    "investor_id": "inv_1015",
+    "fund_id": "fund_0003",
+    "units": 205,
+    "requested_at": "2025-09-15T23:14:40Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 334.81
+    },
+    "processed_at": "2025-02-18T16:37:19Z"
+  },
+  {
+    "redemption_id": "red_8162",
+    "investor_id": "inv_1112",
+    "fund_id": "fund_0263",
+    "units": 180,
+    "requested_at": "2025-09-15T23:13:23Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 65.72
+    },
+    "processed_at": "2025-06-21T04:31:41Z"
+  },
+  {
+    "redemption_id": "red_8163",
+    "investor_id": "inv_1059",
+    "fund_id": "fund_0004",
+    "units": 448,
+    "requested_at": "2025-09-15T23:14:15Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 149.45
+    },
+    "processed_at": "2025-07-12T16:29:40Z"
+  },
+  {
+    "redemption_id": "red_8164",
+    "investor_id": "inv_1048",
+    "fund_id": "fund_0094",
+    "units": 259,
+    "requested_at": "2025-09-15T23:14:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 374.7
+    },
+    "processed_at": "2025-05-17T13:47:59Z"
+  },
+  {
+    "redemption_id": "red_8165",
+    "investor_id": "inv_1067",
+    "fund_id": "fund_0110",
+    "units": 495,
+    "requested_at": "2025-09-15T23:14:48Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 191.42
+    },
+    "processed_at": "2025-03-18T06:34:49Z"
+  },
+  {
+    "redemption_id": "red_8166",
+    "investor_id": "inv_1061",
+    "fund_id": "fund_0056",
+    "units": 161,
+    "requested_at": "2025-09-15T23:14:14Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 286.21
+    },
+    "processed_at": "2025-08-23T16:02:32Z"
+  },
+  {
+    "redemption_id": "red_8167",
+    "investor_id": "inv_1001",
+    "fund_id": "fund_0287",
+    "units": 205,
+    "requested_at": "2025-09-15T23:13:02Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 109.55
+    },
+    "processed_at": "2025-04-05T22:31:20Z"
+  },
+  {
+    "redemption_id": "red_8168",
+    "investor_id": "inv_1070",
+    "fund_id": "fund_0227",
+    "units": 289,
+    "requested_at": "2025-09-15T23:12:56Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 260.56
+    },
+    "processed_at": "2025-09-03T20:32:44Z"
+  },
+  {
+    "redemption_id": "red_8169",
+    "investor_id": "inv_1019",
+    "fund_id": "fund_0237",
+    "units": 408,
+    "requested_at": "2025-09-15T23:14:49Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 409.8
+    },
+    "processed_at": "2025-06-02T13:10:01Z"
+  },
+  {
+    "redemption_id": "red_8170",
+    "investor_id": "inv_1122",
+    "fund_id": "fund_0071",
+    "units": 214,
+    "requested_at": "2025-09-15T23:13:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 156.75
+    },
+    "processed_at": "2025-02-27T11:47:26Z"
+  },
+  {
+    "redemption_id": "red_8171",
+    "investor_id": "inv_1097",
+    "fund_id": "fund_0024",
+    "units": 130,
+    "requested_at": "2025-09-15T23:13:15Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 139.37
+    },
+    "processed_at": "2025-01-20T07:02:19Z"
+  },
+  {
+    "redemption_id": "red_8172",
+    "investor_id": "inv_1163",
+    "fund_id": "fund_0099",
+    "units": 172,
+    "requested_at": "2025-09-15T23:13:18Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 258.46
+    },
+    "processed_at": "2025-09-08T09:40:59Z"
+  },
+  {
+    "redemption_id": "red_8173",
+    "investor_id": "inv_1134",
+    "fund_id": "fund_0309",
+    "units": 427,
+    "requested_at": "2025-09-15T23:13:05Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 672.57
+    },
+    "processed_at": "2025-03-02T14:18:09Z"
+  },
+  {
+    "redemption_id": "red_8174",
+    "investor_id": "inv_1139",
+    "fund_id": "fund_0284",
+    "units": 306,
+    "requested_at": "2025-09-15T23:14:14Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 36.2
+    },
+    "processed_at": "2025-02-26T20:47:30Z"
+  },
+  {
+    "redemption_id": "red_8175",
+    "investor_id": "inv_1085",
+    "fund_id": "fund_0189",
+    "units": 126,
+    "requested_at": "2025-09-15T23:12:14Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 130.59
+    },
+    "processed_at": "2025-05-09T08:43:23Z"
+  },
+  {
+    "redemption_id": "red_8176",
+    "investor_id": "inv_1149",
+    "fund_id": "fund_0221",
+    "units": 335,
+    "requested_at": "2025-09-15T23:13:21Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 459.12
+    },
+    "processed_at": "2025-02-21T14:55:55Z"
+  },
+  {
+    "redemption_id": "red_8177",
+    "investor_id": "inv_1086",
+    "fund_id": "fund_0070",
+    "units": 468,
+    "requested_at": "2025-09-15T23:12:09Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 148.96
+    },
+    "processed_at": "2025-06-04T23:15:32Z"
+  },
+  {
+    "redemption_id": "red_8178",
+    "investor_id": "inv_1064",
+    "fund_id": "fund_0119",
+    "units": 192,
+    "requested_at": "2025-09-15T23:14:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 106.23
+    },
+    "processed_at": "2025-02-11T22:24:52Z"
+  },
+  {
+    "redemption_id": "red_8179",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0296",
+    "units": 69,
+    "requested_at": "2025-09-15T23:12:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 23.27
+    },
+    "processed_at": "2025-06-13T21:42:14Z"
+  },
+  {
+    "redemption_id": "red_8180",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0264",
+    "units": 406,
+    "requested_at": "2025-09-15T23:13:49Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 422.81
+    },
+    "processed_at": "2025-05-27T01:27:17Z"
+  },
+  {
+    "redemption_id": "red_8181",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0303",
+    "units": 331,
+    "requested_at": "2025-09-15T23:13:19Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 370.75
+    },
+    "processed_at": "2025-09-13T14:27:37Z"
+  },
+  {
+    "redemption_id": "red_8182",
+    "investor_id": "inv_1094",
+    "fund_id": "fund_0347",
+    "units": 332,
+    "requested_at": "2025-09-15T23:13:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 252.39
+    },
+    "processed_at": "2025-05-07T15:52:16Z"
+  },
+  {
+    "redemption_id": "red_8183",
+    "investor_id": "inv_1123",
+    "fund_id": "fund_0069",
+    "units": 122,
+    "requested_at": "2025-09-15T23:13:33Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 177.57
+    },
+    "processed_at": "2025-02-26T22:07:43Z"
+  },
+  {
+    "redemption_id": "red_8184",
+    "investor_id": "inv_1104",
+    "fund_id": "fund_0331",
+    "units": 316,
+    "requested_at": "2025-09-15T23:14:27Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 215.32
+    },
+    "processed_at": "2025-08-23T09:36:45Z"
+  },
+  {
+    "redemption_id": "red_8185",
+    "investor_id": "inv_1080",
+    "fund_id": "fund_0349",
+    "units": 28,
+    "requested_at": "2025-09-15T23:13:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 4.84
+    },
+    "processed_at": "2025-07-26T04:49:15Z"
+  },
+  {
+    "redemption_id": "red_8186",
+    "investor_id": "inv_1164",
+    "fund_id": "fund_0345",
+    "units": 229,
+    "requested_at": "2025-09-15T23:14:11Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 124.21
+    },
+    "processed_at": "2025-02-20T23:13:36Z"
+  },
+  {
+    "redemption_id": "red_8187",
+    "investor_id": "inv_1015",
+    "fund_id": "fund_0312",
+    "units": 222,
+    "requested_at": "2025-09-15T23:14:34Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 88.29
+    },
+    "processed_at": "2025-08-18T09:39:54Z"
+  },
+  {
+    "redemption_id": "red_8188",
+    "investor_id": "inv_1103",
+    "fund_id": "fund_0045",
+    "units": 398,
+    "requested_at": "2025-09-15T23:13:10Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 420.05
+    },
+    "processed_at": "2025-02-14T03:09:07Z"
+  },
+  {
+    "redemption_id": "red_8189",
+    "investor_id": "inv_1099",
+    "fund_id": "fund_0167",
+    "units": 19,
+    "requested_at": "2025-09-15T23:12:46Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 25.46
+    },
+    "processed_at": "2025-02-04T19:37:44Z"
+  },
+  {
+    "redemption_id": "red_8190",
+    "investor_id": "inv_1120",
+    "fund_id": "fund_0149",
+    "units": 17,
+    "requested_at": "2025-09-15T23:14:12Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 18.03
+    },
+    "processed_at": "2025-04-03T02:54:56Z"
+  },
+  {
+    "redemption_id": "red_8191",
+    "investor_id": "inv_1187",
+    "fund_id": "fund_0000",
+    "units": 207,
+    "requested_at": "2025-09-15T23:12:23Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 28.32
+    },
+    "processed_at": "2025-02-24T02:01:28Z"
+  },
+  {
+    "redemption_id": "red_8192",
+    "investor_id": "inv_1098",
+    "fund_id": "fund_0162",
+    "units": 181,
+    "requested_at": "2025-09-15T23:14:47Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 213.83
+    },
+    "processed_at": "2025-07-16T11:08:01Z"
+  },
+  {
+    "redemption_id": "red_8193",
+    "investor_id": "inv_1159",
+    "fund_id": "fund_0065",
+    "units": 152,
+    "requested_at": "2025-09-15T23:12:44Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 300.05
+    },
+    "processed_at": "2025-04-20T02:49:55Z"
+  },
+  {
+    "redemption_id": "red_8194",
+    "investor_id": "inv_1150",
+    "fund_id": "fund_0139",
+    "units": 365,
+    "requested_at": "2025-09-15T23:13:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 326.02
+    },
+    "processed_at": "2025-04-09T09:52:43Z"
+  },
+  {
+    "redemption_id": "red_8195",
+    "investor_id": "inv_1044",
+    "fund_id": "fund_0296",
+    "units": 446,
+    "requested_at": "2025-09-15T23:13:37Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 610.17
+    },
+    "processed_at": "2025-05-31T01:36:58Z"
+  },
+  {
+    "redemption_id": "red_8196",
+    "investor_id": "inv_1089",
+    "fund_id": "fund_0107",
+    "units": 127,
+    "requested_at": "2025-09-15T23:14:58Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 46.62
+    },
+    "processed_at": "2025-02-19T13:23:12Z"
+  },
+  {
+    "redemption_id": "red_8197",
+    "investor_id": "inv_1165",
+    "fund_id": "fund_0079",
+    "units": 138,
+    "requested_at": "2025-09-15T23:14:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 197.46
+    },
+    "processed_at": "2025-01-19T13:36:01Z"
+  },
+  {
+    "redemption_id": "red_8198",
+    "investor_id": "inv_1056",
+    "fund_id": "fund_0283",
+    "units": 280,
+    "requested_at": "2025-09-15T23:12:33Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 106.74
+    },
+    "processed_at": "2025-08-04T23:26:49Z"
+  },
+  {
+    "redemption_id": "red_8199",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0260",
+    "units": 496,
+    "requested_at": "2025-09-15T23:14:07Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 722.92
+    },
+    "processed_at": "2025-03-29T02:49:31Z"
+  },
+  {
+    "redemption_id": "red_8200",
+    "investor_id": "inv_1022",
+    "fund_id": "fund_0243",
+    "units": 130,
+    "requested_at": "2025-09-15T23:12:49Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 69.93
+    },
+    "processed_at": "2025-05-19T21:35:16Z"
+  },
+  {
+    "redemption_id": "red_8201",
+    "investor_id": "inv_1020",
+    "fund_id": "fund_0171",
+    "units": 89,
+    "requested_at": "2025-09-15T23:14:14Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 34.43
+    },
+    "processed_at": "2025-04-10T08:15:12Z"
+  },
+  {
+    "redemption_id": "red_8202",
+    "investor_id": "inv_1090",
+    "fund_id": "fund_0188",
+    "units": 203,
+    "requested_at": "2025-09-15T23:12:26Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 105.95
+    },
+    "processed_at": "2025-06-13T17:21:37Z"
+  },
+  {
+    "redemption_id": "red_8203",
+    "investor_id": "inv_1085",
+    "fund_id": "fund_0310",
+    "units": 309,
+    "requested_at": "2025-09-15T23:14:03Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 559.94
+    },
+    "processed_at": "2025-05-18T02:22:06Z"
+  },
+  {
+    "redemption_id": "red_8204",
+    "investor_id": "inv_1056",
+    "fund_id": "fund_0055",
+    "units": 415,
+    "requested_at": "2025-09-15T23:13:25Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 825.44
+    },
+    "processed_at": "2025-02-19T12:52:33Z"
+  },
+  {
+    "redemption_id": "red_8205",
+    "investor_id": "inv_1204",
+    "fund_id": "fund_0060",
+    "units": 145,
+    "requested_at": "2025-09-15T23:14:02Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 270.27
+    },
+    "processed_at": "2025-02-01T10:06:41Z"
+  },
+  {
+    "redemption_id": "red_8206",
+    "investor_id": "inv_1119",
+    "fund_id": "fund_0227",
+    "units": 48,
+    "requested_at": "2025-09-15T23:12:06Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 73.14
+    },
+    "processed_at": "2025-06-10T07:22:59Z"
+  },
+  {
+    "redemption_id": "red_8207",
+    "investor_id": "inv_1053",
+    "fund_id": "fund_0233",
+    "units": 170,
+    "requested_at": "2025-09-15T23:14:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 233.82
+    },
+    "processed_at": "2025-05-01T02:43:58Z"
+  },
+  {
+    "redemption_id": "red_8208",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0167",
+    "units": 404,
+    "requested_at": "2025-09-15T23:13:01Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 656.14
+    },
+    "processed_at": "2025-02-24T07:19:56Z"
+  },
+  {
+    "redemption_id": "red_8209",
+    "investor_id": "inv_1084",
+    "fund_id": "fund_0249",
+    "units": 443,
+    "requested_at": "2025-09-15T23:14:51Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 793.28
+    },
+    "processed_at": "2025-02-07T04:48:14Z"
+  },
+  {
+    "redemption_id": "red_8210",
+    "investor_id": "inv_1101",
+    "fund_id": "fund_0069",
+    "units": 215,
+    "requested_at": "2025-09-15T23:14:58Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 127.73
+    },
+    "processed_at": "2025-06-26T06:09:29Z"
+  },
+  {
+    "redemption_id": "red_8211",
+    "investor_id": "inv_1032",
+    "fund_id": "fund_0259",
+    "units": 14,
+    "requested_at": "2025-09-15T23:13:39Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 3.53
+    },
+    "processed_at": "2025-03-03T20:24:17Z"
+  },
+  {
+    "redemption_id": "red_8212",
+    "investor_id": "inv_1131",
+    "fund_id": "fund_0015",
+    "units": 77,
+    "requested_at": "2025-09-15T23:13:30Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 78.99
+    },
+    "processed_at": "2025-01-14T08:10:11Z"
+  },
+  {
+    "redemption_id": "red_8213",
+    "investor_id": "inv_1213",
+    "fund_id": "fund_0165",
+    "units": 47,
+    "requested_at": "2025-09-15T23:13:14Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 64.05
+    },
+    "processed_at": "2025-01-12T12:16:49Z"
+  },
+  {
+    "redemption_id": "red_8214",
+    "investor_id": "inv_1093",
+    "fund_id": "fund_0320",
+    "units": 369,
+    "requested_at": "2025-09-15T23:12:01Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 554.72
+    },
+    "processed_at": "2025-03-20T06:55:22Z"
+  },
+  {
+    "redemption_id": "red_8215",
+    "investor_id": "inv_1070",
+    "fund_id": "fund_0142",
+    "units": 84,
+    "requested_at": "2025-09-15T23:15:01Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 15.63
+    },
+    "processed_at": "2025-03-25T23:05:53Z"
+  },
+  {
+    "redemption_id": "red_8216",
+    "investor_id": "inv_1052",
+    "fund_id": "fund_0339",
+    "units": 318,
+    "requested_at": "2025-09-15T23:14:19Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 46.43
+    },
+    "processed_at": "2025-02-26T08:18:05Z"
+  },
+  {
+    "redemption_id": "red_8217",
+    "investor_id": "inv_1025",
+    "fund_id": "fund_0064",
+    "units": 326,
+    "requested_at": "2025-09-15T23:14:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 119.9
+    },
+    "processed_at": "2025-01-27T07:16:21Z"
+  },
+  {
+    "redemption_id": "red_8218",
+    "investor_id": "inv_1047",
+    "fund_id": "fund_0127",
+    "units": 237,
+    "requested_at": "2025-09-15T23:12:33Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 98.97
+    },
+    "processed_at": "2025-08-28T09:18:23Z"
+  },
+  {
+    "redemption_id": "red_8219",
+    "investor_id": "inv_1010",
+    "fund_id": "fund_0103",
+    "units": 138,
+    "requested_at": "2025-09-15T23:13:52Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 70.3
+    },
+    "processed_at": "2025-05-27T02:24:02Z"
+  },
+  {
+    "redemption_id": "red_8220",
+    "investor_id": "inv_1143",
+    "fund_id": "fund_0380",
+    "units": 487,
+    "requested_at": "2025-09-15T23:13:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 902.85
+    },
+    "processed_at": "2025-01-12T16:00:17Z"
+  },
+  {
+    "redemption_id": "red_8221",
+    "investor_id": "inv_1167",
+    "fund_id": "fund_0248",
+    "units": 316,
+    "requested_at": "2025-09-15T23:14:29Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 131.27
+    },
+    "processed_at": "2025-07-20T06:40:05Z"
+  },
+  {
+    "redemption_id": "red_8222",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0405",
+    "units": 155,
+    "requested_at": "2025-09-15T23:12:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 92.19
+    },
+    "processed_at": "2025-02-22T05:47:09Z"
+  },
+  {
+    "redemption_id": "red_8223",
+    "investor_id": "inv_1103",
+    "fund_id": "fund_0220",
+    "units": 53,
+    "requested_at": "2025-09-15T23:13:49Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 82.61
+    },
+    "processed_at": "2025-09-08T17:28:41Z"
+  },
+  {
+    "redemption_id": "red_8224",
+    "investor_id": "inv_1205",
+    "fund_id": "fund_0076",
+    "units": 208,
+    "requested_at": "2025-09-15T23:12:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 277.39
+    },
+    "processed_at": "2025-05-22T22:57:24Z"
+  },
+  {
+    "redemption_id": "red_8225",
+    "investor_id": "inv_1085",
+    "fund_id": "fund_0428",
+    "units": 268,
+    "requested_at": "2025-09-15T23:12:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 331.65
+    },
+    "processed_at": "2025-07-17T12:05:06Z"
+  },
+  {
+    "redemption_id": "red_8226",
+    "investor_id": "inv_1220",
+    "fund_id": "fund_0291",
+    "units": 76,
+    "requested_at": "2025-09-15T23:13:26Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 18.22
+    },
+    "processed_at": "2025-02-20T09:02:18Z"
+  },
+  {
+    "redemption_id": "red_8227",
+    "investor_id": "inv_1191",
+    "fund_id": "fund_0269",
+    "units": 238,
+    "requested_at": "2025-09-15T23:13:58Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 25.35
+    },
+    "processed_at": "2025-08-20T09:59:11Z"
+  },
+  {
+    "redemption_id": "red_8228",
+    "investor_id": "inv_1158",
+    "fund_id": "fund_0118",
+    "units": 469,
+    "requested_at": "2025-09-15T23:12:47Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 54.12
+    },
+    "processed_at": "2025-04-25T09:21:01Z"
+  },
+  {
+    "redemption_id": "red_8229",
+    "investor_id": "inv_1066",
+    "fund_id": "fund_0360",
+    "units": 92,
+    "requested_at": "2025-09-15T23:13:20Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 161.37
+    },
+    "processed_at": "2025-02-25T22:56:55Z"
+  },
+  {
+    "redemption_id": "red_8230",
+    "investor_id": "inv_1166",
+    "fund_id": "fund_0445",
+    "units": 345,
+    "requested_at": "2025-09-15T23:13:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 484.52
+    },
+    "processed_at": "2025-01-14T03:28:39Z"
+  },
+  {
+    "redemption_id": "red_8231",
+    "investor_id": "inv_1036",
+    "fund_id": "fund_0381",
+    "units": 74,
+    "requested_at": "2025-09-15T23:13:44Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 46.14
+    },
+    "processed_at": "2025-02-03T10:55:05Z"
+  },
+  {
+    "redemption_id": "red_8232",
+    "investor_id": "inv_1047",
+    "fund_id": "fund_0030",
+    "units": 491,
+    "requested_at": "2025-09-15T23:13:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 702.96
+    },
+    "processed_at": "2025-04-09T06:12:27Z"
+  },
+  {
+    "redemption_id": "red_8233",
+    "investor_id": "inv_1194",
+    "fund_id": "fund_0254",
+    "units": 148,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 188.37
+    },
+    "processed_at": "2025-08-23T08:27:31Z"
+  },
+  {
+    "redemption_id": "red_8234",
+    "investor_id": "inv_1130",
+    "fund_id": "fund_0350",
+    "units": 195,
+    "requested_at": "2025-09-15T23:12:21Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 158.67
+    },
+    "processed_at": "2025-09-01T14:35:03Z"
+  },
+  {
+    "redemption_id": "red_8235",
+    "investor_id": "inv_1220",
+    "fund_id": "fund_0159",
+    "units": 419,
+    "requested_at": "2025-09-15T23:14:31Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 363.69
+    },
+    "processed_at": "2025-07-06T11:56:58Z"
+  },
+  {
+    "redemption_id": "red_8236",
+    "investor_id": "inv_1041",
+    "fund_id": "fund_0238",
+    "units": 476,
+    "requested_at": "2025-09-15T23:12:37Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 588.24
+    },
+    "processed_at": "2025-06-13T10:02:46Z"
+  },
+  {
+    "redemption_id": "red_8237",
+    "investor_id": "inv_1155",
+    "fund_id": "fund_0216",
+    "units": 174,
+    "requested_at": "2025-09-15T23:13:01Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 261.3
+    },
+    "processed_at": "2025-04-15T20:20:38Z"
+  },
+  {
+    "redemption_id": "red_8238",
+    "investor_id": "inv_1067",
+    "fund_id": "fund_0179",
+    "units": 135,
+    "requested_at": "2025-09-15T23:12:47Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 74.06
+    },
+    "processed_at": "2025-04-14T13:12:19Z"
+  },
+  {
+    "redemption_id": "red_8239",
+    "investor_id": "inv_1020",
+    "fund_id": "fund_0101",
+    "units": 471,
+    "requested_at": "2025-09-15T23:13:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 589.5
+    },
+    "processed_at": "2025-04-09T04:07:39Z"
+  },
+  {
+    "redemption_id": "red_8240",
+    "investor_id": "inv_1075",
+    "fund_id": "fund_0425",
+    "units": 370,
+    "requested_at": "2025-09-15T23:12:27Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 272.91
+    },
+    "processed_at": "2025-03-23T11:33:29Z"
+  },
+  {
+    "redemption_id": "red_8241",
+    "investor_id": "inv_1207",
+    "fund_id": "fund_0220",
+    "units": 331,
+    "requested_at": "2025-09-15T23:13:43Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 278.17
+    },
+    "processed_at": "2025-02-05T18:30:10Z"
+  },
+  {
+    "redemption_id": "red_8242",
+    "investor_id": "inv_1125",
+    "fund_id": "fund_0441",
+    "units": 276,
+    "requested_at": "2025-09-15T23:14:17Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 503.31
+    },
+    "processed_at": "2025-07-19T10:24:46Z"
+  },
+  {
+    "redemption_id": "red_8243",
+    "investor_id": "inv_1095",
+    "fund_id": "fund_0247",
+    "units": 161,
+    "requested_at": "2025-09-15T23:14:21Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 66.81
+    },
+    "processed_at": "2025-07-10T20:29:02Z"
+  },
+  {
+    "redemption_id": "red_8244",
+    "investor_id": "inv_1189",
+    "fund_id": "fund_0201",
+    "units": 413,
+    "requested_at": "2025-09-15T23:13:19Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 238.71
+    },
+    "processed_at": "2025-02-21T20:21:06Z"
+  },
+  {
+    "redemption_id": "red_8245",
+    "investor_id": "inv_1116",
+    "fund_id": "fund_0099",
+    "units": 174,
+    "requested_at": "2025-09-15T23:12:53Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 32.54
+    },
+    "processed_at": "2025-01-19T04:36:10Z"
+  },
+  {
+    "redemption_id": "red_8246",
+    "investor_id": "inv_1143",
+    "fund_id": "fund_0144",
+    "units": 335,
+    "requested_at": "2025-09-15T23:14:14Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 438.31
+    },
+    "processed_at": "2025-03-19T10:41:09Z"
+  },
+  {
+    "redemption_id": "red_8247",
+    "investor_id": "inv_1220",
+    "fund_id": "fund_0072",
+    "units": 38,
+    "requested_at": "2025-09-15T23:14:48Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 54.24
+    },
+    "processed_at": "2025-01-07T19:14:06Z"
+  },
+  {
+    "redemption_id": "red_8248",
+    "investor_id": "inv_1091",
+    "fund_id": "fund_0164",
+    "units": 275,
+    "requested_at": "2025-09-15T23:12:03Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 520.99
+    },
+    "processed_at": "2025-06-16T07:39:24Z"
+  },
+  {
+    "redemption_id": "red_8249",
+    "investor_id": "inv_1202",
+    "fund_id": "fund_0274",
+    "units": 129,
+    "requested_at": "2025-09-15T23:13:31Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 88.78
+    },
+    "processed_at": "2025-03-22T07:09:51Z"
+  },
+  {
+    "redemption_id": "red_8250",
+    "investor_id": "inv_1009",
+    "fund_id": "fund_0211",
+    "units": 95,
+    "requested_at": "2025-09-15T23:13:54Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 56.03
+    },
+    "processed_at": "2025-04-10T16:30:58Z"
+  },
+  {
+    "redemption_id": "red_8251",
+    "investor_id": "inv_1202",
+    "fund_id": "fund_0109",
+    "units": 122,
+    "requested_at": "2025-09-15T23:13:55Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 35.84
+    },
+    "processed_at": "2025-09-08T22:54:53Z"
+  },
+  {
+    "redemption_id": "red_8252",
+    "investor_id": "inv_1176",
+    "fund_id": "fund_0382",
+    "units": 200,
+    "requested_at": "2025-09-15T23:15:01Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 179.76
+    },
+    "processed_at": "2025-08-10T15:13:22Z"
+  },
+  {
+    "redemption_id": "red_8253",
+    "investor_id": "inv_1162",
+    "fund_id": "fund_0222",
+    "units": 107,
+    "requested_at": "2025-09-15T23:13:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 191.94
+    },
+    "processed_at": "2025-06-10T17:54:30Z"
+  },
+  {
+    "redemption_id": "red_8254",
+    "investor_id": "inv_1068",
+    "fund_id": "fund_0092",
+    "units": 371,
+    "requested_at": "2025-09-15T23:13:36Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 536.87
+    },
+    "processed_at": "2025-02-04T08:52:53Z"
+  },
+  {
+    "redemption_id": "red_8255",
+    "investor_id": "inv_1059",
+    "fund_id": "fund_0009",
+    "units": 388,
+    "requested_at": "2025-09-15T23:13:49Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 762.96
+    },
+    "processed_at": "2025-02-25T23:59:42Z"
+  },
+  {
+    "redemption_id": "red_8256",
+    "investor_id": "inv_1075",
+    "fund_id": "fund_0443",
+    "units": 305,
+    "requested_at": "2025-09-15T23:14:31Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 368.2
+    },
+    "processed_at": "2025-06-24T18:53:57Z"
+  },
+  {
+    "redemption_id": "red_8257",
+    "investor_id": "inv_1062",
+    "fund_id": "fund_0211",
+    "units": 394,
+    "requested_at": "2025-09-15T23:12:06Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 493.25
+    },
+    "processed_at": "2025-09-08T00:23:20Z"
+  },
+  {
+    "redemption_id": "red_8258",
+    "investor_id": "inv_1227",
+    "fund_id": "fund_0206",
+    "units": 73,
+    "requested_at": "2025-09-15T23:12:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 74.43
+    },
+    "processed_at": "2025-08-30T13:51:52Z"
+  },
+  {
+    "redemption_id": "red_8259",
+    "investor_id": "inv_1104",
+    "fund_id": "fund_0038",
+    "units": 483,
+    "requested_at": "2025-09-15T23:14:09Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 787.1
+    },
+    "processed_at": "2025-06-26T00:31:38Z"
+  },
+  {
+    "redemption_id": "red_8260",
+    "investor_id": "inv_1224",
+    "fund_id": "fund_0314",
+    "units": 244,
+    "requested_at": "2025-09-15T23:12:47Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 160.53
+    },
+    "processed_at": "2025-05-02T11:43:01Z"
+  },
+  {
+    "redemption_id": "red_8261",
+    "investor_id": "inv_1119",
+    "fund_id": "fund_0199",
+    "units": 430,
+    "requested_at": "2025-09-15T23:13:26Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 281.52
+    },
+    "processed_at": "2025-01-06T20:40:34Z"
+  },
+  {
+    "redemption_id": "red_8262",
+    "investor_id": "inv_1055",
+    "fund_id": "fund_0182",
+    "units": 39,
+    "requested_at": "2025-09-15T23:14:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 10.3
+    },
+    "processed_at": "2025-02-15T10:14:37Z"
+  },
+  {
+    "redemption_id": "red_8263",
+    "investor_id": "inv_1194",
+    "fund_id": "fund_0496",
+    "units": 300,
+    "requested_at": "2025-09-15T23:13:18Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 100.05
+    },
+    "processed_at": "2025-03-18T21:18:49Z"
+  },
+  {
+    "redemption_id": "red_8264",
+    "investor_id": "inv_1083",
+    "fund_id": "fund_0075",
+    "units": 230,
+    "requested_at": "2025-09-15T23:12:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 27.12
+    },
+    "processed_at": "2025-04-11T13:43:59Z"
+  },
+  {
+    "redemption_id": "red_8265",
+    "investor_id": "inv_1238",
+    "fund_id": "fund_0175",
+    "units": 414,
+    "requested_at": "2025-09-15T23:13:54Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 228.36
+    },
+    "processed_at": "2025-02-27T03:38:26Z"
+  },
+  {
+    "redemption_id": "red_8266",
+    "investor_id": "inv_1154",
+    "fund_id": "fund_0127",
+    "units": 301,
+    "requested_at": "2025-09-15T23:14:22Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 281.74
+    },
+    "processed_at": "2025-02-11T18:55:02Z"
+  },
+  {
+    "redemption_id": "red_8267",
+    "investor_id": "inv_1193",
+    "fund_id": "fund_0352",
+    "units": 382,
+    "requested_at": "2025-09-15T23:12:03Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 476.62
+    },
+    "processed_at": "2025-05-03T04:07:03Z"
+  },
+  {
+    "redemption_id": "red_8268",
+    "investor_id": "inv_1045",
+    "fund_id": "fund_0513",
+    "units": 77,
+    "requested_at": "2025-09-15T23:12:13Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 106.62
+    },
+    "processed_at": "2025-04-22T16:28:39Z"
+  },
+  {
+    "redemption_id": "red_8269",
+    "investor_id": "inv_1062",
+    "fund_id": "fund_0319",
+    "units": 359,
+    "requested_at": "2025-09-15T23:13:52Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 80.7
+    },
+    "processed_at": "2025-09-15T13:43:00Z"
+  },
+  {
+    "redemption_id": "red_8270",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0055",
+    "units": 102,
+    "requested_at": "2025-09-15T23:14:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 197.69
+    },
+    "processed_at": "2025-07-15T10:37:49Z"
+  },
+  {
+    "redemption_id": "red_8271",
+    "investor_id": "inv_1058",
+    "fund_id": "fund_0376",
+    "units": 277,
+    "requested_at": "2025-09-15T23:14:06Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 214.15
+    },
+    "processed_at": "2025-02-06T02:33:12Z"
+  },
+  {
+    "redemption_id": "red_8272",
+    "investor_id": "inv_1125",
+    "fund_id": "fund_0266",
+    "units": 153,
+    "requested_at": "2025-09-15T23:12:05Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 161.95
+    },
+    "processed_at": "2025-03-25T17:37:57Z"
+  },
+  {
+    "redemption_id": "red_8273",
+    "investor_id": "inv_1102",
+    "fund_id": "fund_0370",
+    "units": 109,
+    "requested_at": "2025-09-15T23:13:14Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 71.31
+    },
+    "processed_at": "2025-05-25T09:04:31Z"
+  },
+  {
+    "redemption_id": "red_8274",
+    "investor_id": "inv_1063",
+    "fund_id": "fund_0217",
+    "units": 122,
+    "requested_at": "2025-09-15T23:14:52Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 152.0
+    },
+    "processed_at": "2025-01-29T14:10:28Z"
+  },
+  {
+    "redemption_id": "red_8275",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0537",
+    "units": 164,
+    "requested_at": "2025-09-15T23:13:06Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 296.92
+    },
+    "processed_at": "2025-07-27T14:36:41Z"
+  },
+  {
+    "redemption_id": "red_8276",
+    "investor_id": "inv_1148",
+    "fund_id": "fund_0475",
+    "units": 35,
+    "requested_at": "2025-09-15T23:13:07Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 17.78
+    },
+    "processed_at": "2025-03-28T04:39:02Z"
+  },
+  {
+    "redemption_id": "red_8277",
+    "investor_id": "inv_1195",
+    "fund_id": "fund_0224",
+    "units": 98,
+    "requested_at": "2025-09-15T23:14:56Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 48.51
+    },
+    "processed_at": "2025-08-07T09:44:11Z"
+  },
+  {
+    "redemption_id": "red_8278",
+    "investor_id": "inv_1162",
+    "fund_id": "fund_0492",
+    "units": 124,
+    "requested_at": "2025-09-15T23:14:25Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 75.55
+    },
+    "processed_at": "2025-05-10T23:01:28Z"
+  },
+  {
+    "redemption_id": "red_8279",
+    "investor_id": "inv_1258",
+    "fund_id": "fund_0267",
+    "units": 38,
+    "requested_at": "2025-09-15T23:14:40Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 41.43
+    },
+    "processed_at": "2025-05-27T01:26:15Z"
+  },
+  {
+    "redemption_id": "red_8280",
+    "investor_id": "inv_1268",
+    "fund_id": "fund_0324",
+    "units": 451,
+    "requested_at": "2025-09-15T23:14:14Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 874.99
+    },
+    "processed_at": "2025-05-25T10:23:42Z"
+  },
+  {
+    "redemption_id": "red_8281",
+    "investor_id": "inv_1198",
+    "fund_id": "fund_0363",
+    "units": 294,
+    "requested_at": "2025-09-15T23:14:23Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 262.31
+    },
+    "processed_at": "2025-09-01T01:37:21Z"
+  },
+  {
+    "redemption_id": "red_8282",
+    "investor_id": "inv_1267",
+    "fund_id": "fund_0189",
+    "units": 363,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 365.18
+    },
+    "processed_at": "2025-02-27T05:43:48Z"
+  },
+  {
+    "redemption_id": "red_8283",
+    "investor_id": "inv_1083",
+    "fund_id": "fund_0185",
+    "units": 79,
+    "requested_at": "2025-09-15T23:13:06Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 22.65
+    },
+    "processed_at": "2025-02-22T01:52:43Z"
+  },
+  {
+    "redemption_id": "red_8284",
+    "investor_id": "inv_1003",
+    "fund_id": "fund_0263",
+    "units": 40,
+    "requested_at": "2025-09-15T23:13:18Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 63.94
+    },
+    "processed_at": "2025-08-23T16:04:14Z"
+  },
+  {
+    "redemption_id": "red_8285",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0463",
+    "units": 291,
+    "requested_at": "2025-09-15T23:13:12Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 396.28
+    },
+    "processed_at": "2025-05-23T10:24:34Z"
+  },
+  {
+    "redemption_id": "red_8286",
+    "investor_id": "inv_1276",
+    "fund_id": "fund_0384",
+    "units": 473,
+    "requested_at": "2025-09-15T23:14:04Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 248.94
+    },
+    "processed_at": "2025-05-01T12:27:16Z"
+  },
+  {
+    "redemption_id": "red_8287",
+    "investor_id": "inv_1108",
+    "fund_id": "fund_0556",
+    "units": 52,
+    "requested_at": "2025-09-15T23:13:34Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 62.6
+    },
+    "processed_at": "2025-02-06T20:09:01Z"
+  },
+  {
+    "redemption_id": "red_8288",
+    "investor_id": "inv_1287",
+    "fund_id": "fund_0390",
+    "units": 361,
+    "requested_at": "2025-09-15T23:12:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 265.59
+    },
+    "processed_at": "2025-03-23T02:34:26Z"
+  },
+  {
+    "redemption_id": "red_8289",
+    "investor_id": "inv_1079",
+    "fund_id": "fund_0363",
+    "units": 102,
+    "requested_at": "2025-09-15T23:13:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 192.27
+    },
+    "processed_at": "2025-09-03T19:22:34Z"
+  },
+  {
+    "redemption_id": "red_8290",
+    "investor_id": "inv_1266",
+    "fund_id": "fund_0389",
+    "units": 214,
+    "requested_at": "2025-09-15T23:12:50Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 236.32
+    },
+    "processed_at": "2025-04-11T12:44:54Z"
+  },
+  {
+    "redemption_id": "red_8291",
+    "investor_id": "inv_1187",
+    "fund_id": "fund_0216",
+    "units": 212,
+    "requested_at": "2025-09-15T23:14:15Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 96.63
+    },
+    "processed_at": "2025-04-29T04:55:55Z"
+  },
+  {
+    "redemption_id": "red_8292",
+    "investor_id": "inv_1259",
+    "fund_id": "fund_0010",
+    "units": 407,
+    "requested_at": "2025-09-15T23:14:31Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 571.51
+    },
+    "processed_at": "2025-02-23T15:33:49Z"
+  },
+  {
+    "redemption_id": "red_8293",
+    "investor_id": "inv_1254",
+    "fund_id": "fund_0488",
+    "units": 366,
+    "requested_at": "2025-09-15T23:15:00Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 65.84
+    },
+    "processed_at": "2025-02-01T11:17:07Z"
+  },
+  {
+    "redemption_id": "red_8294",
+    "investor_id": "inv_1231",
+    "fund_id": "fund_0154",
+    "units": 422,
+    "requested_at": "2025-09-15T23:12:09Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 641.14
+    },
+    "processed_at": "2025-03-02T13:07:36Z"
+  },
+  {
+    "redemption_id": "red_8295",
+    "investor_id": "inv_1152",
+    "fund_id": "fund_0512",
+    "units": 235,
+    "requested_at": "2025-09-15T23:13:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 87.19
+    },
+    "processed_at": "2025-07-22T11:22:04Z"
+  },
+  {
+    "redemption_id": "red_8296",
+    "investor_id": "inv_1083",
+    "fund_id": "fund_0256",
+    "units": 175,
+    "requested_at": "2025-09-15T23:12:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 56.56
+    },
+    "processed_at": "2025-08-23T23:28:05Z"
+  },
+  {
+    "redemption_id": "red_8297",
+    "investor_id": "inv_1074",
+    "fund_id": "fund_0160",
+    "units": 333,
+    "requested_at": "2025-09-15T23:15:00Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 214.12
+    },
+    "processed_at": "2025-07-02T11:32:48Z"
+  },
+  {
+    "redemption_id": "red_8298",
+    "investor_id": "inv_1160",
+    "fund_id": "fund_0310",
+    "units": 326,
+    "requested_at": "2025-09-15T23:14:09Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 328.09
+    },
+    "processed_at": "2025-01-29T05:02:45Z"
+  },
+  {
+    "redemption_id": "red_8299",
+    "investor_id": "inv_1076",
+    "fund_id": "fund_0075",
+    "units": 403,
+    "requested_at": "2025-09-15T23:15:01Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 361.85
+    },
+    "processed_at": "2025-07-26T01:37:14Z"
+  },
+  {
+    "redemption_id": "red_8300",
+    "investor_id": "inv_1088",
+    "fund_id": "fund_0094",
+    "units": 243,
+    "requested_at": "2025-09-15T23:12:06Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 416.79
+    },
+    "processed_at": "2025-02-09T15:32:51Z"
+  },
+  {
+    "redemption_id": "red_8301",
+    "investor_id": "inv_1200",
+    "fund_id": "fund_0320",
+    "units": 435,
+    "requested_at": "2025-09-15T23:12:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 303.89
+    },
+    "processed_at": "2025-02-18T22:58:34Z"
+  },
+  {
+    "redemption_id": "red_8302",
+    "investor_id": "inv_1239",
+    "fund_id": "fund_0206",
+    "units": 24,
+    "requested_at": "2025-09-15T23:12:14Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 45.84
+    },
+    "processed_at": "2025-08-12T13:00:49Z"
+  },
+  {
+    "redemption_id": "red_8303",
+    "investor_id": "inv_1283",
+    "fund_id": "fund_0545",
+    "units": 376,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 328.29
+    },
+    "processed_at": "2025-06-02T07:13:29Z"
+  },
+  {
+    "redemption_id": "red_8304",
+    "investor_id": "inv_1072",
+    "fund_id": "fund_0224",
+    "units": 392,
+    "requested_at": "2025-09-15T23:12:46Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 121.83
+    },
+    "processed_at": "2025-05-23T13:00:26Z"
+  },
+  {
+    "redemption_id": "red_8305",
+    "investor_id": "inv_1047",
+    "fund_id": "fund_0280",
+    "units": 186,
+    "requested_at": "2025-09-15T23:12:50Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 33.11
+    },
+    "processed_at": "2025-03-28T15:19:47Z"
+  },
+  {
+    "redemption_id": "red_8306",
+    "investor_id": "inv_1259",
+    "fund_id": "fund_0308",
+    "units": 213,
+    "requested_at": "2025-09-15T23:14:20Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 293.17
+    },
+    "processed_at": "2025-04-12T17:16:26Z"
+  },
+  {
+    "redemption_id": "red_8307",
+    "investor_id": "inv_1186",
+    "fund_id": "fund_0088",
+    "units": 63,
+    "requested_at": "2025-09-15T23:14:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 20.19
+    },
+    "processed_at": "2025-04-01T09:51:07Z"
+  },
+  {
+    "redemption_id": "red_8308",
+    "investor_id": "inv_1042",
+    "fund_id": "fund_0486",
+    "units": 228,
+    "requested_at": "2025-09-15T23:14:44Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 70.04
+    },
+    "processed_at": "2025-07-07T04:23:20Z"
+  },
+  {
+    "redemption_id": "red_8309",
+    "investor_id": "inv_1169",
+    "fund_id": "fund_0167",
+    "units": 311,
+    "requested_at": "2025-09-15T23:12:13Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 530.32
+    },
+    "processed_at": "2025-02-26T11:39:01Z"
+  },
+  {
+    "redemption_id": "red_8310",
+    "investor_id": "inv_1138",
+    "fund_id": "fund_0446",
+    "units": 287,
+    "requested_at": "2025-09-15T23:13:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 471.0
+    },
+    "processed_at": "2025-09-13T03:20:33Z"
+  },
+  {
+    "redemption_id": "red_8311",
+    "investor_id": "inv_1040",
+    "fund_id": "fund_0323",
+    "units": 465,
+    "requested_at": "2025-09-15T23:12:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 227.57
+    },
+    "processed_at": "2025-02-03T04:50:26Z"
+  },
+  {
+    "redemption_id": "red_8312",
+    "investor_id": "inv_1249",
+    "fund_id": "fund_0193",
+    "units": 128,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 26.73
+    },
+    "processed_at": "2025-04-26T17:25:51Z"
+  },
+  {
+    "redemption_id": "red_8313",
+    "investor_id": "inv_1278",
+    "fund_id": "fund_0167",
+    "units": 82,
+    "requested_at": "2025-09-15T23:13:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 153.23
+    },
+    "processed_at": "2025-03-26T05:37:05Z"
+  },
+  {
+    "redemption_id": "red_8314",
+    "investor_id": "inv_1285",
+    "fund_id": "fund_0128",
+    "units": 301,
+    "requested_at": "2025-09-15T23:13:16Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 484.97
+    },
+    "processed_at": "2025-05-06T22:32:10Z"
+  },
+  {
+    "redemption_id": "red_8315",
+    "investor_id": "inv_1034",
+    "fund_id": "fund_0112",
+    "units": 422,
+    "requested_at": "2025-09-15T23:12:58Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 571.13
+    },
+    "processed_at": "2025-03-31T06:17:05Z"
+  },
+  {
+    "redemption_id": "red_8316",
+    "investor_id": "inv_1144",
+    "fund_id": "fund_0071",
+    "units": 340,
+    "requested_at": "2025-09-15T23:14:27Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 176.73
+    },
+    "processed_at": "2025-01-19T11:31:46Z"
+  },
+  {
+    "redemption_id": "red_8317",
+    "investor_id": "inv_1058",
+    "fund_id": "fund_0542",
+    "units": 370,
+    "requested_at": "2025-09-15T23:14:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 127.24
+    },
+    "processed_at": "2025-05-15T12:47:33Z"
+  },
+  {
+    "redemption_id": "red_8318",
+    "investor_id": "inv_1018",
+    "fund_id": "fund_0561",
+    "units": 495,
+    "requested_at": "2025-09-15T23:12:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 928.32
+    },
+    "processed_at": "2025-06-25T18:45:12Z"
+  },
+  {
+    "redemption_id": "red_8319",
+    "investor_id": "inv_1310",
+    "fund_id": "fund_0524",
+    "units": 419,
+    "requested_at": "2025-09-15T23:12:02Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 236.65
+    },
+    "processed_at": "2025-04-02T11:13:16Z"
+  },
+  {
+    "redemption_id": "red_8320",
+    "investor_id": "inv_1078",
+    "fund_id": "fund_0442",
+    "units": 467,
+    "requested_at": "2025-09-15T23:14:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 839.71
+    },
+    "processed_at": "2025-07-17T10:24:51Z"
+  },
+  {
+    "redemption_id": "red_8321",
+    "investor_id": "inv_1264",
+    "fund_id": "fund_0263",
+    "units": 110,
+    "requested_at": "2025-09-15T23:12:05Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 130.39
+    },
+    "processed_at": "2025-06-01T05:43:52Z"
+  },
+  {
+    "redemption_id": "red_8322",
+    "investor_id": "inv_1312",
+    "fund_id": "fund_0179",
+    "units": 246,
+    "requested_at": "2025-09-15T23:13:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 334.95
+    },
+    "processed_at": "2025-05-03T21:11:25Z"
+  },
+  {
+    "redemption_id": "red_8323",
+    "investor_id": "inv_1224",
+    "fund_id": "fund_0035",
+    "units": 358,
+    "requested_at": "2025-09-15T23:13:26Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 239.14
+    },
+    "processed_at": "2025-04-29T00:37:11Z"
+  },
+  {
+    "redemption_id": "red_8324",
+    "investor_id": "inv_1124",
+    "fund_id": "fund_0397",
+    "units": 135,
+    "requested_at": "2025-09-15T23:12:19Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 44.09
+    },
+    "processed_at": "2025-04-19T10:54:57Z"
+  },
+  {
+    "redemption_id": "red_8325",
+    "investor_id": "inv_1314",
+    "fund_id": "fund_0095",
+    "units": 236,
+    "requested_at": "2025-09-15T23:14:58Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 418.88
+    },
+    "processed_at": "2025-06-29T03:44:26Z"
+  },
+  {
+    "redemption_id": "red_8326",
+    "investor_id": "inv_1070",
+    "fund_id": "fund_0032",
+    "units": 98,
+    "requested_at": "2025-09-15T23:13:08Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 22.86
+    },
+    "processed_at": "2025-08-30T13:11:52Z"
+  },
+  {
+    "redemption_id": "red_8327",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0456",
+    "units": 189,
+    "requested_at": "2025-09-15T23:13:57Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 346.13
+    },
+    "processed_at": "2025-08-11T16:01:21Z"
+  },
+  {
+    "redemption_id": "red_8328",
+    "investor_id": "inv_1166",
+    "fund_id": "fund_0456",
+    "units": 192,
+    "requested_at": "2025-09-15T23:12:16Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 344.66
+    },
+    "processed_at": "2025-07-05T10:40:55Z"
+  },
+  {
+    "redemption_id": "red_8329",
+    "investor_id": "inv_1149",
+    "fund_id": "fund_0612",
+    "units": 288,
+    "requested_at": "2025-09-15T23:14:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 324.92
+    },
+    "processed_at": "2025-01-05T11:46:35Z"
+  },
+  {
+    "redemption_id": "red_8330",
+    "investor_id": "inv_1137",
+    "fund_id": "fund_0533",
+    "units": 238,
+    "requested_at": "2025-09-15T23:14:02Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 336.2
+    },
+    "processed_at": "2025-08-03T14:30:36Z"
+  },
+  {
+    "redemption_id": "red_8331",
+    "investor_id": "inv_1226",
+    "fund_id": "fund_0216",
+    "units": 14,
+    "requested_at": "2025-09-15T23:13:09Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 5.78
+    },
+    "processed_at": "2025-05-03T13:18:40Z"
+  },
+  {
+    "redemption_id": "red_8332",
+    "investor_id": "inv_1312",
+    "fund_id": "fund_0556",
+    "units": 371,
+    "requested_at": "2025-09-15T23:12:31Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 663.9
+    },
+    "processed_at": "2025-03-12T11:05:09Z"
+  },
+  {
+    "redemption_id": "red_8333",
+    "investor_id": "inv_1274",
+    "fund_id": "fund_0063",
+    "units": 151,
+    "requested_at": "2025-09-15T23:12:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 239.61
+    },
+    "processed_at": "2025-08-29T23:20:55Z"
+  },
+  {
+    "redemption_id": "red_8334",
+    "investor_id": "inv_1315",
+    "fund_id": "fund_0297",
+    "units": 467,
+    "requested_at": "2025-09-15T23:12:26Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 619.01
+    },
+    "processed_at": "2025-07-11T08:06:25Z"
+  },
+  {
+    "redemption_id": "red_8335",
+    "investor_id": "inv_1303",
+    "fund_id": "fund_0090",
+    "units": 177,
+    "requested_at": "2025-09-15T23:12:18Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 29.51
+    },
+    "processed_at": "2025-08-21T14:00:51Z"
+  },
+  {
+    "redemption_id": "red_8336",
+    "investor_id": "inv_1187",
+    "fund_id": "fund_0343",
+    "units": 144,
+    "requested_at": "2025-09-15T23:13:51Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 76.64
+    },
+    "processed_at": "2025-07-19T12:09:46Z"
+  },
+  {
+    "redemption_id": "red_8337",
+    "investor_id": "inv_1024",
+    "fund_id": "fund_0266",
+    "units": 149,
+    "requested_at": "2025-09-15T23:12:07Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 99.79
+    },
+    "processed_at": "2025-09-06T13:19:00Z"
+  },
+  {
+    "redemption_id": "red_8338",
+    "investor_id": "inv_1131",
+    "fund_id": "fund_0298",
+    "units": 115,
+    "requested_at": "2025-09-15T23:14:28Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 43.71
+    },
+    "processed_at": "2025-06-20T02:06:02Z"
+  },
+  {
+    "redemption_id": "red_8339",
+    "investor_id": "inv_1293",
+    "fund_id": "fund_0181",
+    "units": 37,
+    "requested_at": "2025-09-15T23:13:33Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 20.16
+    },
+    "processed_at": "2025-01-21T02:41:38Z"
+  },
+  {
+    "redemption_id": "red_8340",
+    "investor_id": "inv_1339",
+    "fund_id": "fund_0010",
+    "units": 197,
+    "requested_at": "2025-09-15T23:14:27Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 141.6
+    },
+    "processed_at": "2025-03-16T02:10:46Z"
+  },
+  {
+    "redemption_id": "red_8341",
+    "investor_id": "inv_1077",
+    "fund_id": "fund_0535",
+    "units": 368,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 632.41
+    },
+    "processed_at": "2025-09-11T09:28:26Z"
+  },
+  {
+    "redemption_id": "red_8342",
+    "investor_id": "inv_1184",
+    "fund_id": "fund_0355",
+    "units": 447,
+    "requested_at": "2025-09-15T23:13:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 159.53
+    },
+    "processed_at": "2025-02-22T10:34:13Z"
+  },
+  {
+    "redemption_id": "red_8343",
+    "investor_id": "inv_1130",
+    "fund_id": "fund_0132",
+    "units": 269,
+    "requested_at": "2025-09-15T23:12:10Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 130.03
+    },
+    "processed_at": "2025-06-27T04:42:45Z"
+  },
+  {
+    "redemption_id": "red_8344",
+    "investor_id": "inv_1304",
+    "fund_id": "fund_0035",
+    "units": 275,
+    "requested_at": "2025-09-15T23:12:03Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 471.93
+    },
+    "processed_at": "2025-04-28T14:49:12Z"
+  },
+  {
+    "redemption_id": "red_8345",
+    "investor_id": "inv_1142",
+    "fund_id": "fund_0189",
+    "units": 332,
+    "requested_at": "2025-09-15T23:13:37Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 361.78
+    },
+    "processed_at": "2025-07-18T18:16:55Z"
+  },
+  {
+    "redemption_id": "red_8346",
+    "investor_id": "inv_1137",
+    "fund_id": "fund_0394",
+    "units": 336,
+    "requested_at": "2025-09-15T23:12:29Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 670.52
+    },
+    "processed_at": "2025-05-06T16:58:56Z"
+  },
+  {
+    "redemption_id": "red_8347",
+    "investor_id": "inv_1333",
+    "fund_id": "fund_0163",
+    "units": 344,
+    "requested_at": "2025-09-15T23:14:49Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 98.42
+    },
+    "processed_at": "2025-08-29T07:48:03Z"
+  },
+  {
+    "redemption_id": "red_8348",
+    "investor_id": "inv_1050",
+    "fund_id": "fund_0080",
+    "units": 309,
+    "requested_at": "2025-09-15T23:14:36Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 334.68
+    },
+    "processed_at": "2025-05-10T16:45:21Z"
+  },
+  {
+    "redemption_id": "red_8349",
+    "investor_id": "inv_1101",
+    "fund_id": "fund_0435",
+    "units": 341,
+    "requested_at": "2025-09-15T23:12:55Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 80.58
+    },
+    "processed_at": "2025-06-28T05:17:21Z"
+  },
+  {
+    "redemption_id": "red_8350",
+    "investor_id": "inv_1013",
+    "fund_id": "fund_0183",
+    "units": 485,
+    "requested_at": "2025-09-15T23:14:29Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 743.89
+    },
+    "processed_at": "2025-08-26T15:52:06Z"
+  },
+  {
+    "redemption_id": "red_8351",
+    "investor_id": "inv_1173",
+    "fund_id": "fund_0688",
+    "units": 272,
+    "requested_at": "2025-09-15T23:15:01Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 62.45
+    },
+    "processed_at": "2025-02-18T08:05:22Z"
+  },
+  {
+    "redemption_id": "red_8352",
+    "investor_id": "inv_1193",
+    "fund_id": "fund_0211",
+    "units": 473,
+    "requested_at": "2025-09-15T23:14:59Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 614.1
+    },
+    "processed_at": "2025-06-22T17:15:55Z"
+  },
+  {
+    "redemption_id": "red_8353",
+    "investor_id": "inv_1078",
+    "fund_id": "fund_0412",
+    "units": 247,
+    "requested_at": "2025-09-15T23:13:38Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 189.45
+    },
+    "processed_at": "2025-07-13T13:27:41Z"
+  },
+  {
+    "redemption_id": "red_8354",
+    "investor_id": "inv_1084",
+    "fund_id": "fund_0491",
+    "units": 271,
+    "requested_at": "2025-09-15T23:13:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 404.28
+    },
+    "processed_at": "2025-05-16T22:47:55Z"
+  },
+  {
+    "redemption_id": "red_8355",
+    "investor_id": "inv_1238",
+    "fund_id": "fund_0666",
+    "units": 337,
+    "requested_at": "2025-09-15T23:14:10Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 564.81
+    },
+    "processed_at": "2025-02-09T04:31:35Z"
+  },
+  {
+    "redemption_id": "red_8356",
+    "investor_id": "inv_1144",
+    "fund_id": "fund_0195",
+    "units": 150,
+    "requested_at": "2025-09-15T23:13:02Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 115.65
+    },
+    "processed_at": "2025-02-12T22:50:37Z"
+  },
+  {
+    "redemption_id": "red_8357",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0469",
+    "units": 156,
+    "requested_at": "2025-09-15T23:12:18Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 168.75
+    },
+    "processed_at": "2025-08-14T03:13:47Z"
+  },
+  {
+    "redemption_id": "red_8358",
+    "investor_id": "inv_1072",
+    "fund_id": "fund_0159",
+    "units": 451,
+    "requested_at": "2025-09-15T23:14:20Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 86.41
+    },
+    "processed_at": "2025-04-28T08:22:24Z"
+  },
+  {
+    "redemption_id": "red_8359",
+    "investor_id": "inv_1272",
+    "fund_id": "fund_0194",
+    "units": 47,
+    "requested_at": "2025-09-15T23:13:48Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 12.87
+    },
+    "processed_at": "2025-05-18T17:23:34Z"
+  },
+  {
+    "redemption_id": "red_8360",
+    "investor_id": "inv_1310",
+    "fund_id": "fund_0242",
+    "units": 149,
+    "requested_at": "2025-09-15T23:13:06Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 75.69
+    },
+    "processed_at": "2025-02-05T07:17:15Z"
+  },
+  {
+    "redemption_id": "red_8361",
+    "investor_id": "inv_1277",
+    "fund_id": "fund_0383",
+    "units": 355,
+    "requested_at": "2025-09-15T23:13:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 666.26
+    },
+    "processed_at": "2025-07-21T21:43:12Z"
+  },
+  {
+    "redemption_id": "red_8362",
+    "investor_id": "inv_1199",
+    "fund_id": "fund_0019",
+    "units": 470,
+    "requested_at": "2025-09-15T23:12:23Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 751.01
+    },
+    "processed_at": "2025-01-19T19:45:16Z"
+  },
+  {
+    "redemption_id": "red_8363",
+    "investor_id": "inv_1061",
+    "fund_id": "fund_0700",
+    "units": 197,
+    "requested_at": "2025-09-15T23:14:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 299.97
+    },
+    "processed_at": "2025-08-28T21:55:13Z"
+  },
+  {
+    "redemption_id": "red_8364",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0131",
+    "units": 197,
+    "requested_at": "2025-09-15T23:14:02Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 308.4
+    },
+    "processed_at": "2025-03-19T07:02:57Z"
+  },
+  {
+    "redemption_id": "red_8365",
+    "investor_id": "inv_1035",
+    "fund_id": "fund_0342",
+    "units": 74,
+    "requested_at": "2025-09-15T23:12:27Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 67.94
+    },
+    "processed_at": "2025-02-18T10:18:06Z"
+  },
+  {
+    "redemption_id": "red_8366",
+    "investor_id": "inv_1340",
+    "fund_id": "fund_0021",
+    "units": 57,
+    "requested_at": "2025-09-15T23:12:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 44.06
+    },
+    "processed_at": "2025-01-25T17:54:04Z"
+  },
+  {
+    "redemption_id": "red_8367",
+    "investor_id": "inv_1081",
+    "fund_id": "fund_0145",
+    "units": 267,
+    "requested_at": "2025-09-15T23:14:09Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 54.36
+    },
+    "processed_at": "2025-01-10T12:25:23Z"
+  },
+  {
+    "redemption_id": "red_8368",
+    "investor_id": "inv_1295",
+    "fund_id": "fund_0142",
+    "units": 488,
+    "requested_at": "2025-09-15T23:12:25Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 192.47
+    },
+    "processed_at": "2025-04-18T04:32:57Z"
+  },
+  {
+    "redemption_id": "red_8369",
+    "investor_id": "inv_1212",
+    "fund_id": "fund_0660",
+    "units": 214,
+    "requested_at": "2025-09-15T23:13:03Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 169.79
+    },
+    "processed_at": "2025-07-16T18:56:06Z"
+  },
+  {
+    "redemption_id": "red_8370",
+    "investor_id": "inv_1030",
+    "fund_id": "fund_0682",
+    "units": 193,
+    "requested_at": "2025-09-15T23:14:02Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 231.87
+    },
+    "processed_at": "2025-05-23T08:45:39Z"
+  },
+  {
+    "redemption_id": "red_8371",
+    "investor_id": "inv_1267",
+    "fund_id": "fund_0442",
+    "units": 339,
+    "requested_at": "2025-09-15T23:14:54Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 119.02
+    },
+    "processed_at": "2025-01-20T02:44:09Z"
+  },
+  {
+    "redemption_id": "red_8372",
+    "investor_id": "inv_1326",
+    "fund_id": "fund_0158",
+    "units": 127,
+    "requested_at": "2025-09-15T23:12:39Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 31.39
+    },
+    "processed_at": "2025-06-13T19:57:54Z"
+  },
+  {
+    "redemption_id": "red_8373",
+    "investor_id": "inv_1034",
+    "fund_id": "fund_0376",
+    "units": 326,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 365.77
+    },
+    "processed_at": "2025-04-24T18:18:32Z"
+  },
+  {
+    "redemption_id": "red_8374",
+    "investor_id": "inv_1019",
+    "fund_id": "fund_0526",
+    "units": 211,
+    "requested_at": "2025-09-15T23:13:28Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 242.21
+    },
+    "processed_at": "2025-02-06T22:09:59Z"
+  },
+  {
+    "redemption_id": "red_8375",
+    "investor_id": "inv_1088",
+    "fund_id": "fund_0334",
+    "units": 112,
+    "requested_at": "2025-09-15T23:12:29Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 173.81
+    },
+    "processed_at": "2025-01-04T06:55:06Z"
+  },
+  {
+    "redemption_id": "red_8376",
+    "investor_id": "inv_1356",
+    "fund_id": "fund_0400",
+    "units": 40,
+    "requested_at": "2025-09-15T23:12:41Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 78.86
+    },
+    "processed_at": "2025-01-24T01:27:54Z"
+  },
+  {
+    "redemption_id": "red_8377",
+    "investor_id": "inv_1267",
+    "fund_id": "fund_0045",
+    "units": 98,
+    "requested_at": "2025-09-15T23:13:44Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 120.15
+    },
+    "processed_at": "2025-08-12T02:31:14Z"
+  },
+  {
+    "redemption_id": "red_8378",
+    "investor_id": "inv_1045",
+    "fund_id": "fund_0544",
+    "units": 405,
+    "requested_at": "2025-09-15T23:12:11Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 773.14
+    },
+    "processed_at": "2025-07-25T13:33:31Z"
+  },
+  {
+    "redemption_id": "red_8379",
+    "investor_id": "inv_1160",
+    "fund_id": "fund_0027",
+    "units": 435,
+    "requested_at": "2025-09-15T23:12:30Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 84.74
+    },
+    "processed_at": "2025-07-22T09:25:44Z"
+  },
+  {
+    "redemption_id": "red_8380",
+    "investor_id": "inv_1206",
+    "fund_id": "fund_0482",
+    "units": 404,
+    "requested_at": "2025-09-15T23:12:12Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 128.59
+    },
+    "processed_at": "2025-01-03T18:37:36Z"
+  },
+  {
+    "redemption_id": "red_8381",
+    "investor_id": "inv_1342",
+    "fund_id": "fund_0310",
+    "units": 235,
+    "requested_at": "2025-09-15T23:14:00Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 90.62
+    },
+    "processed_at": "2025-06-29T03:04:08Z"
+  },
+  {
+    "redemption_id": "red_8382",
+    "investor_id": "inv_1321",
+    "fund_id": "fund_0121",
+    "units": 484,
+    "requested_at": "2025-09-15T23:12:28Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 723.97
+    },
+    "processed_at": "2025-01-03T20:07:38Z"
+  },
+  {
+    "redemption_id": "red_8383",
+    "investor_id": "inv_1228",
+    "fund_id": "fund_0217",
+    "units": 415,
+    "requested_at": "2025-09-15T23:13:05Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 146.2
+    },
+    "processed_at": "2025-08-06T08:11:08Z"
+  },
+  {
+    "redemption_id": "red_8384",
+    "investor_id": "inv_1187",
+    "fund_id": "fund_0532",
+    "units": 353,
+    "requested_at": "2025-09-15T23:12:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 195.24
+    },
+    "processed_at": "2025-05-12T03:51:51Z"
+  },
+  {
+    "redemption_id": "red_8385",
+    "investor_id": "inv_1315",
+    "fund_id": "fund_0374",
+    "units": 493,
+    "requested_at": "2025-09-15T23:14:54Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 191.83
+    },
+    "processed_at": "2025-06-10T23:51:21Z"
+  },
+  {
+    "redemption_id": "red_8386",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0309",
+    "units": 478,
+    "requested_at": "2025-09-15T23:14:14Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 544.2
+    },
+    "processed_at": "2025-07-09T09:18:13Z"
+  },
+  {
+    "redemption_id": "red_8387",
+    "investor_id": "inv_1021",
+    "fund_id": "fund_0462",
+    "units": 61,
+    "requested_at": "2025-09-15T23:14:31Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 119.19
+    },
+    "processed_at": "2025-05-05T13:37:44Z"
+  },
+  {
+    "redemption_id": "red_8388",
+    "investor_id": "inv_1211",
+    "fund_id": "fund_0624",
+    "units": 249,
+    "requested_at": "2025-09-15T23:13:54Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 275.67
+    },
+    "processed_at": "2025-03-17T14:51:33Z"
+  },
+  {
+    "redemption_id": "red_8389",
+    "investor_id": "inv_1063",
+    "fund_id": "fund_0019",
+    "units": 379,
+    "requested_at": "2025-09-15T23:14:24Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 682.96
+    },
+    "processed_at": "2025-07-06T21:48:04Z"
+  },
+  {
+    "redemption_id": "red_8390",
+    "investor_id": "inv_1116",
+    "fund_id": "fund_0506",
+    "units": 335,
+    "requested_at": "2025-09-15T23:12:43Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 320.36
+    },
+    "processed_at": "2025-08-12T13:51:45Z"
+  },
+  {
+    "redemption_id": "red_8391",
+    "investor_id": "inv_1100",
+    "fund_id": "fund_0285",
+    "units": 127,
+    "requested_at": "2025-09-15T23:13:44Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 97.88
+    },
+    "processed_at": "2025-02-19T19:57:45Z"
+  },
+  {
+    "redemption_id": "red_8392",
+    "investor_id": "inv_1309",
+    "fund_id": "fund_0491",
+    "units": 442,
+    "requested_at": "2025-09-15T23:13:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 494.38
+    },
+    "processed_at": "2025-05-04T03:13:13Z"
+  },
+  {
+    "redemption_id": "red_8393",
+    "investor_id": "inv_1321",
+    "fund_id": "fund_0318",
+    "units": 218,
+    "requested_at": "2025-09-15T23:14:12Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 213.42
+    },
+    "processed_at": "2025-01-16T14:17:22Z"
+  },
+  {
+    "redemption_id": "red_8394",
+    "investor_id": "inv_1328",
+    "fund_id": "fund_0150",
+    "units": 352,
+    "requested_at": "2025-09-15T23:12:44Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 530.64
+    },
+    "processed_at": "2025-07-11T17:33:50Z"
+  },
+  {
+    "redemption_id": "red_8395",
+    "investor_id": "inv_1179",
+    "fund_id": "fund_0022",
+    "units": 222,
+    "requested_at": "2025-09-15T23:14:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 151.38
+    },
+    "processed_at": "2025-02-22T00:18:02Z"
+  },
+  {
+    "redemption_id": "red_8396",
+    "investor_id": "inv_1327",
+    "fund_id": "fund_0063",
+    "units": 307,
+    "requested_at": "2025-09-15T23:12:18Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 453.07
+    },
+    "processed_at": "2025-08-07T01:46:21Z"
+  },
+  {
+    "redemption_id": "red_8397",
+    "investor_id": "inv_1047",
+    "fund_id": "fund_0723",
+    "units": 330,
+    "requested_at": "2025-09-15T23:14:18Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 640.7
+    },
+    "processed_at": "2025-05-16T13:32:59Z"
+  },
+  {
+    "redemption_id": "red_8398",
+    "investor_id": "inv_1031",
+    "fund_id": "fund_0245",
+    "units": 385,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 628.32
+    },
+    "processed_at": "2025-07-13T14:20:46Z"
+  },
+  {
+    "redemption_id": "red_8399",
+    "investor_id": "inv_1148",
+    "fund_id": "fund_0665",
+    "units": 205,
+    "requested_at": "2025-09-15T23:14:44Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 83.11
+    },
+    "processed_at": "2025-01-05T12:43:11Z"
+  },
+  {
+    "redemption_id": "red_8400",
+    "investor_id": "inv_1111",
+    "fund_id": "fund_0182",
+    "units": 230,
+    "requested_at": "2025-09-15T23:14:23Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 45.31
+    },
+    "processed_at": "2025-02-04T03:37:11Z"
+  },
+  {
+    "redemption_id": "red_8401",
+    "investor_id": "inv_1221",
+    "fund_id": "fund_0604",
+    "units": 322,
+    "requested_at": "2025-09-15T23:13:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 270.8
+    },
+    "processed_at": "2025-06-16T02:50:30Z"
+  },
+  {
+    "redemption_id": "red_8402",
+    "investor_id": "inv_1030",
+    "fund_id": "fund_0264",
+    "units": 237,
+    "requested_at": "2025-09-15T23:14:47Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 188.72
+    },
+    "processed_at": "2025-02-02T01:17:54Z"
+  },
+  {
+    "redemption_id": "red_8403",
+    "investor_id": "inv_1302",
+    "fund_id": "fund_0158",
+    "units": 363,
+    "requested_at": "2025-09-15T23:14:46Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 368.19
+    },
+    "processed_at": "2025-01-01T04:09:47Z"
+  },
+  {
+    "redemption_id": "red_8404",
+    "investor_id": "inv_1276",
+    "fund_id": "fund_0010",
+    "units": 306,
+    "requested_at": "2025-09-15T23:12:27Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 230.11
+    },
+    "processed_at": "2025-09-03T18:05:51Z"
+  },
+  {
+    "redemption_id": "red_8405",
+    "investor_id": "inv_1026",
+    "fund_id": "fund_0098",
+    "units": 225,
+    "requested_at": "2025-09-15T23:15:02Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 77.49
+    },
+    "processed_at": "2025-05-14T05:20:43Z"
+  },
+  {
+    "redemption_id": "red_8406",
+    "investor_id": "inv_1011",
+    "fund_id": "fund_0562",
+    "units": 56,
+    "requested_at": "2025-09-15T23:14:32Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 96.51
+    },
+    "processed_at": "2025-07-27T04:23:31Z"
+  },
+  {
+    "redemption_id": "red_8407",
+    "investor_id": "inv_1137",
+    "fund_id": "fund_0019",
+    "units": 232,
+    "requested_at": "2025-09-15T23:13:48Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 181.35
+    },
+    "processed_at": "2025-02-11T01:30:48Z"
+  },
+  {
+    "redemption_id": "red_8408",
+    "investor_id": "inv_1121",
+    "fund_id": "fund_0701",
+    "units": 27,
+    "requested_at": "2025-09-15T23:13:44Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 12.03
+    },
+    "processed_at": "2025-04-29T12:32:38Z"
+  },
+  {
+    "redemption_id": "red_8409",
+    "investor_id": "inv_1328",
+    "fund_id": "fund_0156",
+    "units": 124,
+    "requested_at": "2025-09-15T23:14:22Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 221.84
+    },
+    "processed_at": "2025-01-29T16:53:42Z"
+  },
+  {
+    "redemption_id": "red_8410",
+    "investor_id": "inv_1307",
+    "fund_id": "fund_0711",
+    "units": 479,
+    "requested_at": "2025-09-15T23:14:31Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 432.01
+    },
+    "processed_at": "2025-05-21T06:09:08Z"
+  },
+  {
+    "redemption_id": "red_8411",
+    "investor_id": "inv_1387",
+    "fund_id": "fund_0342",
+    "units": 390,
+    "requested_at": "2025-09-15T23:12:33Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 713.0
+    },
+    "processed_at": "2025-06-13T14:21:13Z"
+  },
+  {
+    "redemption_id": "red_8412",
+    "investor_id": "inv_1242",
+    "fund_id": "fund_0383",
+    "units": 14,
+    "requested_at": "2025-09-15T23:14:33Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 5.11
+    },
+    "processed_at": "2025-04-10T14:03:30Z"
+  },
+  {
+    "redemption_id": "red_8413",
+    "investor_id": "inv_1401",
+    "fund_id": "fund_0195",
+    "units": 81,
+    "requested_at": "2025-09-15T23:13:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 100.65
+    },
+    "processed_at": "2025-03-17T16:53:53Z"
+  },
+  {
+    "redemption_id": "red_8414",
+    "investor_id": "inv_1220",
+    "fund_id": "fund_0270",
+    "units": 61,
+    "requested_at": "2025-09-15T23:14:19Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 33.82
+    },
+    "processed_at": "2025-06-28T10:55:56Z"
+  },
+  {
+    "redemption_id": "red_8415",
+    "investor_id": "inv_1313",
+    "fund_id": "fund_0320",
+    "units": 13,
+    "requested_at": "2025-09-15T23:13:12Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 15.22
+    },
+    "processed_at": "2025-07-21T02:38:44Z"
+  },
+  {
+    "redemption_id": "red_8416",
+    "investor_id": "inv_1078",
+    "fund_id": "fund_0430",
+    "units": 434,
+    "requested_at": "2025-09-15T23:14:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 415.69
+    },
+    "processed_at": "2025-09-05T13:20:34Z"
+  },
+  {
+    "redemption_id": "red_8417",
+    "investor_id": "inv_1278",
+    "fund_id": "fund_0093",
+    "units": 185,
+    "requested_at": "2025-09-15T23:13:45Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 174.4
+    },
+    "processed_at": "2025-04-11T13:54:59Z"
+  },
+  {
+    "redemption_id": "red_8418",
+    "investor_id": "inv_1007",
+    "fund_id": "fund_0267",
+    "units": 394,
+    "requested_at": "2025-09-15T23:14:21Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 556.09
+    },
+    "processed_at": "2025-08-03T22:40:59Z"
+  },
+  {
+    "redemption_id": "red_8419",
+    "investor_id": "inv_1143",
+    "fund_id": "fund_0753",
+    "units": 287,
+    "requested_at": "2025-09-15T23:13:09Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 89.97
+    },
+    "processed_at": "2025-09-03T18:38:31Z"
+  },
+  {
+    "redemption_id": "red_8420",
+    "investor_id": "inv_1072",
+    "fund_id": "fund_0108",
+    "units": 140,
+    "requested_at": "2025-09-15T23:13:59Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 48.69
+    },
+    "processed_at": "2025-06-04T00:48:06Z"
+  },
+  {
+    "redemption_id": "red_8421",
+    "investor_id": "inv_1093",
+    "fund_id": "fund_0232",
+    "units": 443,
+    "requested_at": "2025-09-15T23:13:13Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 883.47
+    },
+    "processed_at": "2025-08-15T02:29:44Z"
+  },
+  {
+    "redemption_id": "red_8422",
+    "investor_id": "inv_1165",
+    "fund_id": "fund_0671",
+    "units": 398,
+    "requested_at": "2025-09-15T23:13:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 159.8
+    },
+    "processed_at": "2025-03-26T17:14:39Z"
+  },
+  {
+    "redemption_id": "red_8423",
+    "investor_id": "inv_1008",
+    "fund_id": "fund_0094",
+    "units": 240,
+    "requested_at": "2025-09-15T23:12:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 74.26
+    },
+    "processed_at": "2025-02-02T16:06:26Z"
+  },
+  {
+    "redemption_id": "red_8424",
+    "investor_id": "inv_1358",
+    "fund_id": "fund_0491",
+    "units": 375,
+    "requested_at": "2025-09-15T23:13:32Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 122.14
+    },
+    "processed_at": "2025-06-07T11:42:38Z"
+  },
+  {
+    "redemption_id": "red_8425",
+    "investor_id": "inv_1118",
+    "fund_id": "fund_0303",
+    "units": 396,
+    "requested_at": "2025-09-15T23:13:55Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 762.81
+    },
+    "processed_at": "2025-05-02T10:51:34Z"
+  },
+  {
+    "redemption_id": "red_8426",
+    "investor_id": "inv_1197",
+    "fund_id": "fund_0117",
+    "units": 378,
+    "requested_at": "2025-09-15T23:13:37Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 79.04
+    },
+    "processed_at": "2025-05-14T17:54:42Z"
+  },
+  {
+    "redemption_id": "red_8427",
+    "investor_id": "inv_1404",
+    "fund_id": "fund_0394",
+    "units": 408,
+    "requested_at": "2025-09-15T23:14:23Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 435.66
+    },
+    "processed_at": "2025-05-24T06:36:52Z"
+  },
+  {
+    "redemption_id": "red_8428",
+    "investor_id": "inv_1102",
+    "fund_id": "fund_0822",
+    "units": 198,
+    "requested_at": "2025-09-15T23:12:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 321.1
+    },
+    "processed_at": "2025-08-09T20:56:41Z"
+  },
+  {
+    "redemption_id": "red_8429",
+    "investor_id": "inv_1264",
+    "fund_id": "fund_0422",
+    "units": 334,
+    "requested_at": "2025-09-15T23:12:51Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 407.98
+    },
+    "processed_at": "2025-09-09T16:26:45Z"
+  },
+  {
+    "redemption_id": "red_8430",
+    "investor_id": "inv_1078",
+    "fund_id": "fund_0361",
+    "units": 475,
+    "requested_at": "2025-09-15T23:12:42Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 741.57
+    },
+    "processed_at": "2025-01-18T06:32:15Z"
+  },
+  {
+    "redemption_id": "red_8431",
+    "investor_id": "inv_1298",
+    "fund_id": "fund_0173",
+    "units": 309,
+    "requested_at": "2025-09-15T23:14:07Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 463.44
+    },
+    "processed_at": "2025-01-23T09:09:14Z"
+  },
+  {
+    "redemption_id": "red_8432",
+    "investor_id": "inv_1100",
+    "fund_id": "fund_0473",
+    "units": 369,
+    "requested_at": "2025-09-15T23:12:17Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 370.29
+    },
+    "processed_at": "2025-08-28T08:40:58Z"
+  },
+  {
+    "redemption_id": "red_8433",
+    "investor_id": "inv_1175",
+    "fund_id": "fund_0820",
+    "units": 472,
+    "requested_at": "2025-09-15T23:14:05Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 107.9
+    },
+    "processed_at": "2025-05-25T00:04:50Z"
+  },
+  {
+    "redemption_id": "red_8434",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0437",
+    "units": 461,
+    "requested_at": "2025-09-15T23:12:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 217.78
+    },
+    "processed_at": "2025-07-19T12:48:47Z"
+  },
+  {
+    "redemption_id": "red_8435",
+    "investor_id": "inv_1265",
+    "fund_id": "fund_0071",
+    "units": 176,
+    "requested_at": "2025-09-15T23:12:45Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 34.67
+    },
+    "processed_at": "2025-04-09T15:21:58Z"
+  },
+  {
+    "redemption_id": "red_8436",
+    "investor_id": "inv_1355",
+    "fund_id": "fund_0674",
+    "units": 259,
+    "requested_at": "2025-09-15T23:14:43Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 143.07
+    },
+    "processed_at": "2025-07-24T00:01:11Z"
+  },
+  {
+    "redemption_id": "red_8437",
+    "investor_id": "inv_1014",
+    "fund_id": "fund_0557",
+    "units": 24,
+    "requested_at": "2025-09-15T23:12:29Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 24.7
+    },
+    "processed_at": "2025-03-11T09:30:38Z"
+  },
+  {
+    "redemption_id": "red_8438",
+    "investor_id": "inv_1344",
+    "fund_id": "fund_0288",
+    "units": 34,
+    "requested_at": "2025-09-15T23:14:32Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 8.88
+    },
+    "processed_at": "2025-07-30T23:32:01Z"
+  },
+  {
+    "redemption_id": "red_8439",
+    "investor_id": "inv_1122",
+    "fund_id": "fund_0221",
+    "units": 305,
+    "requested_at": "2025-09-15T23:13:17Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 398.45
+    },
+    "processed_at": "2025-05-16T01:55:41Z"
+  },
+  {
+    "redemption_id": "red_8440",
+    "investor_id": "inv_1151",
+    "fund_id": "fund_0583",
+    "units": 404,
+    "requested_at": "2025-09-15T23:12:40Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 137.08
+    },
+    "processed_at": "2025-02-14T02:48:59Z"
+  },
+  {
+    "redemption_id": "red_8441",
+    "investor_id": "inv_1162",
+    "fund_id": "fund_0415",
+    "units": 399,
+    "requested_at": "2025-09-15T23:13:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 710.78
+    },
+    "processed_at": "2025-05-25T03:36:50Z"
+  },
+  {
+    "redemption_id": "red_8442",
+    "investor_id": "inv_1379",
+    "fund_id": "fund_0677",
+    "units": 329,
+    "requested_at": "2025-09-15T23:14:19Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 619.24
+    },
+    "processed_at": "2025-05-18T22:35:11Z"
+  },
+  {
+    "redemption_id": "red_8443",
+    "investor_id": "inv_1056",
+    "fund_id": "fund_0508",
+    "units": 155,
+    "requested_at": "2025-09-15T23:13:28Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 185.02
+    },
+    "processed_at": "2025-05-22T22:01:03Z"
+  },
+  {
+    "redemption_id": "red_8444",
+    "investor_id": "inv_1244",
+    "fund_id": "fund_0392",
+    "units": 172,
+    "requested_at": "2025-09-15T23:13:27Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 93.6
+    },
+    "processed_at": "2025-06-19T07:31:26Z"
+  },
+  {
+    "redemption_id": "red_8445",
+    "investor_id": "inv_1210",
+    "fund_id": "fund_0716",
+    "units": 457,
+    "requested_at": "2025-09-15T23:13:04Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 800.76
+    },
+    "processed_at": "2025-03-15T08:02:19Z"
+  },
+  {
+    "redemption_id": "red_8446",
+    "investor_id": "inv_1186",
+    "fund_id": "fund_0336",
+    "units": 278,
+    "requested_at": "2025-09-15T23:15:01Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 480.3
+    },
+    "processed_at": "2025-02-20T20:30:10Z"
+  },
+  {
+    "redemption_id": "red_8447",
+    "investor_id": "inv_1207",
+    "fund_id": "fund_0008",
+    "units": 34,
+    "requested_at": "2025-09-15T23:14:52Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 52.23
+    },
+    "processed_at": "2025-09-10T08:15:46Z"
+  },
+  {
+    "redemption_id": "red_8448",
+    "investor_id": "inv_1448",
+    "fund_id": "fund_0078",
+    "units": 307,
+    "requested_at": "2025-09-15T23:14:27Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 108.74
+    },
+    "processed_at": "2025-06-22T05:39:35Z"
+  },
+  {
+    "redemption_id": "red_8449",
+    "investor_id": "inv_1056",
+    "fund_id": "fund_0327",
+    "units": 140,
+    "requested_at": "2025-09-15T23:13:29Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 46.9
+    },
+    "processed_at": "2025-02-10T09:34:08Z"
+  },
+  {
+    "redemption_id": "red_8450",
+    "investor_id": "inv_1415",
+    "fund_id": "fund_0625",
+    "units": 486,
+    "requested_at": "2025-09-15T23:14:26Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 711.12
+    },
+    "processed_at": "2025-07-07T09:48:09Z"
+  },
+  {
+    "redemption_id": "red_8451",
+    "investor_id": "inv_1107",
+    "fund_id": "fund_0231",
+    "units": 204,
+    "requested_at": "2025-09-15T23:14:24Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 262.92
+    },
+    "processed_at": "2025-07-28T05:53:00Z"
+  },
+  {
+    "redemption_id": "red_8452",
+    "investor_id": "inv_1319",
+    "fund_id": "fund_0585",
+    "units": 274,
+    "requested_at": "2025-09-15T23:14:13Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 358.83
+    },
+    "processed_at": "2025-06-29T19:08:06Z"
+  },
+  {
+    "redemption_id": "red_8453",
+    "investor_id": "inv_1224",
+    "fund_id": "fund_0132",
+    "units": 58,
+    "requested_at": "2025-09-15T23:13:50Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 39.72
+    },
+    "processed_at": "2025-02-11T22:29:47Z"
+  },
+  {
+    "redemption_id": "red_8454",
+    "investor_id": "inv_1413",
+    "fund_id": "fund_0866",
+    "units": 54,
+    "requested_at": "2025-09-15T23:14:45Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 104.53
+    },
+    "processed_at": "2025-01-29T22:16:52Z"
+  },
+  {
+    "redemption_id": "red_8455",
+    "investor_id": "inv_1096",
+    "fund_id": "fund_0012",
+    "units": 72,
+    "requested_at": "2025-09-15T23:13:42Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 59.48
+    },
+    "processed_at": "2025-03-05T16:25:55Z"
+  },
+  {
+    "redemption_id": "red_8456",
+    "investor_id": "inv_1196",
+    "fund_id": "fund_0659",
+    "units": 146,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 248.86
+    },
+    "processed_at": "2025-08-17T01:57:56Z"
+  },
+  {
+    "redemption_id": "red_8457",
+    "investor_id": "inv_1106",
+    "fund_id": "fund_0288",
+    "units": 208,
+    "requested_at": "2025-09-15T23:13:23Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 245.34
+    },
+    "processed_at": "2025-09-05T04:50:14Z"
+  },
+  {
+    "redemption_id": "red_8458",
+    "investor_id": "inv_1431",
+    "fund_id": "fund_0253",
+    "units": 466,
+    "requested_at": "2025-09-15T23:12:43Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 927.71
+    },
+    "processed_at": "2025-03-19T03:33:07Z"
+  },
+  {
+    "redemption_id": "red_8459",
+    "investor_id": "inv_1131",
+    "fund_id": "fund_0649",
+    "units": 436,
+    "requested_at": "2025-09-15T23:14:22Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 473.45
+    },
+    "processed_at": "2025-05-10T02:19:23Z"
+  },
+  {
+    "redemption_id": "red_8460",
+    "investor_id": "inv_1198",
+    "fund_id": "fund_0420",
+    "units": 40,
+    "requested_at": "2025-09-15T23:12:53Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 64.3
+    },
+    "processed_at": "2025-08-14T21:32:31Z"
+  },
+  {
+    "redemption_id": "red_8461",
+    "investor_id": "inv_1125",
+    "fund_id": "fund_0585",
+    "units": 199,
+    "requested_at": "2025-09-15T23:14:17Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 386.2
+    },
+    "processed_at": "2025-07-04T03:40:19Z"
+  },
+  {
+    "redemption_id": "red_8462",
+    "investor_id": "inv_1087",
+    "fund_id": "fund_0582",
+    "units": 329,
+    "requested_at": "2025-09-15T23:13:15Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 56.79
+    },
+    "processed_at": "2025-06-27T02:13:36Z"
+  },
+  {
+    "redemption_id": "red_8463",
+    "investor_id": "inv_1444",
+    "fund_id": "fund_0308",
+    "units": 395,
+    "requested_at": "2025-09-15T23:13:58Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 564.93
+    },
+    "processed_at": "2025-04-24T12:37:01Z"
+  },
+  {
+    "redemption_id": "red_8464",
+    "investor_id": "inv_1439",
+    "fund_id": "fund_0802",
+    "units": 403,
+    "requested_at": "2025-09-15T23:13:57Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 468.0
+    },
+    "processed_at": "2025-01-31T21:25:31Z"
+  },
+  {
+    "redemption_id": "red_8465",
+    "investor_id": "inv_1108",
+    "fund_id": "fund_0165",
+    "units": 476,
+    "requested_at": "2025-09-15T23:14:16Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 316.59
+    },
+    "processed_at": "2025-07-03T02:53:47Z"
+  },
+  {
+    "redemption_id": "red_8466",
+    "investor_id": "inv_1168",
+    "fund_id": "fund_0195",
+    "units": 436,
+    "requested_at": "2025-09-15T23:14:28Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 819.03
+    },
+    "processed_at": "2025-09-15T10:40:03Z"
+  },
+  {
+    "redemption_id": "red_8467",
+    "investor_id": "inv_1100",
+    "fund_id": "fund_0775",
+    "units": 440,
+    "requested_at": "2025-09-15T23:13:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 365.64
+    },
+    "processed_at": "2025-06-02T07:55:33Z"
+  },
+  {
+    "redemption_id": "red_8468",
+    "investor_id": "inv_1293",
+    "fund_id": "fund_0057",
+    "units": 440,
+    "requested_at": "2025-09-15T23:14:03Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 459.23
+    },
+    "processed_at": "2025-07-13T07:33:33Z"
+  },
+  {
+    "redemption_id": "red_8469",
+    "investor_id": "inv_1206",
+    "fund_id": "fund_0763",
+    "units": 32,
+    "requested_at": "2025-09-15T23:13:31Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 55.86
+    },
+    "processed_at": "2025-02-18T03:47:21Z"
+  },
+  {
+    "redemption_id": "red_8470",
+    "investor_id": "inv_1221",
+    "fund_id": "fund_0316",
+    "units": 249,
+    "requested_at": "2025-09-15T23:13:11Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 214.41
+    },
+    "processed_at": "2025-08-28T06:31:58Z"
+  },
+  {
+    "redemption_id": "red_8471",
+    "investor_id": "inv_1341",
+    "fund_id": "fund_0430",
+    "units": 88,
+    "requested_at": "2025-09-15T23:13:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 38.99
+    },
+    "processed_at": "2025-02-17T08:13:50Z"
+  },
+  {
+    "redemption_id": "red_8472",
+    "investor_id": "inv_1175",
+    "fund_id": "fund_0007",
+    "units": 281,
+    "requested_at": "2025-09-15T23:14:31Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 352.88
+    },
+    "processed_at": "2025-02-03T16:21:23Z"
+  },
+  {
+    "redemption_id": "red_8473",
+    "investor_id": "inv_1401",
+    "fund_id": "fund_0256",
+    "units": 157,
+    "requested_at": "2025-09-15T23:12:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 219.23
+    },
+    "processed_at": "2025-01-29T17:37:48Z"
+  },
+  {
+    "redemption_id": "red_8474",
+    "investor_id": "inv_1034",
+    "fund_id": "fund_0741",
+    "units": 283,
+    "requested_at": "2025-09-15T23:12:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 182.14
+    },
+    "processed_at": "2025-05-17T05:03:52Z"
+  },
+  {
+    "redemption_id": "red_8475",
+    "investor_id": "inv_1153",
+    "fund_id": "fund_0323",
+    "units": 42,
+    "requested_at": "2025-09-15T23:14:07Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 49.09
+    },
+    "processed_at": "2025-08-11T15:31:48Z"
+  },
+  {
+    "redemption_id": "red_8476",
+    "investor_id": "inv_1005",
+    "fund_id": "fund_0031",
+    "units": 484,
+    "requested_at": "2025-09-15T23:13:37Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 753.59
+    },
+    "processed_at": "2025-08-12T20:45:52Z"
+  },
+  {
+    "redemption_id": "red_8477",
+    "investor_id": "inv_1040",
+    "fund_id": "fund_0120",
+    "units": 287,
+    "requested_at": "2025-09-15T23:12:54Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 201.04
+    },
+    "processed_at": "2025-06-26T01:20:32Z"
+  },
+  {
+    "redemption_id": "red_8478",
+    "investor_id": "inv_1047",
+    "fund_id": "fund_0256",
+    "units": 262,
+    "requested_at": "2025-09-15T23:14:32Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 175.64
+    },
+    "processed_at": "2025-07-05T06:27:14Z"
+  },
+  {
+    "redemption_id": "red_8479",
+    "investor_id": "inv_1219",
+    "fund_id": "fund_0615",
+    "units": 61,
+    "requested_at": "2025-09-15T23:14:55Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 6.14
+    },
+    "processed_at": "2025-06-11T19:58:31Z"
+  },
+  {
+    "redemption_id": "red_8480",
+    "investor_id": "inv_1075",
+    "fund_id": "fund_0244",
+    "units": 18,
+    "requested_at": "2025-09-15T23:14:24Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 3.43
+    },
+    "processed_at": "2025-08-08T01:56:25Z"
+  },
+  {
+    "redemption_id": "red_8481",
+    "investor_id": "inv_1254",
+    "fund_id": "fund_0353",
+    "units": 204,
+    "requested_at": "2025-09-15T23:12:51Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 186.19
+    },
+    "processed_at": "2025-08-22T07:37:55Z"
+  },
+  {
+    "redemption_id": "red_8482",
+    "investor_id": "inv_1076",
+    "fund_id": "fund_0043",
+    "units": 222,
+    "requested_at": "2025-09-15T23:14:03Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 387.72
+    },
+    "processed_at": "2025-06-26T23:02:38Z"
+  },
+  {
+    "redemption_id": "red_8483",
+    "investor_id": "inv_1303",
+    "fund_id": "fund_0540",
+    "units": 375,
+    "requested_at": "2025-09-15T23:12:14Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 396.19
+    },
+    "processed_at": "2025-04-21T23:29:40Z"
+  },
+  {
+    "redemption_id": "red_8484",
+    "investor_id": "inv_1404",
+    "fund_id": "fund_0916",
+    "units": 291,
+    "requested_at": "2025-09-15T23:14:34Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 510.47
+    },
+    "processed_at": "2025-05-03T16:23:48Z"
+  },
+  {
+    "redemption_id": "red_8485",
+    "investor_id": "inv_1395",
+    "fund_id": "fund_0526",
+    "units": 269,
+    "requested_at": "2025-09-15T23:12:55Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 391.1
+    },
+    "processed_at": "2025-01-11T03:42:27Z"
+  },
+  {
+    "redemption_id": "red_8486",
+    "investor_id": "inv_1481",
+    "fund_id": "fund_0096",
+    "units": 174,
+    "requested_at": "2025-09-15T23:13:17Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 302.57
+    },
+    "processed_at": "2025-05-17T01:31:06Z"
+  },
+  {
+    "redemption_id": "red_8487",
+    "investor_id": "inv_1164",
+    "fund_id": "fund_0212",
+    "units": 23,
+    "requested_at": "2025-09-15T23:12:10Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 27.06
+    },
+    "processed_at": "2025-09-03T04:04:05Z"
+  },
+  {
+    "redemption_id": "red_8488",
+    "investor_id": "inv_1423",
+    "fund_id": "fund_0552",
+    "units": 278,
+    "requested_at": "2025-09-15T23:12:58Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 286.28
+    },
+    "processed_at": "2025-06-20T15:53:36Z"
+  },
+  {
+    "redemption_id": "red_8489",
+    "investor_id": "inv_1390",
+    "fund_id": "fund_0296",
+    "units": 271,
+    "requested_at": "2025-09-15T23:12:19Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 414.06
+    },
+    "processed_at": "2025-06-14T23:32:03Z"
+  },
+  {
+    "redemption_id": "red_8490",
+    "investor_id": "inv_1271",
+    "fund_id": "fund_0960",
+    "units": 97,
+    "requested_at": "2025-09-15T23:12:37Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 71.78
+    },
+    "processed_at": "2025-05-28T20:08:52Z"
+  },
+  {
+    "redemption_id": "red_8491",
+    "investor_id": "inv_1484",
+    "fund_id": "fund_0372",
+    "units": 99,
+    "requested_at": "2025-09-15T23:12:32Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 147.62
+    },
+    "processed_at": "2025-01-16T03:09:38Z"
+  },
+  {
+    "redemption_id": "red_8492",
+    "investor_id": "inv_1004",
+    "fund_id": "fund_0424",
+    "units": 398,
+    "requested_at": "2025-09-15T23:13:41Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 528.38
+    },
+    "processed_at": "2025-08-10T01:40:36Z"
+  },
+  {
+    "redemption_id": "red_8493",
+    "investor_id": "inv_1025",
+    "fund_id": "fund_0545",
+    "units": 365,
+    "requested_at": "2025-09-15T23:13:35Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 343.54
+    },
+    "processed_at": "2025-06-15T04:58:21Z"
+  },
+  {
+    "redemption_id": "red_8494",
+    "investor_id": "inv_1062",
+    "fund_id": "fund_0250",
+    "units": 494,
+    "requested_at": "2025-09-15T23:13:25Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 185.15
+    },
+    "processed_at": "2025-08-19T16:51:40Z"
+  },
+  {
+    "redemption_id": "red_8495",
+    "investor_id": "inv_1386",
+    "fund_id": "fund_0776",
+    "units": 64,
+    "requested_at": "2025-09-15T23:14:15Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 103.41
+    },
+    "processed_at": "2025-02-02T15:28:34Z"
+  },
+  {
+    "redemption_id": "red_8496",
+    "investor_id": "inv_1334",
+    "fund_id": "fund_0019",
+    "units": 196,
+    "requested_at": "2025-09-15T23:12:36Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 48.92
+    },
+    "processed_at": "2025-04-12T12:25:41Z"
+  },
+  {
+    "redemption_id": "red_8497",
+    "investor_id": "inv_1081",
+    "fund_id": "fund_0585",
+    "units": 280,
+    "requested_at": "2025-09-15T23:12:38Z",
+    "status": "processed",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 51.04
+    },
+    "processed_at": "2025-05-31T07:58:39Z"
+  },
+  {
+    "redemption_id": "red_8498",
+    "investor_id": "inv_1032",
+    "fund_id": "fund_0254",
+    "units": 30,
+    "requested_at": "2025-09-15T23:12:35Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 35.31
+    },
+    "processed_at": "2025-04-07T11:13:36Z"
+  },
+  {
+    "redemption_id": "red_8499",
+    "investor_id": "inv_1358",
+    "fund_id": "fund_0487",
+    "units": 421,
+    "requested_at": "2025-09-15T23:12:56Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 83.61
+    },
+    "processed_at": "2025-03-28T20:04:07Z"
+  },
+  {
+    "redemption_id": "red_8500",
+    "investor_id": "inv_1158",
+    "fund_id": "fund_0305",
+    "units": 357,
+    "requested_at": "2025-09-15T23:14:40Z",
+    "status": "pending",
+    "fees": {
+      "redemption_fee_pct": 0.01,
+      "fee_amount": 556.85
+    },
+    "processed_at": "2025-01-14T13:10:52Z"
+  }
+]

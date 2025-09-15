@@ -1,0 +1,5002 @@
+[
+    {
+        "user_id": "user_0001",
+        "first_name": "zachary",
+        "last_name": "snyder",
+        "username": "zachary.snyder80",
+        "role_id": "role_fundmgr",
+        "email": "zachary.snyder@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:07Z"
+    },
+    {
+        "user_id": "user_0002",
+        "first_name": "tyler",
+        "last_name": "fisher",
+        "username": "tyler.fisher83",
+        "role_id": "role_finance",
+        "email": "tyler.fisher@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:18Z"
+    },
+    {
+        "user_id": "user_0003",
+        "first_name": "patricia",
+        "last_name": "allen",
+        "username": "patricia.allen61",
+        "role_id": "role_compliance",
+        "email": "patricia.allen@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:25Z"
+    },
+    {
+        "user_id": "user_0004",
+        "first_name": "kimberly",
+        "last_name": "wilson",
+        "username": "kimberly.wilson78",
+        "role_id": "role_sysadmin",
+        "email": "kimberly.wilson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:43Z"
+    },
+    {
+        "user_id": "user_0005",
+        "first_name": "nicole",
+        "last_name": "coleman",
+        "username": "nicole.coleman39",
+        "role_id": "role_sysadmin",
+        "email": "nicole.coleman@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:55Z"
+    },
+    {
+        "user_id": "user_0006",
+        "first_name": "caleb",
+        "last_name": "tran",
+        "username": "caleb.tran69",
+        "role_id": "role_compliance",
+        "email": "caleb.tran@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:48Z"
+    },
+    {
+        "user_id": "user_0007",
+        "first_name": "jeffrey",
+        "last_name": "juarez",
+        "username": "jeffrey.juarez94",
+        "role_id": "role_fundmgr",
+        "email": "jeffrey.juarez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:02Z"
+    },
+    {
+        "user_id": "user_0008",
+        "first_name": "jessica",
+        "last_name": "chan",
+        "username": "jessica.chan30",
+        "role_id": "role_fundmgr",
+        "email": "jessica.chan@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:02Z"
+    },
+    {
+        "user_id": "user_0009",
+        "first_name": "jason",
+        "last_name": "cisneros",
+        "username": "jason.cisneros68",
+        "role_id": "role_sysadmin",
+        "email": "jason.cisneros@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:39Z"
+    },
+    {
+        "user_id": "user_0010",
+        "first_name": "nicholas",
+        "last_name": "stanley",
+        "username": "nicholas.stanley5",
+        "role_id": "role_trader",
+        "email": "nicholas.stanley@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:52Z"
+    },
+    {
+        "user_id": "user_0011",
+        "first_name": "steven",
+        "last_name": "bennett",
+        "username": "steven.bennett77",
+        "role_id": "role_fundmgr",
+        "email": "steven.bennett@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:20Z"
+    },
+    {
+        "user_id": "user_0012",
+        "first_name": "mary",
+        "last_name": "montes",
+        "username": "mary.montes66",
+        "role_id": "role_sysadmin",
+        "email": "mary.montes@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:00Z"
+    },
+    {
+        "user_id": "user_0013",
+        "first_name": "rebecca",
+        "last_name": "obrien",
+        "username": "rebecca.obrien91",
+        "role_id": "role_fundmgr",
+        "email": "rebecca.obrien@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:02Z"
+    },
+    {
+        "user_id": "user_0014",
+        "first_name": "michael",
+        "last_name": "giles",
+        "username": "michael.giles82",
+        "role_id": "role_sysadmin",
+        "email": "michael.giles@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:55Z"
+    },
+    {
+        "user_id": "user_0015",
+        "first_name": "jason",
+        "last_name": "boone",
+        "username": "jason.boone61",
+        "role_id": "role_finance",
+        "email": "jason.boone@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:26Z"
+    },
+    {
+        "user_id": "user_0016",
+        "first_name": "matthew",
+        "last_name": "shields",
+        "username": "matthew.shields21",
+        "role_id": "role_finance",
+        "email": "matthew.shields@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:48Z"
+    },
+    {
+        "user_id": "user_0017",
+        "first_name": "ariel",
+        "last_name": "graham",
+        "username": "ariel.graham32",
+        "role_id": "role_compliance",
+        "email": "ariel.graham@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:22:03Z"
+    },
+    {
+        "user_id": "user_0018",
+        "first_name": "michael",
+        "last_name": "howard",
+        "username": "michael.howard55",
+        "role_id": "role_finance",
+        "email": "michael.howard@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:01Z"
+    },
+    {
+        "user_id": "user_0019",
+        "first_name": "kenneth",
+        "last_name": "moore",
+        "username": "kenneth.moore88",
+        "role_id": "role_sysadmin",
+        "email": "kenneth.moore@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:27Z"
+    },
+    {
+        "user_id": "user_0020",
+        "first_name": "tonya",
+        "last_name": "cooley",
+        "username": "tonya.cooley3",
+        "role_id": "role_fundmgr",
+        "email": "tonya.cooley@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:29Z"
+    },
+    {
+        "user_id": "user_0021",
+        "first_name": "adriana",
+        "last_name": "davis",
+        "username": "adriana.davis59",
+        "role_id": "role_finance",
+        "email": "adriana.davis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:04Z"
+    },
+    {
+        "user_id": "user_0022",
+        "first_name": "andrew",
+        "last_name": "moreno",
+        "username": "andrew.moreno86",
+        "role_id": "role_trader",
+        "email": "andrew.moreno@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:05Z"
+    },
+    {
+        "user_id": "user_0023",
+        "first_name": "susan",
+        "last_name": "flynn",
+        "username": "susan.flynn34",
+        "role_id": "role_trader",
+        "email": "susan.flynn@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:26Z"
+    },
+    {
+        "user_id": "user_0024",
+        "first_name": "lucas",
+        "last_name": "barber",
+        "username": "lucas.barber67",
+        "role_id": "role_compliance",
+        "email": "lucas.barber@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:09Z"
+    },
+    {
+        "user_id": "user_0025",
+        "first_name": "holly",
+        "last_name": "garcia",
+        "username": "holly.garcia31",
+        "role_id": "role_trader",
+        "email": "holly.garcia@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:02Z"
+    },
+    {
+        "user_id": "user_0026",
+        "first_name": "justin",
+        "last_name": "owens",
+        "username": "justin.owens59",
+        "role_id": "role_compliance",
+        "email": "justin.owens@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:27Z"
+    },
+    {
+        "user_id": "user_0027",
+        "first_name": "diana",
+        "last_name": "moran",
+        "username": "diana.moran47",
+        "role_id": "role_trader",
+        "email": "diana.moran@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:01Z"
+    },
+    {
+        "user_id": "user_0028",
+        "first_name": "kyle",
+        "last_name": "grimes",
+        "username": "kyle.grimes23",
+        "role_id": "role_sysadmin",
+        "email": "kyle.grimes@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:39Z"
+    },
+    {
+        "user_id": "user_0029",
+        "first_name": "daniel",
+        "last_name": "parker",
+        "username": "daniel.parker57",
+        "role_id": "role_finance",
+        "email": "daniel.parker@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:19Z"
+    },
+    {
+        "user_id": "user_0030",
+        "first_name": "christopher",
+        "last_name": "griffith",
+        "username": "christopher.griffith1",
+        "role_id": "role_fundmgr",
+        "email": "christopher.griffith@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:30Z"
+    },
+    {
+        "user_id": "user_0031",
+        "first_name": "alexis",
+        "last_name": "bartlett",
+        "username": "alexis.bartlett42",
+        "role_id": "role_sysadmin",
+        "email": "alexis.bartlett@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:19Z"
+    },
+    {
+        "user_id": "user_0032",
+        "first_name": "ricardo",
+        "last_name": "lewis",
+        "username": "ricardo.lewis45",
+        "role_id": "role_fundmgr",
+        "email": "ricardo.lewis@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:35Z"
+    },
+    {
+        "user_id": "user_0033",
+        "first_name": "heather",
+        "last_name": "davis",
+        "username": "heather.davis54",
+        "role_id": "role_fundmgr",
+        "email": "heather.davis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:10Z"
+    },
+    {
+        "user_id": "user_0034",
+        "first_name": "hannah",
+        "last_name": "walker",
+        "username": "hannah.walker52",
+        "role_id": "role_fundmgr",
+        "email": "hannah.walker@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:07Z"
+    },
+    {
+        "user_id": "user_0035",
+        "first_name": "angelica",
+        "last_name": "morgan",
+        "username": "angelica.morgan36",
+        "role_id": "role_fundmgr",
+        "email": "angelica.morgan@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:05Z"
+    },
+    {
+        "user_id": "user_0036",
+        "first_name": "jennifer",
+        "last_name": "krause",
+        "username": "jennifer.krause68",
+        "role_id": "role_fundmgr",
+        "email": "jennifer.krause@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:11Z"
+    },
+    {
+        "user_id": "user_0037",
+        "first_name": "bryan",
+        "last_name": "moore",
+        "username": "bryan.moore52",
+        "role_id": "role_fundmgr",
+        "email": "bryan.moore@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:55Z"
+    },
+    {
+        "user_id": "user_0038",
+        "first_name": "darren",
+        "last_name": "martin",
+        "username": "darren.martin44",
+        "role_id": "role_compliance",
+        "email": "darren.martin@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:31Z"
+    },
+    {
+        "user_id": "user_0039",
+        "first_name": "mrs.",
+        "last_name": "md",
+        "username": "mrs..md29",
+        "role_id": "role_finance",
+        "email": "mrs..md@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:05Z"
+    },
+    {
+        "user_id": "user_0040",
+        "first_name": "tyler",
+        "last_name": "anderson",
+        "username": "tyler.anderson78",
+        "role_id": "role_fundmgr",
+        "email": "tyler.anderson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:06Z"
+    },
+    {
+        "user_id": "user_0041",
+        "first_name": "tina",
+        "last_name": "nelson",
+        "username": "tina.nelson33",
+        "role_id": "role_compliance",
+        "email": "tina.nelson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:23Z"
+    },
+    {
+        "user_id": "user_0042",
+        "first_name": "robin",
+        "last_name": "hall",
+        "username": "robin.hall97",
+        "role_id": "role_trader",
+        "email": "robin.hall@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:16Z"
+    },
+    {
+        "user_id": "user_0043",
+        "first_name": "robert",
+        "last_name": "barrett",
+        "username": "robert.barrett40",
+        "role_id": "role_sysadmin",
+        "email": "robert.barrett@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:44Z"
+    },
+    {
+        "user_id": "user_0044",
+        "first_name": "stephanie",
+        "last_name": "velasquez",
+        "username": "stephanie.velasquez46",
+        "role_id": "role_sysadmin",
+        "email": "stephanie.velasquez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:52Z"
+    },
+    {
+        "user_id": "user_0045",
+        "first_name": "steven",
+        "last_name": "kane",
+        "username": "steven.kane58",
+        "role_id": "role_fundmgr",
+        "email": "steven.kane@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:48Z"
+    },
+    {
+        "user_id": "user_0046",
+        "first_name": "russell",
+        "last_name": "lee",
+        "username": "russell.lee33",
+        "role_id": "role_fundmgr",
+        "email": "russell.lee@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:22Z"
+    },
+    {
+        "user_id": "user_0047",
+        "first_name": "chelsea",
+        "last_name": "wilson",
+        "username": "chelsea.wilson18",
+        "role_id": "role_compliance",
+        "email": "chelsea.wilson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:49Z"
+    },
+    {
+        "user_id": "user_0048",
+        "first_name": "linda",
+        "last_name": "collier",
+        "username": "linda.collier33",
+        "role_id": "role_compliance",
+        "email": "linda.collier@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:30Z"
+    },
+    {
+        "user_id": "user_0049",
+        "first_name": "michael",
+        "last_name": "welch",
+        "username": "michael.welch48",
+        "role_id": "role_fundmgr",
+        "email": "michael.welch@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:49Z"
+    },
+    {
+        "user_id": "user_0050",
+        "first_name": "johnny",
+        "last_name": "collins",
+        "username": "johnny.collins53",
+        "role_id": "role_compliance",
+        "email": "johnny.collins@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:33Z"
+    },
+    {
+        "user_id": "user_0051",
+        "first_name": "samantha",
+        "last_name": "gomez",
+        "username": "samantha.gomez15",
+        "role_id": "role_finance",
+        "email": "samantha.gomez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:53Z"
+    },
+    {
+        "user_id": "user_0052",
+        "first_name": "sonia",
+        "last_name": "luna",
+        "username": "sonia.luna82",
+        "role_id": "role_fundmgr",
+        "email": "sonia.luna@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:40Z"
+    },
+    {
+        "user_id": "user_0053",
+        "first_name": "ashley",
+        "last_name": "moon",
+        "username": "ashley.moon23",
+        "role_id": "role_fundmgr",
+        "email": "ashley.moon@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:51Z"
+    },
+    {
+        "user_id": "user_0054",
+        "first_name": "elizabeth",
+        "last_name": "bonilla",
+        "username": "elizabeth.bonilla87",
+        "role_id": "role_compliance",
+        "email": "elizabeth.bonilla@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:40Z"
+    },
+    {
+        "user_id": "user_0055",
+        "first_name": "robert",
+        "last_name": "thompson",
+        "username": "robert.thompson13",
+        "role_id": "role_finance",
+        "email": "robert.thompson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:22Z"
+    },
+    {
+        "user_id": "user_0056",
+        "first_name": "christian",
+        "last_name": "baker",
+        "username": "christian.baker28",
+        "role_id": "role_fundmgr",
+        "email": "christian.baker@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:47Z"
+    },
+    {
+        "user_id": "user_0057",
+        "first_name": "dr.",
+        "last_name": "thompson",
+        "username": "dr..thompson76",
+        "role_id": "role_fundmgr",
+        "email": "dr..thompson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:22Z"
+    },
+    {
+        "user_id": "user_0058",
+        "first_name": "sarah",
+        "last_name": "gates",
+        "username": "sarah.gates89",
+        "role_id": "role_fundmgr",
+        "email": "sarah.gates@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:23Z"
+    },
+    {
+        "user_id": "user_0059",
+        "first_name": "holly",
+        "last_name": "barnes",
+        "username": "holly.barnes81",
+        "role_id": "role_trader",
+        "email": "holly.barnes@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:43Z"
+    },
+    {
+        "user_id": "user_0060",
+        "first_name": "misty",
+        "last_name": "jacobs",
+        "username": "misty.jacobs72",
+        "role_id": "role_fundmgr",
+        "email": "misty.jacobs@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:23Z"
+    },
+    {
+        "user_id": "user_0061",
+        "first_name": "jacqueline",
+        "last_name": "clark",
+        "username": "jacqueline.clark18",
+        "role_id": "role_sysadmin",
+        "email": "jacqueline.clark@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:37Z"
+    },
+    {
+        "user_id": "user_0062",
+        "first_name": "joshua",
+        "last_name": "davis",
+        "username": "joshua.davis35",
+        "role_id": "role_trader",
+        "email": "joshua.davis@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:03Z"
+    },
+    {
+        "user_id": "user_0063",
+        "first_name": "allen",
+        "last_name": "ellis",
+        "username": "allen.ellis60",
+        "role_id": "role_sysadmin",
+        "email": "allen.ellis@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:13Z"
+    },
+    {
+        "user_id": "user_0064",
+        "first_name": "cindy",
+        "last_name": "mercer",
+        "username": "cindy.mercer81",
+        "role_id": "role_trader",
+        "email": "cindy.mercer@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:22:00Z"
+    },
+    {
+        "user_id": "user_0065",
+        "first_name": "renee",
+        "last_name": "elliott",
+        "username": "renee.elliott3",
+        "role_id": "role_fundmgr",
+        "email": "renee.elliott@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:37Z"
+    },
+    {
+        "user_id": "user_0066",
+        "first_name": "omar",
+        "last_name": "martinez",
+        "username": "omar.martinez70",
+        "role_id": "role_sysadmin",
+        "email": "omar.martinez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:41Z"
+    },
+    {
+        "user_id": "user_0067",
+        "first_name": "anthony",
+        "last_name": "good",
+        "username": "anthony.good91",
+        "role_id": "role_finance",
+        "email": "anthony.good@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:20Z"
+    },
+    {
+        "user_id": "user_0068",
+        "first_name": "cameron",
+        "last_name": "scott",
+        "username": "cameron.scott34",
+        "role_id": "role_finance",
+        "email": "cameron.scott@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:15Z"
+    },
+    {
+        "user_id": "user_0069",
+        "first_name": "daniel",
+        "last_name": "vincent",
+        "username": "daniel.vincent84",
+        "role_id": "role_sysadmin",
+        "email": "daniel.vincent@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:53Z"
+    },
+    {
+        "user_id": "user_0070",
+        "first_name": "angel",
+        "last_name": "campbell",
+        "username": "angel.campbell23",
+        "role_id": "role_sysadmin",
+        "email": "angel.campbell@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:56Z"
+    },
+    {
+        "user_id": "user_0071",
+        "first_name": "brandi",
+        "last_name": "martin",
+        "username": "brandi.martin60",
+        "role_id": "role_finance",
+        "email": "brandi.martin@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:46Z"
+    },
+    {
+        "user_id": "user_0072",
+        "first_name": "lori",
+        "last_name": "pope",
+        "username": "lori.pope47",
+        "role_id": "role_sysadmin",
+        "email": "lori.pope@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:44Z"
+    },
+    {
+        "user_id": "user_0073",
+        "first_name": "sharon",
+        "last_name": "oconnor",
+        "username": "sharon.oconnor52",
+        "role_id": "role_finance",
+        "email": "sharon.oconnor@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:26Z"
+    },
+    {
+        "user_id": "user_0074",
+        "first_name": "frank",
+        "last_name": "hernandez",
+        "username": "frank.hernandez5",
+        "role_id": "role_finance",
+        "email": "frank.hernandez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:28Z"
+    },
+    {
+        "user_id": "user_0075",
+        "first_name": "cindy",
+        "last_name": "montgomery",
+        "username": "cindy.montgomery7",
+        "role_id": "role_finance",
+        "email": "cindy.montgomery@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:16Z"
+    },
+    {
+        "user_id": "user_0076",
+        "first_name": "julie",
+        "last_name": "wright",
+        "username": "julie.wright72",
+        "role_id": "role_trader",
+        "email": "julie.wright@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:34Z"
+    },
+    {
+        "user_id": "user_0077",
+        "first_name": "michelle",
+        "last_name": "hernandez",
+        "username": "michelle.hernandez17",
+        "role_id": "role_trader",
+        "email": "michelle.hernandez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:42Z"
+    },
+    {
+        "user_id": "user_0078",
+        "first_name": "bradley",
+        "last_name": "holloway",
+        "username": "bradley.holloway65",
+        "role_id": "role_finance",
+        "email": "bradley.holloway@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:08Z"
+    },
+    {
+        "user_id": "user_0079",
+        "first_name": "donna",
+        "last_name": "bates",
+        "username": "donna.bates13",
+        "role_id": "role_compliance",
+        "email": "donna.bates@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:47Z"
+    },
+    {
+        "user_id": "user_0080",
+        "first_name": "patricia",
+        "last_name": "daniels",
+        "username": "patricia.daniels20",
+        "role_id": "role_trader",
+        "email": "patricia.daniels@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:29Z"
+    },
+    {
+        "user_id": "user_0081",
+        "first_name": "jessica",
+        "last_name": "mcguire",
+        "username": "jessica.mcguire26",
+        "role_id": "role_trader",
+        "email": "jessica.mcguire@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:55Z"
+    },
+    {
+        "user_id": "user_0082",
+        "first_name": "justin",
+        "last_name": "price",
+        "username": "justin.price55",
+        "role_id": "role_sysadmin",
+        "email": "justin.price@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:40Z"
+    },
+    {
+        "user_id": "user_0083",
+        "first_name": "susan",
+        "last_name": "gonzalez",
+        "username": "susan.gonzalez79",
+        "role_id": "role_compliance",
+        "email": "susan.gonzalez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:20Z"
+    },
+    {
+        "user_id": "user_0084",
+        "first_name": "nicholas",
+        "last_name": "martinez",
+        "username": "nicholas.martinez34",
+        "role_id": "role_fundmgr",
+        "email": "nicholas.martinez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:20Z"
+    },
+    {
+        "user_id": "user_0085",
+        "first_name": "heather",
+        "last_name": "wang",
+        "username": "heather.wang69",
+        "role_id": "role_fundmgr",
+        "email": "heather.wang@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:30Z"
+    },
+    {
+        "user_id": "user_0086",
+        "first_name": "elizabeth",
+        "last_name": "palmer",
+        "username": "elizabeth.palmer33",
+        "role_id": "role_fundmgr",
+        "email": "elizabeth.palmer@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:15Z"
+    },
+    {
+        "user_id": "user_0087",
+        "first_name": "cassandra",
+        "last_name": "hardy",
+        "username": "cassandra.hardy75",
+        "role_id": "role_sysadmin",
+        "email": "cassandra.hardy@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:52Z"
+    },
+    {
+        "user_id": "user_0088",
+        "first_name": "alexander",
+        "last_name": "jensen",
+        "username": "alexander.jensen95",
+        "role_id": "role_compliance",
+        "email": "alexander.jensen@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:49Z"
+    },
+    {
+        "user_id": "user_0089",
+        "first_name": "natalie",
+        "last_name": "stewart",
+        "username": "natalie.stewart59",
+        "role_id": "role_sysadmin",
+        "email": "natalie.stewart@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:46Z"
+    },
+    {
+        "user_id": "user_0090",
+        "first_name": "allison",
+        "last_name": "stokes",
+        "username": "allison.stokes49",
+        "role_id": "role_trader",
+        "email": "allison.stokes@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:59Z"
+    },
+    {
+        "user_id": "user_0091",
+        "first_name": "stephanie",
+        "last_name": "smith",
+        "username": "stephanie.smith34",
+        "role_id": "role_trader",
+        "email": "stephanie.smith@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:56Z"
+    },
+    {
+        "user_id": "user_0092",
+        "first_name": "jessica",
+        "last_name": "davenport",
+        "username": "jessica.davenport51",
+        "role_id": "role_finance",
+        "email": "jessica.davenport@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:29Z"
+    },
+    {
+        "user_id": "user_0093",
+        "first_name": "dana",
+        "last_name": "miller",
+        "username": "dana.miller31",
+        "role_id": "role_compliance",
+        "email": "dana.miller@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:29Z"
+    },
+    {
+        "user_id": "user_0094",
+        "first_name": "traci",
+        "last_name": "moore",
+        "username": "traci.moore62",
+        "role_id": "role_finance",
+        "email": "traci.moore@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:23Z"
+    },
+    {
+        "user_id": "user_0095",
+        "first_name": "amanda",
+        "last_name": "hill",
+        "username": "amanda.hill90",
+        "role_id": "role_trader",
+        "email": "amanda.hill@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:18Z"
+    },
+    {
+        "user_id": "user_0096",
+        "first_name": "bryan",
+        "last_name": "wilson",
+        "username": "bryan.wilson97",
+        "role_id": "role_sysadmin",
+        "email": "bryan.wilson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:11Z"
+    },
+    {
+        "user_id": "user_0097",
+        "first_name": "hannah",
+        "last_name": "williams",
+        "username": "hannah.williams49",
+        "role_id": "role_trader",
+        "email": "hannah.williams@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:51Z"
+    },
+    {
+        "user_id": "user_0098",
+        "first_name": "ryan",
+        "last_name": "moore",
+        "username": "ryan.moore95",
+        "role_id": "role_sysadmin",
+        "email": "ryan.moore@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:47Z"
+    },
+    {
+        "user_id": "user_0099",
+        "first_name": "patrick",
+        "last_name": "rogers",
+        "username": "patrick.rogers78",
+        "role_id": "role_finance",
+        "email": "patrick.rogers@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:42Z"
+    },
+    {
+        "user_id": "user_0100",
+        "first_name": "patricia",
+        "last_name": "brown",
+        "username": "patricia.brown2",
+        "role_id": "role_sysadmin",
+        "email": "patricia.brown@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:53Z"
+    },
+    {
+        "user_id": "user_0101",
+        "first_name": "stephanie",
+        "last_name": "james",
+        "username": "stephanie.james5",
+        "role_id": "role_trader",
+        "email": "stephanie.james@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:06Z"
+    },
+    {
+        "user_id": "user_0102",
+        "first_name": "kenneth",
+        "last_name": "mitchell",
+        "username": "kenneth.mitchell70",
+        "role_id": "role_finance",
+        "email": "kenneth.mitchell@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:38Z"
+    },
+    {
+        "user_id": "user_0103",
+        "first_name": "barbara",
+        "last_name": "knapp",
+        "username": "barbara.knapp79",
+        "role_id": "role_fundmgr",
+        "email": "barbara.knapp@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:30Z"
+    },
+    {
+        "user_id": "user_0104",
+        "first_name": "kelly",
+        "last_name": "rodriguez",
+        "username": "kelly.rodriguez67",
+        "role_id": "role_fundmgr",
+        "email": "kelly.rodriguez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:48Z"
+    },
+    {
+        "user_id": "user_0105",
+        "first_name": "amanda",
+        "last_name": "palmer",
+        "username": "amanda.palmer99",
+        "role_id": "role_finance",
+        "email": "amanda.palmer@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:12Z"
+    },
+    {
+        "user_id": "user_0106",
+        "first_name": "john",
+        "last_name": "wolfe",
+        "username": "john.wolfe40",
+        "role_id": "role_finance",
+        "email": "john.wolfe@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:19Z"
+    },
+    {
+        "user_id": "user_0107",
+        "first_name": "nicole",
+        "last_name": "barrett",
+        "username": "nicole.barrett11",
+        "role_id": "role_fundmgr",
+        "email": "nicole.barrett@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:02Z"
+    },
+    {
+        "user_id": "user_0108",
+        "first_name": "kenneth",
+        "last_name": "richards",
+        "username": "kenneth.richards40",
+        "role_id": "role_finance",
+        "email": "kenneth.richards@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:24Z"
+    },
+    {
+        "user_id": "user_0109",
+        "first_name": "teresa",
+        "last_name": "weber",
+        "username": "teresa.weber54",
+        "role_id": "role_sysadmin",
+        "email": "teresa.weber@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:57Z"
+    },
+    {
+        "user_id": "user_0110",
+        "first_name": "dr.",
+        "last_name": "dds",
+        "username": "dr..dds10",
+        "role_id": "role_finance",
+        "email": "dr..dds@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:34Z"
+    },
+    {
+        "user_id": "user_0111",
+        "first_name": "adrienne",
+        "last_name": "tate",
+        "username": "adrienne.tate41",
+        "role_id": "role_sysadmin",
+        "email": "adrienne.tate@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:18Z"
+    },
+    {
+        "user_id": "user_0112",
+        "first_name": "joseph",
+        "last_name": "quinn",
+        "username": "joseph.quinn74",
+        "role_id": "role_finance",
+        "email": "joseph.quinn@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:30Z"
+    },
+    {
+        "user_id": "user_0113",
+        "first_name": "jennifer",
+        "last_name": "jones",
+        "username": "jennifer.jones47",
+        "role_id": "role_compliance",
+        "email": "jennifer.jones@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:45Z"
+    },
+    {
+        "user_id": "user_0114",
+        "first_name": "shannon",
+        "last_name": "griffin",
+        "username": "shannon.griffin73",
+        "role_id": "role_finance",
+        "email": "shannon.griffin@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:15Z"
+    },
+    {
+        "user_id": "user_0115",
+        "first_name": "peter",
+        "last_name": "escobar",
+        "username": "peter.escobar62",
+        "role_id": "role_finance",
+        "email": "peter.escobar@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:51Z"
+    },
+    {
+        "user_id": "user_0116",
+        "first_name": "jocelyn",
+        "last_name": "russo",
+        "username": "jocelyn.russo69",
+        "role_id": "role_finance",
+        "email": "jocelyn.russo@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:58Z"
+    },
+    {
+        "user_id": "user_0117",
+        "first_name": "diane",
+        "last_name": "baxter",
+        "username": "diane.baxter56",
+        "role_id": "role_compliance",
+        "email": "diane.baxter@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:36Z"
+    },
+    {
+        "user_id": "user_0118",
+        "first_name": "keith",
+        "last_name": "riley",
+        "username": "keith.riley45",
+        "role_id": "role_trader",
+        "email": "keith.riley@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:40Z"
+    },
+    {
+        "user_id": "user_0119",
+        "first_name": "gregory",
+        "last_name": "gonzalez",
+        "username": "gregory.gonzalez80",
+        "role_id": "role_finance",
+        "email": "gregory.gonzalez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:05Z"
+    },
+    {
+        "user_id": "user_0120",
+        "first_name": "tyler",
+        "last_name": "jones",
+        "username": "tyler.jones35",
+        "role_id": "role_trader",
+        "email": "tyler.jones@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:51Z"
+    },
+    {
+        "user_id": "user_0121",
+        "first_name": "angela",
+        "last_name": "smith",
+        "username": "angela.smith32",
+        "role_id": "role_sysadmin",
+        "email": "angela.smith@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:33Z"
+    },
+    {
+        "user_id": "user_0122",
+        "first_name": "laura",
+        "last_name": "hernandez",
+        "username": "laura.hernandez62",
+        "role_id": "role_finance",
+        "email": "laura.hernandez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:22:01Z"
+    },
+    {
+        "user_id": "user_0123",
+        "first_name": "briana",
+        "last_name": "dds",
+        "username": "briana.dds7",
+        "role_id": "role_compliance",
+        "email": "briana.dds@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:12Z"
+    },
+    {
+        "user_id": "user_0124",
+        "first_name": "catherine",
+        "last_name": "willis",
+        "username": "catherine.willis35",
+        "role_id": "role_sysadmin",
+        "email": "catherine.willis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:58Z"
+    },
+    {
+        "user_id": "user_0125",
+        "first_name": "vanessa",
+        "last_name": "dawson",
+        "username": "vanessa.dawson17",
+        "role_id": "role_sysadmin",
+        "email": "vanessa.dawson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:13Z"
+    },
+    {
+        "user_id": "user_0126",
+        "first_name": "jessica",
+        "last_name": "cohen",
+        "username": "jessica.cohen90",
+        "role_id": "role_compliance",
+        "email": "jessica.cohen@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:35Z"
+    },
+    {
+        "user_id": "user_0127",
+        "first_name": "alexander",
+        "last_name": "acosta",
+        "username": "alexander.acosta25",
+        "role_id": "role_trader",
+        "email": "alexander.acosta@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:38Z"
+    },
+    {
+        "user_id": "user_0128",
+        "first_name": "terri",
+        "last_name": "alvarez",
+        "username": "terri.alvarez94",
+        "role_id": "role_sysadmin",
+        "email": "terri.alvarez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:12Z"
+    },
+    {
+        "user_id": "user_0129",
+        "first_name": "carrie",
+        "last_name": "braun",
+        "username": "carrie.braun87",
+        "role_id": "role_fundmgr",
+        "email": "carrie.braun@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:44Z"
+    },
+    {
+        "user_id": "user_0130",
+        "first_name": "kara",
+        "last_name": "sanchez",
+        "username": "kara.sanchez48",
+        "role_id": "role_finance",
+        "email": "kara.sanchez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:51Z"
+    },
+    {
+        "user_id": "user_0131",
+        "first_name": "adrian",
+        "last_name": "davenport",
+        "username": "adrian.davenport89",
+        "role_id": "role_finance",
+        "email": "adrian.davenport@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:35Z"
+    },
+    {
+        "user_id": "user_0132",
+        "first_name": "robert",
+        "last_name": "taylor",
+        "username": "robert.taylor77",
+        "role_id": "role_compliance",
+        "email": "robert.taylor@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:45Z"
+    },
+    {
+        "user_id": "user_0133",
+        "first_name": "shelby",
+        "last_name": "jefferson",
+        "username": "shelby.jefferson16",
+        "role_id": "role_fundmgr",
+        "email": "shelby.jefferson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:40Z"
+    },
+    {
+        "user_id": "user_0134",
+        "first_name": "elizabeth",
+        "last_name": "russell",
+        "username": "elizabeth.russell4",
+        "role_id": "role_trader",
+        "email": "elizabeth.russell@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:55Z"
+    },
+    {
+        "user_id": "user_0135",
+        "first_name": "tony",
+        "last_name": "anderson",
+        "username": "tony.anderson43",
+        "role_id": "role_compliance",
+        "email": "tony.anderson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:58Z"
+    },
+    {
+        "user_id": "user_0136",
+        "first_name": "daniel",
+        "last_name": "dudley",
+        "username": "daniel.dudley24",
+        "role_id": "role_trader",
+        "email": "daniel.dudley@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:21Z"
+    },
+    {
+        "user_id": "user_0137",
+        "first_name": "sarah",
+        "last_name": "curry",
+        "username": "sarah.curry17",
+        "role_id": "role_fundmgr",
+        "email": "sarah.curry@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:48Z"
+    },
+    {
+        "user_id": "user_0138",
+        "first_name": "james",
+        "last_name": "davidson",
+        "username": "james.davidson42",
+        "role_id": "role_compliance",
+        "email": "james.davidson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:21Z"
+    },
+    {
+        "user_id": "user_0139",
+        "first_name": "amy",
+        "last_name": "lopez",
+        "username": "amy.lopez58",
+        "role_id": "role_fundmgr",
+        "email": "amy.lopez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:12Z"
+    },
+    {
+        "user_id": "user_0140",
+        "first_name": "david",
+        "last_name": "atkinson",
+        "username": "david.atkinson46",
+        "role_id": "role_trader",
+        "email": "david.atkinson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:23Z"
+    },
+    {
+        "user_id": "user_0141",
+        "first_name": "william",
+        "last_name": "gomez",
+        "username": "william.gomez42",
+        "role_id": "role_compliance",
+        "email": "william.gomez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:00Z"
+    },
+    {
+        "user_id": "user_0142",
+        "first_name": "james",
+        "last_name": "casey",
+        "username": "james.casey93",
+        "role_id": "role_fundmgr",
+        "email": "james.casey@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:38Z"
+    },
+    {
+        "user_id": "user_0143",
+        "first_name": "joseph",
+        "last_name": "lucas",
+        "username": "joseph.lucas6",
+        "role_id": "role_fundmgr",
+        "email": "joseph.lucas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:12Z"
+    },
+    {
+        "user_id": "user_0144",
+        "first_name": "jeffery",
+        "last_name": "ortega",
+        "username": "jeffery.ortega57",
+        "role_id": "role_trader",
+        "email": "jeffery.ortega@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:23Z"
+    },
+    {
+        "user_id": "user_0145",
+        "first_name": "richard",
+        "last_name": "rodriguez",
+        "username": "richard.rodriguez53",
+        "role_id": "role_fundmgr",
+        "email": "richard.rodriguez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:55Z"
+    },
+    {
+        "user_id": "user_0146",
+        "first_name": "donna",
+        "last_name": "dyer",
+        "username": "donna.dyer40",
+        "role_id": "role_compliance",
+        "email": "donna.dyer@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:41Z"
+    },
+    {
+        "user_id": "user_0147",
+        "first_name": "marc",
+        "last_name": "spencer",
+        "username": "marc.spencer16",
+        "role_id": "role_trader",
+        "email": "marc.spencer@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:56Z"
+    },
+    {
+        "user_id": "user_0148",
+        "first_name": "matthew",
+        "last_name": "burke",
+        "username": "matthew.burke20",
+        "role_id": "role_fundmgr",
+        "email": "matthew.burke@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:50Z"
+    },
+    {
+        "user_id": "user_0149",
+        "first_name": "jerry",
+        "last_name": "smith",
+        "username": "jerry.smith31",
+        "role_id": "role_fundmgr",
+        "email": "jerry.smith@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:38Z"
+    },
+    {
+        "user_id": "user_0150",
+        "first_name": "patrick",
+        "last_name": "johnson",
+        "username": "patrick.johnson26",
+        "role_id": "role_fundmgr",
+        "email": "patrick.johnson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:24Z"
+    },
+    {
+        "user_id": "user_0151",
+        "first_name": "david",
+        "last_name": "hall",
+        "username": "david.hall67",
+        "role_id": "role_finance",
+        "email": "david.hall@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:41Z"
+    },
+    {
+        "user_id": "user_0152",
+        "first_name": "frank",
+        "last_name": "terry",
+        "username": "frank.terry56",
+        "role_id": "role_trader",
+        "email": "frank.terry@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:46Z"
+    },
+    {
+        "user_id": "user_0153",
+        "first_name": "john",
+        "last_name": "smith",
+        "username": "john.smith28",
+        "role_id": "role_compliance",
+        "email": "john.smith@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:00Z"
+    },
+    {
+        "user_id": "user_0154",
+        "first_name": "cassandra",
+        "last_name": "farrell",
+        "username": "cassandra.farrell65",
+        "role_id": "role_sysadmin",
+        "email": "cassandra.farrell@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:23Z"
+    },
+    {
+        "user_id": "user_0155",
+        "first_name": "stephanie",
+        "last_name": "wilson",
+        "username": "stephanie.wilson84",
+        "role_id": "role_finance",
+        "email": "stephanie.wilson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:32Z"
+    },
+    {
+        "user_id": "user_0156",
+        "first_name": "teresa",
+        "last_name": "griffin",
+        "username": "teresa.griffin69",
+        "role_id": "role_trader",
+        "email": "teresa.griffin@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:49Z"
+    },
+    {
+        "user_id": "user_0157",
+        "first_name": "kyle",
+        "last_name": "taylor",
+        "username": "kyle.taylor18",
+        "role_id": "role_compliance",
+        "email": "kyle.taylor@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:47Z"
+    },
+    {
+        "user_id": "user_0158",
+        "first_name": "travis",
+        "last_name": "lawson",
+        "username": "travis.lawson21",
+        "role_id": "role_trader",
+        "email": "travis.lawson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:27Z"
+    },
+    {
+        "user_id": "user_0159",
+        "first_name": "jennifer",
+        "last_name": "floyd",
+        "username": "jennifer.floyd21",
+        "role_id": "role_sysadmin",
+        "email": "jennifer.floyd@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:28Z"
+    },
+    {
+        "user_id": "user_0160",
+        "first_name": "paul",
+        "last_name": "moore",
+        "username": "paul.moore37",
+        "role_id": "role_compliance",
+        "email": "paul.moore@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:03Z"
+    },
+    {
+        "user_id": "user_0161",
+        "first_name": "meagan",
+        "last_name": "vargas",
+        "username": "meagan.vargas62",
+        "role_id": "role_sysadmin",
+        "email": "meagan.vargas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:04Z"
+    },
+    {
+        "user_id": "user_0162",
+        "first_name": "chris",
+        "last_name": "williams",
+        "username": "chris.williams20",
+        "role_id": "role_sysadmin",
+        "email": "chris.williams@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:18Z"
+    },
+    {
+        "user_id": "user_0163",
+        "first_name": "bryan",
+        "last_name": "ellis",
+        "username": "bryan.ellis51",
+        "role_id": "role_sysadmin",
+        "email": "bryan.ellis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:13Z"
+    },
+    {
+        "user_id": "user_0164",
+        "first_name": "rachel",
+        "last_name": "wright",
+        "username": "rachel.wright57",
+        "role_id": "role_finance",
+        "email": "rachel.wright@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:31Z"
+    },
+    {
+        "user_id": "user_0165",
+        "first_name": "michael",
+        "last_name": "davis",
+        "username": "michael.davis85",
+        "role_id": "role_trader",
+        "email": "michael.davis@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:42Z"
+    },
+    {
+        "user_id": "user_0166",
+        "first_name": "janet",
+        "last_name": "waller",
+        "username": "janet.waller64",
+        "role_id": "role_sysadmin",
+        "email": "janet.waller@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:09Z"
+    },
+    {
+        "user_id": "user_0167",
+        "first_name": "marc",
+        "last_name": "lane",
+        "username": "marc.lane82",
+        "role_id": "role_trader",
+        "email": "marc.lane@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:39Z"
+    },
+    {
+        "user_id": "user_0168",
+        "first_name": "david",
+        "last_name": "watson",
+        "username": "david.watson81",
+        "role_id": "role_finance",
+        "email": "david.watson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:23Z"
+    },
+    {
+        "user_id": "user_0169",
+        "first_name": "timothy",
+        "last_name": "dunn",
+        "username": "timothy.dunn10",
+        "role_id": "role_compliance",
+        "email": "timothy.dunn@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:44Z"
+    },
+    {
+        "user_id": "user_0170",
+        "first_name": "amy",
+        "last_name": "pacheco",
+        "username": "amy.pacheco25",
+        "role_id": "role_trader",
+        "email": "amy.pacheco@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:39Z"
+    },
+    {
+        "user_id": "user_0171",
+        "first_name": "natalie",
+        "last_name": "foster",
+        "username": "natalie.foster76",
+        "role_id": "role_sysadmin",
+        "email": "natalie.foster@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:45Z"
+    },
+    {
+        "user_id": "user_0172",
+        "first_name": "joseph",
+        "last_name": "sullivan",
+        "username": "joseph.sullivan1",
+        "role_id": "role_compliance",
+        "email": "joseph.sullivan@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:54Z"
+    },
+    {
+        "user_id": "user_0173",
+        "first_name": "rachel",
+        "last_name": "evans",
+        "username": "rachel.evans94",
+        "role_id": "role_finance",
+        "email": "rachel.evans@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:44Z"
+    },
+    {
+        "user_id": "user_0174",
+        "first_name": "alejandro",
+        "last_name": "wallace",
+        "username": "alejandro.wallace43",
+        "role_id": "role_trader",
+        "email": "alejandro.wallace@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:36Z"
+    },
+    {
+        "user_id": "user_0175",
+        "first_name": "lori",
+        "last_name": "kane",
+        "username": "lori.kane84",
+        "role_id": "role_trader",
+        "email": "lori.kane@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:17Z"
+    },
+    {
+        "user_id": "user_0176",
+        "first_name": "stacy",
+        "last_name": "young",
+        "username": "stacy.young73",
+        "role_id": "role_fundmgr",
+        "email": "stacy.young@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:53Z"
+    },
+    {
+        "user_id": "user_0177",
+        "first_name": "martha",
+        "last_name": "collins",
+        "username": "martha.collins31",
+        "role_id": "role_compliance",
+        "email": "martha.collins@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:52Z"
+    },
+    {
+        "user_id": "user_0178",
+        "first_name": "nicole",
+        "last_name": "thomas",
+        "username": "nicole.thomas42",
+        "role_id": "role_fundmgr",
+        "email": "nicole.thomas@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:44Z"
+    },
+    {
+        "user_id": "user_0179",
+        "first_name": "joseph",
+        "last_name": "gomez",
+        "username": "joseph.gomez80",
+        "role_id": "role_compliance",
+        "email": "joseph.gomez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:16Z"
+    },
+    {
+        "user_id": "user_0180",
+        "first_name": "ian",
+        "last_name": "hernandez",
+        "username": "ian.hernandez36",
+        "role_id": "role_trader",
+        "email": "ian.hernandez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:09Z"
+    },
+    {
+        "user_id": "user_0181",
+        "first_name": "melissa",
+        "last_name": "romero",
+        "username": "melissa.romero70",
+        "role_id": "role_trader",
+        "email": "melissa.romero@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:31Z"
+    },
+    {
+        "user_id": "user_0182",
+        "first_name": "joan",
+        "last_name": "cooper",
+        "username": "joan.cooper57",
+        "role_id": "role_compliance",
+        "email": "joan.cooper@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:22:06Z"
+    },
+    {
+        "user_id": "user_0183",
+        "first_name": "christopher",
+        "last_name": "skinner",
+        "username": "christopher.skinner77",
+        "role_id": "role_fundmgr",
+        "email": "christopher.skinner@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:54Z"
+    },
+    {
+        "user_id": "user_0184",
+        "first_name": "renee",
+        "last_name": "carpenter",
+        "username": "renee.carpenter87",
+        "role_id": "role_finance",
+        "email": "renee.carpenter@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:23Z"
+    },
+    {
+        "user_id": "user_0185",
+        "first_name": "joseph",
+        "last_name": "holland",
+        "username": "joseph.holland52",
+        "role_id": "role_compliance",
+        "email": "joseph.holland@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:38Z"
+    },
+    {
+        "user_id": "user_0186",
+        "first_name": "stacy",
+        "last_name": "nelson",
+        "username": "stacy.nelson17",
+        "role_id": "role_compliance",
+        "email": "stacy.nelson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:30Z"
+    },
+    {
+        "user_id": "user_0187",
+        "first_name": "tyrone",
+        "last_name": "greene",
+        "username": "tyrone.greene2",
+        "role_id": "role_sysadmin",
+        "email": "tyrone.greene@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:15Z"
+    },
+    {
+        "user_id": "user_0188",
+        "first_name": "anita",
+        "last_name": "brooks",
+        "username": "anita.brooks48",
+        "role_id": "role_sysadmin",
+        "email": "anita.brooks@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:46Z"
+    },
+    {
+        "user_id": "user_0189",
+        "first_name": "jennifer",
+        "last_name": "johnson",
+        "username": "jennifer.johnson52",
+        "role_id": "role_trader",
+        "email": "jennifer.johnson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:55Z"
+    },
+    {
+        "user_id": "user_0190",
+        "first_name": "ashley",
+        "last_name": "park",
+        "username": "ashley.park78",
+        "role_id": "role_compliance",
+        "email": "ashley.park@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:41Z"
+    },
+    {
+        "user_id": "user_0191",
+        "first_name": "nancy",
+        "last_name": "anderson",
+        "username": "nancy.anderson51",
+        "role_id": "role_sysadmin",
+        "email": "nancy.anderson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:52Z"
+    },
+    {
+        "user_id": "user_0192",
+        "first_name": "cassandra",
+        "last_name": "logan",
+        "username": "cassandra.logan95",
+        "role_id": "role_trader",
+        "email": "cassandra.logan@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:47Z"
+    },
+    {
+        "user_id": "user_0193",
+        "first_name": "chelsea",
+        "last_name": "blackburn",
+        "username": "chelsea.blackburn1",
+        "role_id": "role_trader",
+        "email": "chelsea.blackburn@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:49Z"
+    },
+    {
+        "user_id": "user_0194",
+        "first_name": "becky",
+        "last_name": "lutz",
+        "username": "becky.lutz52",
+        "role_id": "role_fundmgr",
+        "email": "becky.lutz@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:53Z"
+    },
+    {
+        "user_id": "user_0195",
+        "first_name": "anna",
+        "last_name": "hogan",
+        "username": "anna.hogan51",
+        "role_id": "role_fundmgr",
+        "email": "anna.hogan@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:25Z"
+    },
+    {
+        "user_id": "user_0196",
+        "first_name": "jill",
+        "last_name": "porter",
+        "username": "jill.porter5",
+        "role_id": "role_trader",
+        "email": "jill.porter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:07Z"
+    },
+    {
+        "user_id": "user_0197",
+        "first_name": "anthony",
+        "last_name": "jenkins",
+        "username": "anthony.jenkins76",
+        "role_id": "role_finance",
+        "email": "anthony.jenkins@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:30Z"
+    },
+    {
+        "user_id": "user_0198",
+        "first_name": "james",
+        "last_name": "dvm",
+        "username": "james.dvm41",
+        "role_id": "role_fundmgr",
+        "email": "james.dvm@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:17Z"
+    },
+    {
+        "user_id": "user_0199",
+        "first_name": "chelsea",
+        "last_name": "bailey",
+        "username": "chelsea.bailey42",
+        "role_id": "role_sysadmin",
+        "email": "chelsea.bailey@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:38Z"
+    },
+    {
+        "user_id": "user_0200",
+        "first_name": "suzanne",
+        "last_name": "edwards",
+        "username": "suzanne.edwards85",
+        "role_id": "role_fundmgr",
+        "email": "suzanne.edwards@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:28Z"
+    },
+    {
+        "user_id": "user_0201",
+        "first_name": "lindsey",
+        "last_name": "knox",
+        "username": "lindsey.knox11",
+        "role_id": "role_compliance",
+        "email": "lindsey.knox@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:20Z"
+    },
+    {
+        "user_id": "user_0202",
+        "first_name": "tyler",
+        "last_name": "jones",
+        "username": "tyler.jones83",
+        "role_id": "role_fundmgr",
+        "email": "tyler.jones1@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:49Z"
+    },
+    {
+        "user_id": "user_0203",
+        "first_name": "roger",
+        "last_name": "gordon",
+        "username": "roger.gordon89",
+        "role_id": "role_trader",
+        "email": "roger.gordon@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:27Z"
+    },
+    {
+        "user_id": "user_0204",
+        "first_name": "laura",
+        "last_name": "gonzalez",
+        "username": "laura.gonzalez10",
+        "role_id": "role_compliance",
+        "email": "laura.gonzalez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:09Z"
+    },
+    {
+        "user_id": "user_0205",
+        "first_name": "gregory",
+        "last_name": "cox",
+        "username": "gregory.cox40",
+        "role_id": "role_fundmgr",
+        "email": "gregory.cox@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:54Z"
+    },
+    {
+        "user_id": "user_0206",
+        "first_name": "kimberly",
+        "last_name": "murphy",
+        "username": "kimberly.murphy89",
+        "role_id": "role_finance",
+        "email": "kimberly.murphy@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:52Z"
+    },
+    {
+        "user_id": "user_0207",
+        "first_name": "michelle",
+        "last_name": "conrad",
+        "username": "michelle.conrad82",
+        "role_id": "role_finance",
+        "email": "michelle.conrad@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:15Z"
+    },
+    {
+        "user_id": "user_0208",
+        "first_name": "rebecca",
+        "last_name": "thomas",
+        "username": "rebecca.thomas69",
+        "role_id": "role_trader",
+        "email": "rebecca.thomas@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:45Z"
+    },
+    {
+        "user_id": "user_0209",
+        "first_name": "doris",
+        "last_name": "curtis",
+        "username": "doris.curtis41",
+        "role_id": "role_sysadmin",
+        "email": "doris.curtis@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:56Z"
+    },
+    {
+        "user_id": "user_0210",
+        "first_name": "mark",
+        "last_name": "powell",
+        "username": "mark.powell36",
+        "role_id": "role_sysadmin",
+        "email": "mark.powell@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:52Z"
+    },
+    {
+        "user_id": "user_0211",
+        "first_name": "teresa",
+        "last_name": "winters",
+        "username": "teresa.winters52",
+        "role_id": "role_finance",
+        "email": "teresa.winters@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:18Z"
+    },
+    {
+        "user_id": "user_0212",
+        "first_name": "jacqueline",
+        "last_name": "rhodes",
+        "username": "jacqueline.rhodes13",
+        "role_id": "role_trader",
+        "email": "jacqueline.rhodes@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:56Z"
+    },
+    {
+        "user_id": "user_0213",
+        "first_name": "vincent",
+        "last_name": "rodriguez",
+        "username": "vincent.rodriguez3",
+        "role_id": "role_sysadmin",
+        "email": "vincent.rodriguez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:44Z"
+    },
+    {
+        "user_id": "user_0214",
+        "first_name": "martha",
+        "last_name": "sharp",
+        "username": "martha.sharp6",
+        "role_id": "role_compliance",
+        "email": "martha.sharp@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:22:06Z"
+    },
+    {
+        "user_id": "user_0215",
+        "first_name": "melissa",
+        "last_name": "bates",
+        "username": "melissa.bates47",
+        "role_id": "role_sysadmin",
+        "email": "melissa.bates@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:13Z"
+    },
+    {
+        "user_id": "user_0216",
+        "first_name": "james",
+        "last_name": "stephens",
+        "username": "james.stephens80",
+        "role_id": "role_compliance",
+        "email": "james.stephens@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:42Z"
+    },
+    {
+        "user_id": "user_0217",
+        "first_name": "jennifer",
+        "last_name": "wilson",
+        "username": "jennifer.wilson76",
+        "role_id": "role_sysadmin",
+        "email": "jennifer.wilson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:46Z"
+    },
+    {
+        "user_id": "user_0218",
+        "first_name": "mark",
+        "last_name": "jackson",
+        "username": "mark.jackson52",
+        "role_id": "role_compliance",
+        "email": "mark.jackson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:50Z"
+    },
+    {
+        "user_id": "user_0219",
+        "first_name": "gabriel",
+        "last_name": "riley",
+        "username": "gabriel.riley6",
+        "role_id": "role_sysadmin",
+        "email": "gabriel.riley@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:55Z"
+    },
+    {
+        "user_id": "user_0220",
+        "first_name": "christine",
+        "last_name": "anthony",
+        "username": "christine.anthony83",
+        "role_id": "role_trader",
+        "email": "christine.anthony@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:55Z"
+    },
+    {
+        "user_id": "user_0221",
+        "first_name": "patricia",
+        "last_name": "arnold",
+        "username": "patricia.arnold32",
+        "role_id": "role_finance",
+        "email": "patricia.arnold@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:32Z"
+    },
+    {
+        "user_id": "user_0222",
+        "first_name": "robin",
+        "last_name": "jennings",
+        "username": "robin.jennings69",
+        "role_id": "role_fundmgr",
+        "email": "robin.jennings@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:46Z"
+    },
+    {
+        "user_id": "user_0223",
+        "first_name": "brent",
+        "last_name": "freeman",
+        "username": "brent.freeman94",
+        "role_id": "role_fundmgr",
+        "email": "brent.freeman@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:54Z"
+    },
+    {
+        "user_id": "user_0224",
+        "first_name": "stephanie",
+        "last_name": "nelson",
+        "username": "stephanie.nelson79",
+        "role_id": "role_trader",
+        "email": "stephanie.nelson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:39Z"
+    },
+    {
+        "user_id": "user_0225",
+        "first_name": "steve",
+        "last_name": "ramirez",
+        "username": "steve.ramirez38",
+        "role_id": "role_trader",
+        "email": "steve.ramirez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:33Z"
+    },
+    {
+        "user_id": "user_0226",
+        "first_name": "eric",
+        "last_name": "white",
+        "username": "eric.white81",
+        "role_id": "role_fundmgr",
+        "email": "eric.white@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:19Z"
+    },
+    {
+        "user_id": "user_0227",
+        "first_name": "samantha",
+        "last_name": "mendoza",
+        "username": "samantha.mendoza20",
+        "role_id": "role_sysadmin",
+        "email": "samantha.mendoza@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:24Z"
+    },
+    {
+        "user_id": "user_0228",
+        "first_name": "kathleen",
+        "last_name": "hunt",
+        "username": "kathleen.hunt52",
+        "role_id": "role_fundmgr",
+        "email": "kathleen.hunt@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:12Z"
+    },
+    {
+        "user_id": "user_0229",
+        "first_name": "jill",
+        "last_name": "thomas",
+        "username": "jill.thomas97",
+        "role_id": "role_trader",
+        "email": "jill.thomas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:16Z"
+    },
+    {
+        "user_id": "user_0230",
+        "first_name": "samantha",
+        "last_name": "jones",
+        "username": "samantha.jones73",
+        "role_id": "role_compliance",
+        "email": "samantha.jones@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:56Z"
+    },
+    {
+        "user_id": "user_0231",
+        "first_name": "tracy",
+        "last_name": "baxter",
+        "username": "tracy.baxter75",
+        "role_id": "role_fundmgr",
+        "email": "tracy.baxter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:56Z"
+    },
+    {
+        "user_id": "user_0232",
+        "first_name": "tiffany",
+        "last_name": "galloway",
+        "username": "tiffany.galloway27",
+        "role_id": "role_finance",
+        "email": "tiffany.galloway@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:40Z"
+    },
+    {
+        "user_id": "user_0233",
+        "first_name": "donna",
+        "last_name": "higgins",
+        "username": "donna.higgins61",
+        "role_id": "role_fundmgr",
+        "email": "donna.higgins@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:44Z"
+    },
+    {
+        "user_id": "user_0234",
+        "first_name": "stephanie",
+        "last_name": "anderson",
+        "username": "stephanie.anderson10",
+        "role_id": "role_compliance",
+        "email": "stephanie.anderson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:16Z"
+    },
+    {
+        "user_id": "user_0235",
+        "first_name": "sylvia",
+        "last_name": "bradley",
+        "username": "sylvia.bradley24",
+        "role_id": "role_trader",
+        "email": "sylvia.bradley@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:17Z"
+    },
+    {
+        "user_id": "user_0236",
+        "first_name": "heather",
+        "last_name": "bennett",
+        "username": "heather.bennett58",
+        "role_id": "role_sysadmin",
+        "email": "heather.bennett@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:10Z"
+    },
+    {
+        "user_id": "user_0237",
+        "first_name": "kathryn",
+        "last_name": "knight",
+        "username": "kathryn.knight61",
+        "role_id": "role_sysadmin",
+        "email": "kathryn.knight@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:23Z"
+    },
+    {
+        "user_id": "user_0238",
+        "first_name": "felicia",
+        "last_name": "berry",
+        "username": "felicia.berry93",
+        "role_id": "role_sysadmin",
+        "email": "felicia.berry@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:13Z"
+    },
+    {
+        "user_id": "user_0239",
+        "first_name": "john",
+        "last_name": "willis",
+        "username": "john.willis96",
+        "role_id": "role_trader",
+        "email": "john.willis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:18Z"
+    },
+    {
+        "user_id": "user_0240",
+        "first_name": "christopher",
+        "last_name": "novak",
+        "username": "christopher.novak34",
+        "role_id": "role_trader",
+        "email": "christopher.novak@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:34Z"
+    },
+    {
+        "user_id": "user_0241",
+        "first_name": "joshua",
+        "last_name": "vargas",
+        "username": "joshua.vargas50",
+        "role_id": "role_sysadmin",
+        "email": "joshua.vargas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:35Z"
+    },
+    {
+        "user_id": "user_0242",
+        "first_name": "james",
+        "last_name": "morrison",
+        "username": "james.morrison62",
+        "role_id": "role_trader",
+        "email": "james.morrison@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:25Z"
+    },
+    {
+        "user_id": "user_0243",
+        "first_name": "angela",
+        "last_name": "dvm",
+        "username": "angela.dvm95",
+        "role_id": "role_fundmgr",
+        "email": "angela.dvm@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:15Z"
+    },
+    {
+        "user_id": "user_0244",
+        "first_name": "kevin",
+        "last_name": "osborn",
+        "username": "kevin.osborn96",
+        "role_id": "role_finance",
+        "email": "kevin.osborn@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:05Z"
+    },
+    {
+        "user_id": "user_0245",
+        "first_name": "mr.",
+        "last_name": "berry",
+        "username": "mr..berry4",
+        "role_id": "role_fundmgr",
+        "email": "mr..berry@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:26Z"
+    },
+    {
+        "user_id": "user_0246",
+        "first_name": "christopher",
+        "last_name": "holt",
+        "username": "christopher.holt3",
+        "role_id": "role_finance",
+        "email": "christopher.holt@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:29Z"
+    },
+    {
+        "user_id": "user_0247",
+        "first_name": "cynthia",
+        "last_name": "murphy",
+        "username": "cynthia.murphy76",
+        "role_id": "role_fundmgr",
+        "email": "cynthia.murphy@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:53Z"
+    },
+    {
+        "user_id": "user_0248",
+        "first_name": "hailey",
+        "last_name": "richards",
+        "username": "hailey.richards11",
+        "role_id": "role_compliance",
+        "email": "hailey.richards@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:34Z"
+    },
+    {
+        "user_id": "user_0249",
+        "first_name": "curtis",
+        "last_name": "park",
+        "username": "curtis.park70",
+        "role_id": "role_sysadmin",
+        "email": "curtis.park@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:47Z"
+    },
+    {
+        "user_id": "user_0250",
+        "first_name": "paul",
+        "last_name": "lee",
+        "username": "paul.lee41",
+        "role_id": "role_finance",
+        "email": "paul.lee@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:22Z"
+    },
+    {
+        "user_id": "user_0251",
+        "first_name": "travis",
+        "last_name": "berger",
+        "username": "travis.berger20",
+        "role_id": "role_sysadmin",
+        "email": "travis.berger@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:10Z"
+    },
+    {
+        "user_id": "user_0252",
+        "first_name": "angelica",
+        "last_name": "padilla",
+        "username": "angelica.padilla57",
+        "role_id": "role_fundmgr",
+        "email": "angelica.padilla@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:19Z"
+    },
+    {
+        "user_id": "user_0253",
+        "first_name": "kelli",
+        "last_name": "boyer",
+        "username": "kelli.boyer82",
+        "role_id": "role_compliance",
+        "email": "kelli.boyer@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:20Z"
+    },
+    {
+        "user_id": "user_0254",
+        "first_name": "brittany",
+        "last_name": "cole",
+        "username": "brittany.cole79",
+        "role_id": "role_finance",
+        "email": "brittany.cole@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:22Z"
+    },
+    {
+        "user_id": "user_0255",
+        "first_name": "trevor",
+        "last_name": "perez",
+        "username": "trevor.perez5",
+        "role_id": "role_sysadmin",
+        "email": "trevor.perez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:59Z"
+    },
+    {
+        "user_id": "user_0256",
+        "first_name": "amy",
+        "last_name": "pearson",
+        "username": "amy.pearson85",
+        "role_id": "role_sysadmin",
+        "email": "amy.pearson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:55Z"
+    },
+    {
+        "user_id": "user_0257",
+        "first_name": "robert",
+        "last_name": "wright",
+        "username": "robert.wright14",
+        "role_id": "role_sysadmin",
+        "email": "robert.wright@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:01Z"
+    },
+    {
+        "user_id": "user_0258",
+        "first_name": "jessica",
+        "last_name": "johnson",
+        "username": "jessica.johnson88",
+        "role_id": "role_fundmgr",
+        "email": "jessica.johnson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:46Z"
+    },
+    {
+        "user_id": "user_0259",
+        "first_name": "jessica",
+        "last_name": "blair",
+        "username": "jessica.blair38",
+        "role_id": "role_finance",
+        "email": "jessica.blair@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:36Z"
+    },
+    {
+        "user_id": "user_0260",
+        "first_name": "heather",
+        "last_name": "white",
+        "username": "heather.white17",
+        "role_id": "role_fundmgr",
+        "email": "heather.white@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:39Z"
+    },
+    {
+        "user_id": "user_0261",
+        "first_name": "joseph",
+        "last_name": "carter",
+        "username": "joseph.carter3",
+        "role_id": "role_sysadmin",
+        "email": "joseph.carter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:37Z"
+    },
+    {
+        "user_id": "user_0262",
+        "first_name": "megan",
+        "last_name": "woodward",
+        "username": "megan.woodward62",
+        "role_id": "role_sysadmin",
+        "email": "megan.woodward@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:52Z"
+    },
+    {
+        "user_id": "user_0263",
+        "first_name": "david",
+        "last_name": "delgado",
+        "username": "david.delgado65",
+        "role_id": "role_trader",
+        "email": "david.delgado@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:33Z"
+    },
+    {
+        "user_id": "user_0264",
+        "first_name": "laura",
+        "last_name": "mitchell",
+        "username": "laura.mitchell46",
+        "role_id": "role_finance",
+        "email": "laura.mitchell@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:24Z"
+    },
+    {
+        "user_id": "user_0265",
+        "first_name": "debbie",
+        "last_name": "ayers",
+        "username": "debbie.ayers63",
+        "role_id": "role_sysadmin",
+        "email": "debbie.ayers@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:44Z"
+    },
+    {
+        "user_id": "user_0266",
+        "first_name": "danielle",
+        "last_name": "james",
+        "username": "danielle.james53",
+        "role_id": "role_compliance",
+        "email": "danielle.james@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:33Z"
+    },
+    {
+        "user_id": "user_0267",
+        "first_name": "jennifer",
+        "last_name": "kelly",
+        "username": "jennifer.kelly98",
+        "role_id": "role_sysadmin",
+        "email": "jennifer.kelly@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:54Z"
+    },
+    {
+        "user_id": "user_0268",
+        "first_name": "jeremiah",
+        "last_name": "jennings",
+        "username": "jeremiah.jennings14",
+        "role_id": "role_fundmgr",
+        "email": "jeremiah.jennings@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:13Z"
+    },
+    {
+        "user_id": "user_0269",
+        "first_name": "ashley",
+        "last_name": "gilbert",
+        "username": "ashley.gilbert1",
+        "role_id": "role_compliance",
+        "email": "ashley.gilbert@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:33Z"
+    },
+    {
+        "user_id": "user_0270",
+        "first_name": "kimberly",
+        "last_name": "wilson",
+        "username": "kimberly.wilson44",
+        "role_id": "role_trader",
+        "email": "kimberly.wilson1@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:17Z"
+    },
+    {
+        "user_id": "user_0271",
+        "first_name": "bryan",
+        "last_name": "martin",
+        "username": "bryan.martin95",
+        "role_id": "role_finance",
+        "email": "bryan.martin@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:42Z"
+    },
+    {
+        "user_id": "user_0272",
+        "first_name": "melissa",
+        "last_name": "martinez",
+        "username": "melissa.martinez62",
+        "role_id": "role_finance",
+        "email": "melissa.martinez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:43Z"
+    },
+    {
+        "user_id": "user_0273",
+        "first_name": "john",
+        "last_name": "jones",
+        "username": "john.jones15",
+        "role_id": "role_finance",
+        "email": "john.jones@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:58Z"
+    },
+    {
+        "user_id": "user_0274",
+        "first_name": "joseph",
+        "last_name": "vazquez",
+        "username": "joseph.vazquez60",
+        "role_id": "role_sysadmin",
+        "email": "joseph.vazquez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:10Z"
+    },
+    {
+        "user_id": "user_0275",
+        "first_name": "eddie",
+        "last_name": "burgess",
+        "username": "eddie.burgess8",
+        "role_id": "role_trader",
+        "email": "eddie.burgess@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:12Z"
+    },
+    {
+        "user_id": "user_0276",
+        "first_name": "mitchell",
+        "last_name": "moore",
+        "username": "mitchell.moore98",
+        "role_id": "role_sysadmin",
+        "email": "mitchell.moore@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:19Z"
+    },
+    {
+        "user_id": "user_0277",
+        "first_name": "donald",
+        "last_name": "powers",
+        "username": "donald.powers55",
+        "role_id": "role_compliance",
+        "email": "donald.powers@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:57Z"
+    },
+    {
+        "user_id": "user_0278",
+        "first_name": "pamela",
+        "last_name": "cardenas",
+        "username": "pamela.cardenas25",
+        "role_id": "role_compliance",
+        "email": "pamela.cardenas@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:31Z"
+    },
+    {
+        "user_id": "user_0279",
+        "first_name": "anthony",
+        "last_name": "shepard",
+        "username": "anthony.shepard7",
+        "role_id": "role_compliance",
+        "email": "anthony.shepard@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:10Z"
+    },
+    {
+        "user_id": "user_0280",
+        "first_name": "alexandra",
+        "last_name": "peters",
+        "username": "alexandra.peters12",
+        "role_id": "role_compliance",
+        "email": "alexandra.peters@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:31Z"
+    },
+    {
+        "user_id": "user_0281",
+        "first_name": "jason",
+        "last_name": "herrera",
+        "username": "jason.herrera42",
+        "role_id": "role_finance",
+        "email": "jason.herrera@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:38Z"
+    },
+    {
+        "user_id": "user_0282",
+        "first_name": "kendra",
+        "last_name": "ruiz",
+        "username": "kendra.ruiz94",
+        "role_id": "role_sysadmin",
+        "email": "kendra.ruiz@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:04Z"
+    },
+    {
+        "user_id": "user_0283",
+        "first_name": "paula",
+        "last_name": "mccoy",
+        "username": "paula.mccoy42",
+        "role_id": "role_compliance",
+        "email": "paula.mccoy@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:32Z"
+    },
+    {
+        "user_id": "user_0284",
+        "first_name": "daryl",
+        "last_name": "wang",
+        "username": "daryl.wang90",
+        "role_id": "role_sysadmin",
+        "email": "daryl.wang@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:22Z"
+    },
+    {
+        "user_id": "user_0285",
+        "first_name": "joseph",
+        "last_name": "henderson",
+        "username": "joseph.henderson7",
+        "role_id": "role_fundmgr",
+        "email": "joseph.henderson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:01Z"
+    },
+    {
+        "user_id": "user_0286",
+        "first_name": "jocelyn",
+        "last_name": "patel",
+        "username": "jocelyn.patel72",
+        "role_id": "role_fundmgr",
+        "email": "jocelyn.patel@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:04Z"
+    },
+    {
+        "user_id": "user_0287",
+        "first_name": "james",
+        "last_name": "thomas",
+        "username": "james.thomas87",
+        "role_id": "role_sysadmin",
+        "email": "james.thomas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:53Z"
+    },
+    {
+        "user_id": "user_0288",
+        "first_name": "kristin",
+        "last_name": "gonzales",
+        "username": "kristin.gonzales49",
+        "role_id": "role_finance",
+        "email": "kristin.gonzales@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:54Z"
+    },
+    {
+        "user_id": "user_0289",
+        "first_name": "melanie",
+        "last_name": "johnson",
+        "username": "melanie.johnson91",
+        "role_id": "role_finance",
+        "email": "melanie.johnson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:50Z"
+    },
+    {
+        "user_id": "user_0290",
+        "first_name": "eric",
+        "last_name": "mccullough",
+        "username": "eric.mccullough45",
+        "role_id": "role_finance",
+        "email": "eric.mccullough@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:11Z"
+    },
+    {
+        "user_id": "user_0291",
+        "first_name": "elizabeth",
+        "last_name": "ryan",
+        "username": "elizabeth.ryan84",
+        "role_id": "role_finance",
+        "email": "elizabeth.ryan@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:12Z"
+    },
+    {
+        "user_id": "user_0292",
+        "first_name": "david",
+        "last_name": "acosta",
+        "username": "david.acosta58",
+        "role_id": "role_compliance",
+        "email": "david.acosta@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:31Z"
+    },
+    {
+        "user_id": "user_0293",
+        "first_name": "lori",
+        "last_name": "vargas",
+        "username": "lori.vargas19",
+        "role_id": "role_trader",
+        "email": "lori.vargas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:51Z"
+    },
+    {
+        "user_id": "user_0294",
+        "first_name": "angela",
+        "last_name": "anderson",
+        "username": "angela.anderson16",
+        "role_id": "role_sysadmin",
+        "email": "angela.anderson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:14Z"
+    },
+    {
+        "user_id": "user_0295",
+        "first_name": "jason",
+        "last_name": "hicks",
+        "username": "jason.hicks55",
+        "role_id": "role_fundmgr",
+        "email": "jason.hicks@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:26Z"
+    },
+    {
+        "user_id": "user_0296",
+        "first_name": "jeremiah",
+        "last_name": "le",
+        "username": "jeremiah.le70",
+        "role_id": "role_compliance",
+        "email": "jeremiah.le@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:12Z"
+    },
+    {
+        "user_id": "user_0297",
+        "first_name": "daniel",
+        "last_name": "bullock",
+        "username": "daniel.bullock87",
+        "role_id": "role_sysadmin",
+        "email": "daniel.bullock@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:52Z"
+    },
+    {
+        "user_id": "user_0298",
+        "first_name": "rebecca",
+        "last_name": "wood",
+        "username": "rebecca.wood28",
+        "role_id": "role_finance",
+        "email": "rebecca.wood@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:08Z"
+    },
+    {
+        "user_id": "user_0299",
+        "first_name": "julia",
+        "last_name": "jones",
+        "username": "julia.jones79",
+        "role_id": "role_trader",
+        "email": "julia.jones@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:52Z"
+    },
+    {
+        "user_id": "user_0300",
+        "first_name": "jesse",
+        "last_name": "french",
+        "username": "jesse.french1",
+        "role_id": "role_finance",
+        "email": "jesse.french@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:44Z"
+    },
+    {
+        "user_id": "user_0301",
+        "first_name": "savannah",
+        "last_name": "maxwell",
+        "username": "savannah.maxwell20",
+        "role_id": "role_fundmgr",
+        "email": "savannah.maxwell@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:09Z"
+    },
+    {
+        "user_id": "user_0302",
+        "first_name": "anna",
+        "last_name": "massey",
+        "username": "anna.massey40",
+        "role_id": "role_finance",
+        "email": "anna.massey@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:07Z"
+    },
+    {
+        "user_id": "user_0303",
+        "first_name": "tammy",
+        "last_name": "crawford",
+        "username": "tammy.crawford15",
+        "role_id": "role_trader",
+        "email": "tammy.crawford@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:40Z"
+    },
+    {
+        "user_id": "user_0304",
+        "first_name": "george",
+        "last_name": "doyle",
+        "username": "george.doyle69",
+        "role_id": "role_compliance",
+        "email": "george.doyle@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:51Z"
+    },
+    {
+        "user_id": "user_0305",
+        "first_name": "cameron",
+        "last_name": "ramos",
+        "username": "cameron.ramos35",
+        "role_id": "role_fundmgr",
+        "email": "cameron.ramos@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:59Z"
+    },
+    {
+        "user_id": "user_0306",
+        "first_name": "theresa",
+        "last_name": "atkinson",
+        "username": "theresa.atkinson22",
+        "role_id": "role_trader",
+        "email": "theresa.atkinson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:34Z"
+    },
+    {
+        "user_id": "user_0307",
+        "first_name": "anna",
+        "last_name": "willis",
+        "username": "anna.willis4",
+        "role_id": "role_sysadmin",
+        "email": "anna.willis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:19Z"
+    },
+    {
+        "user_id": "user_0308",
+        "first_name": "lauren",
+        "last_name": "wood",
+        "username": "lauren.wood32",
+        "role_id": "role_fundmgr",
+        "email": "lauren.wood@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:19Z"
+    },
+    {
+        "user_id": "user_0309",
+        "first_name": "seth",
+        "last_name": "nelson",
+        "username": "seth.nelson6",
+        "role_id": "role_finance",
+        "email": "seth.nelson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:11Z"
+    },
+    {
+        "user_id": "user_0310",
+        "first_name": "jimmy",
+        "last_name": "duncan",
+        "username": "jimmy.duncan63",
+        "role_id": "role_compliance",
+        "email": "jimmy.duncan@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:45Z"
+    },
+    {
+        "user_id": "user_0311",
+        "first_name": "andre",
+        "last_name": "johnston",
+        "username": "andre.johnston48",
+        "role_id": "role_trader",
+        "email": "andre.johnston@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:46Z"
+    },
+    {
+        "user_id": "user_0312",
+        "first_name": "sarah",
+        "last_name": "zhang",
+        "username": "sarah.zhang7",
+        "role_id": "role_trader",
+        "email": "sarah.zhang@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:19Z"
+    },
+    {
+        "user_id": "user_0313",
+        "first_name": "amanda",
+        "last_name": "boyd",
+        "username": "amanda.boyd22",
+        "role_id": "role_fundmgr",
+        "email": "amanda.boyd@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:21Z"
+    },
+    {
+        "user_id": "user_0314",
+        "first_name": "amy",
+        "last_name": "md",
+        "username": "amy.md21",
+        "role_id": "role_sysadmin",
+        "email": "amy.md@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:09Z"
+    },
+    {
+        "user_id": "user_0315",
+        "first_name": "chad",
+        "last_name": "dds",
+        "username": "chad.dds77",
+        "role_id": "role_sysadmin",
+        "email": "chad.dds@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:49Z"
+    },
+    {
+        "user_id": "user_0316",
+        "first_name": "kristie",
+        "last_name": "miller",
+        "username": "kristie.miller25",
+        "role_id": "role_sysadmin",
+        "email": "kristie.miller@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:59Z"
+    },
+    {
+        "user_id": "user_0317",
+        "first_name": "heather",
+        "last_name": "pitts",
+        "username": "heather.pitts49",
+        "role_id": "role_trader",
+        "email": "heather.pitts@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:00Z"
+    },
+    {
+        "user_id": "user_0318",
+        "first_name": "jerry",
+        "last_name": "hanson",
+        "username": "jerry.hanson85",
+        "role_id": "role_fundmgr",
+        "email": "jerry.hanson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:58Z"
+    },
+    {
+        "user_id": "user_0319",
+        "first_name": "cindy",
+        "last_name": "bradley",
+        "username": "cindy.bradley32",
+        "role_id": "role_compliance",
+        "email": "cindy.bradley@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:22Z"
+    },
+    {
+        "user_id": "user_0320",
+        "first_name": "gerald",
+        "last_name": "wilkerson",
+        "username": "gerald.wilkerson15",
+        "role_id": "role_trader",
+        "email": "gerald.wilkerson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:54Z"
+    },
+    {
+        "user_id": "user_0321",
+        "first_name": "james",
+        "last_name": "parker",
+        "username": "james.parker35",
+        "role_id": "role_sysadmin",
+        "email": "james.parker@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:19Z"
+    },
+    {
+        "user_id": "user_0322",
+        "first_name": "robert",
+        "last_name": "lopez",
+        "username": "robert.lopez42",
+        "role_id": "role_sysadmin",
+        "email": "robert.lopez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:44Z"
+    },
+    {
+        "user_id": "user_0323",
+        "first_name": "ashley",
+        "last_name": "hicks",
+        "username": "ashley.hicks21",
+        "role_id": "role_finance",
+        "email": "ashley.hicks@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:55Z"
+    },
+    {
+        "user_id": "user_0324",
+        "first_name": "tara",
+        "last_name": "randolph",
+        "username": "tara.randolph83",
+        "role_id": "role_sysadmin",
+        "email": "tara.randolph@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:03Z"
+    },
+    {
+        "user_id": "user_0325",
+        "first_name": "wesley",
+        "last_name": "page",
+        "username": "wesley.page6",
+        "role_id": "role_compliance",
+        "email": "wesley.page@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:56Z"
+    },
+    {
+        "user_id": "user_0326",
+        "first_name": "teresa",
+        "last_name": "henderson",
+        "username": "teresa.henderson98",
+        "role_id": "role_compliance",
+        "email": "teresa.henderson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:47Z"
+    },
+    {
+        "user_id": "user_0327",
+        "first_name": "tracy",
+        "last_name": "welch",
+        "username": "tracy.welch15",
+        "role_id": "role_finance",
+        "email": "tracy.welch@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:43Z"
+    },
+    {
+        "user_id": "user_0328",
+        "first_name": "daniel",
+        "last_name": "winters",
+        "username": "daniel.winters41",
+        "role_id": "role_trader",
+        "email": "daniel.winters@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:50Z"
+    },
+    {
+        "user_id": "user_0329",
+        "first_name": "michael",
+        "last_name": "mclean",
+        "username": "michael.mclean70",
+        "role_id": "role_trader",
+        "email": "michael.mclean@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:38Z"
+    },
+    {
+        "user_id": "user_0330",
+        "first_name": "patricia",
+        "last_name": "mcmahon",
+        "username": "patricia.mcmahon54",
+        "role_id": "role_compliance",
+        "email": "patricia.mcmahon@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:40Z"
+    },
+    {
+        "user_id": "user_0331",
+        "first_name": "anna",
+        "last_name": "mcclure",
+        "username": "anna.mcclure88",
+        "role_id": "role_sysadmin",
+        "email": "anna.mcclure@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:28Z"
+    },
+    {
+        "user_id": "user_0332",
+        "first_name": "amy",
+        "last_name": "hardy",
+        "username": "amy.hardy48",
+        "role_id": "role_trader",
+        "email": "amy.hardy@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:20Z"
+    },
+    {
+        "user_id": "user_0333",
+        "first_name": "robert",
+        "last_name": "lewis",
+        "username": "robert.lewis72",
+        "role_id": "role_trader",
+        "email": "robert.lewis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:07Z"
+    },
+    {
+        "user_id": "user_0334",
+        "first_name": "christopher",
+        "last_name": "smith",
+        "username": "christopher.smith34",
+        "role_id": "role_trader",
+        "email": "christopher.smith@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:48Z"
+    },
+    {
+        "user_id": "user_0335",
+        "first_name": "michael",
+        "last_name": "smith",
+        "username": "michael.smith33",
+        "role_id": "role_finance",
+        "email": "michael.smith@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:23Z"
+    },
+    {
+        "user_id": "user_0336",
+        "first_name": "joshua",
+        "last_name": "buchanan",
+        "username": "joshua.buchanan46",
+        "role_id": "role_fundmgr",
+        "email": "joshua.buchanan@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:08Z"
+    },
+    {
+        "user_id": "user_0337",
+        "first_name": "yvonne",
+        "last_name": "goodwin",
+        "username": "yvonne.goodwin82",
+        "role_id": "role_compliance",
+        "email": "yvonne.goodwin@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:56Z"
+    },
+    {
+        "user_id": "user_0338",
+        "first_name": "jessica",
+        "last_name": "thomas",
+        "username": "jessica.thomas88",
+        "role_id": "role_fundmgr",
+        "email": "jessica.thomas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:31Z"
+    },
+    {
+        "user_id": "user_0339",
+        "first_name": "chelsea",
+        "last_name": "payne",
+        "username": "chelsea.payne1",
+        "role_id": "role_trader",
+        "email": "chelsea.payne@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:14Z"
+    },
+    {
+        "user_id": "user_0340",
+        "first_name": "christopher",
+        "last_name": "thompson",
+        "username": "christopher.thompson74",
+        "role_id": "role_compliance",
+        "email": "christopher.thompson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:39Z"
+    },
+    {
+        "user_id": "user_0341",
+        "first_name": "willie",
+        "last_name": "romero",
+        "username": "willie.romero90",
+        "role_id": "role_sysadmin",
+        "email": "willie.romero@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:26Z"
+    },
+    {
+        "user_id": "user_0342",
+        "first_name": "connie",
+        "last_name": "montgomery",
+        "username": "connie.montgomery13",
+        "role_id": "role_finance",
+        "email": "connie.montgomery@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:03Z"
+    },
+    {
+        "user_id": "user_0343",
+        "first_name": "dana",
+        "last_name": "palmer",
+        "username": "dana.palmer7",
+        "role_id": "role_trader",
+        "email": "dana.palmer@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:41Z"
+    },
+    {
+        "user_id": "user_0344",
+        "first_name": "ethan",
+        "last_name": "tucker",
+        "username": "ethan.tucker58",
+        "role_id": "role_sysadmin",
+        "email": "ethan.tucker@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:42Z"
+    },
+    {
+        "user_id": "user_0345",
+        "first_name": "courtney",
+        "last_name": "scott",
+        "username": "courtney.scott53",
+        "role_id": "role_finance",
+        "email": "courtney.scott@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:11Z"
+    },
+    {
+        "user_id": "user_0346",
+        "first_name": "gary",
+        "last_name": "chandler",
+        "username": "gary.chandler97",
+        "role_id": "role_finance",
+        "email": "gary.chandler@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:09Z"
+    },
+    {
+        "user_id": "user_0347",
+        "first_name": "adrian",
+        "last_name": "yang",
+        "username": "adrian.yang62",
+        "role_id": "role_trader",
+        "email": "adrian.yang@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:30Z"
+    },
+    {
+        "user_id": "user_0348",
+        "first_name": "katherine",
+        "last_name": "hurley",
+        "username": "katherine.hurley46",
+        "role_id": "role_finance",
+        "email": "katherine.hurley@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:43Z"
+    },
+    {
+        "user_id": "user_0349",
+        "first_name": "kyle",
+        "last_name": "crosby",
+        "username": "kyle.crosby58",
+        "role_id": "role_trader",
+        "email": "kyle.crosby@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:42Z"
+    },
+    {
+        "user_id": "user_0350",
+        "first_name": "samantha",
+        "last_name": "cook",
+        "username": "samantha.cook32",
+        "role_id": "role_compliance",
+        "email": "samantha.cook@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:41Z"
+    },
+    {
+        "user_id": "user_0351",
+        "first_name": "jamie",
+        "last_name": "jensen",
+        "username": "jamie.jensen7",
+        "role_id": "role_compliance",
+        "email": "jamie.jensen@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:52Z"
+    },
+    {
+        "user_id": "user_0352",
+        "first_name": "charles",
+        "last_name": "herrera",
+        "username": "charles.herrera20",
+        "role_id": "role_fundmgr",
+        "email": "charles.herrera@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:59Z"
+    },
+    {
+        "user_id": "user_0353",
+        "first_name": "christopher",
+        "last_name": "wolfe",
+        "username": "christopher.wolfe91",
+        "role_id": "role_finance",
+        "email": "christopher.wolfe@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:20Z"
+    },
+    {
+        "user_id": "user_0354",
+        "first_name": "wayne",
+        "last_name": "perez",
+        "username": "wayne.perez91",
+        "role_id": "role_finance",
+        "email": "wayne.perez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:46Z"
+    },
+    {
+        "user_id": "user_0355",
+        "first_name": "joseph",
+        "last_name": "wright",
+        "username": "joseph.wright91",
+        "role_id": "role_finance",
+        "email": "joseph.wright@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:57Z"
+    },
+    {
+        "user_id": "user_0356",
+        "first_name": "amy",
+        "last_name": "duke",
+        "username": "amy.duke65",
+        "role_id": "role_finance",
+        "email": "amy.duke@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:56Z"
+    },
+    {
+        "user_id": "user_0357",
+        "first_name": "joseph",
+        "last_name": "bryant",
+        "username": "joseph.bryant18",
+        "role_id": "role_trader",
+        "email": "joseph.bryant@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:57Z"
+    },
+    {
+        "user_id": "user_0358",
+        "first_name": "anthony",
+        "last_name": "guzman",
+        "username": "anthony.guzman84",
+        "role_id": "role_trader",
+        "email": "anthony.guzman@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:47Z"
+    },
+    {
+        "user_id": "user_0359",
+        "first_name": "jose",
+        "last_name": "johnson",
+        "username": "jose.johnson40",
+        "role_id": "role_trader",
+        "email": "jose.johnson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:35Z"
+    },
+    {
+        "user_id": "user_0360",
+        "first_name": "ray",
+        "last_name": "campbell",
+        "username": "ray.campbell74",
+        "role_id": "role_trader",
+        "email": "ray.campbell@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:30Z"
+    },
+    {
+        "user_id": "user_0361",
+        "first_name": "elizabeth",
+        "last_name": "dyer",
+        "username": "elizabeth.dyer30",
+        "role_id": "role_compliance",
+        "email": "elizabeth.dyer@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:08Z"
+    },
+    {
+        "user_id": "user_0362",
+        "first_name": "doris",
+        "last_name": "bates",
+        "username": "doris.bates85",
+        "role_id": "role_sysadmin",
+        "email": "doris.bates@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:41Z"
+    },
+    {
+        "user_id": "user_0363",
+        "first_name": "alejandra",
+        "last_name": "bryant",
+        "username": "alejandra.bryant21",
+        "role_id": "role_trader",
+        "email": "alejandra.bryant@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:26Z"
+    },
+    {
+        "user_id": "user_0364",
+        "first_name": "leslie",
+        "last_name": "doyle",
+        "username": "leslie.doyle66",
+        "role_id": "role_trader",
+        "email": "leslie.doyle@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:24Z"
+    },
+    {
+        "user_id": "user_0365",
+        "first_name": "kelly",
+        "last_name": "hill",
+        "username": "kelly.hill80",
+        "role_id": "role_compliance",
+        "email": "kelly.hill@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:18Z"
+    },
+    {
+        "user_id": "user_0366",
+        "first_name": "sarah",
+        "last_name": "fleming",
+        "username": "sarah.fleming54",
+        "role_id": "role_trader",
+        "email": "sarah.fleming@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:46Z"
+    },
+    {
+        "user_id": "user_0367",
+        "first_name": "tina",
+        "last_name": "smith",
+        "username": "tina.smith4",
+        "role_id": "role_compliance",
+        "email": "tina.smith@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:53Z"
+    },
+    {
+        "user_id": "user_0368",
+        "first_name": "danielle",
+        "last_name": "griffin",
+        "username": "danielle.griffin31",
+        "role_id": "role_trader",
+        "email": "danielle.griffin@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:26Z"
+    },
+    {
+        "user_id": "user_0369",
+        "first_name": "jason",
+        "last_name": "turner",
+        "username": "jason.turner11",
+        "role_id": "role_finance",
+        "email": "jason.turner@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:22:00Z"
+    },
+    {
+        "user_id": "user_0370",
+        "first_name": "james",
+        "last_name": "sellers",
+        "username": "james.sellers94",
+        "role_id": "role_fundmgr",
+        "email": "james.sellers@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:25Z"
+    },
+    {
+        "user_id": "user_0371",
+        "first_name": "doris",
+        "last_name": "jefferson",
+        "username": "doris.jefferson15",
+        "role_id": "role_compliance",
+        "email": "doris.jefferson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:49Z"
+    },
+    {
+        "user_id": "user_0372",
+        "first_name": "sheila",
+        "last_name": "walker",
+        "username": "sheila.walker13",
+        "role_id": "role_trader",
+        "email": "sheila.walker@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:53Z"
+    },
+    {
+        "user_id": "user_0373",
+        "first_name": "connor",
+        "last_name": "steele",
+        "username": "connor.steele14",
+        "role_id": "role_compliance",
+        "email": "connor.steele@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:53Z"
+    },
+    {
+        "user_id": "user_0374",
+        "first_name": "amanda",
+        "last_name": "md",
+        "username": "amanda.md89",
+        "role_id": "role_compliance",
+        "email": "amanda.md@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:44Z"
+    },
+    {
+        "user_id": "user_0375",
+        "first_name": "brandon",
+        "last_name": "thompson",
+        "username": "brandon.thompson69",
+        "role_id": "role_finance",
+        "email": "brandon.thompson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:43Z"
+    },
+    {
+        "user_id": "user_0376",
+        "first_name": "brenda",
+        "last_name": "delgado",
+        "username": "brenda.delgado97",
+        "role_id": "role_sysadmin",
+        "email": "brenda.delgado@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:17Z"
+    },
+    {
+        "user_id": "user_0377",
+        "first_name": "debbie",
+        "last_name": "carpenter",
+        "username": "debbie.carpenter22",
+        "role_id": "role_sysadmin",
+        "email": "debbie.carpenter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:04Z"
+    },
+    {
+        "user_id": "user_0378",
+        "first_name": "robert",
+        "last_name": "schroeder",
+        "username": "robert.schroeder11",
+        "role_id": "role_compliance",
+        "email": "robert.schroeder@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:28Z"
+    },
+    {
+        "user_id": "user_0379",
+        "first_name": "maria",
+        "last_name": "garcia",
+        "username": "maria.garcia82",
+        "role_id": "role_finance",
+        "email": "maria.garcia@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:55Z"
+    },
+    {
+        "user_id": "user_0380",
+        "first_name": "leah",
+        "last_name": "nguyen",
+        "username": "leah.nguyen93",
+        "role_id": "role_fundmgr",
+        "email": "leah.nguyen@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:16Z"
+    },
+    {
+        "user_id": "user_0381",
+        "first_name": "courtney",
+        "last_name": "miller",
+        "username": "courtney.miller85",
+        "role_id": "role_compliance",
+        "email": "courtney.miller@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:20Z"
+    },
+    {
+        "user_id": "user_0382",
+        "first_name": "alyssa",
+        "last_name": "ellis",
+        "username": "alyssa.ellis57",
+        "role_id": "role_compliance",
+        "email": "alyssa.ellis@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:24Z"
+    },
+    {
+        "user_id": "user_0383",
+        "first_name": "jessica",
+        "last_name": "williams",
+        "username": "jessica.williams5",
+        "role_id": "role_fundmgr",
+        "email": "jessica.williams@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:22Z"
+    },
+    {
+        "user_id": "user_0384",
+        "first_name": "monica",
+        "last_name": "travis",
+        "username": "monica.travis6",
+        "role_id": "role_sysadmin",
+        "email": "monica.travis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:25Z"
+    },
+    {
+        "user_id": "user_0385",
+        "first_name": "brooke",
+        "last_name": "david",
+        "username": "brooke.david83",
+        "role_id": "role_compliance",
+        "email": "brooke.david@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:45Z"
+    },
+    {
+        "user_id": "user_0386",
+        "first_name": "charles",
+        "last_name": "hughes",
+        "username": "charles.hughes77",
+        "role_id": "role_trader",
+        "email": "charles.hughes@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:53Z"
+    },
+    {
+        "user_id": "user_0387",
+        "first_name": "paige",
+        "last_name": "reese",
+        "username": "paige.reese8",
+        "role_id": "role_sysadmin",
+        "email": "paige.reese@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:02Z"
+    },
+    {
+        "user_id": "user_0388",
+        "first_name": "victoria",
+        "last_name": "brown",
+        "username": "victoria.brown42",
+        "role_id": "role_sysadmin",
+        "email": "victoria.brown@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:32Z"
+    },
+    {
+        "user_id": "user_0389",
+        "first_name": "sandra",
+        "last_name": "hill",
+        "username": "sandra.hill50",
+        "role_id": "role_finance",
+        "email": "sandra.hill@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:03Z"
+    },
+    {
+        "user_id": "user_0390",
+        "first_name": "mary",
+        "last_name": "garrett",
+        "username": "mary.garrett75",
+        "role_id": "role_trader",
+        "email": "mary.garrett@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:39Z"
+    },
+    {
+        "user_id": "user_0391",
+        "first_name": "robert",
+        "last_name": "hines",
+        "username": "robert.hines38",
+        "role_id": "role_fundmgr",
+        "email": "robert.hines@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:48Z"
+    },
+    {
+        "user_id": "user_0392",
+        "first_name": "jessica",
+        "last_name": "becker",
+        "username": "jessica.becker36",
+        "role_id": "role_sysadmin",
+        "email": "jessica.becker@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:37Z"
+    },
+    {
+        "user_id": "user_0393",
+        "first_name": "mia",
+        "last_name": "peterson",
+        "username": "mia.peterson31",
+        "role_id": "role_finance",
+        "email": "mia.peterson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:02Z"
+    },
+    {
+        "user_id": "user_0394",
+        "first_name": "sara",
+        "last_name": "martinez",
+        "username": "sara.martinez16",
+        "role_id": "role_sysadmin",
+        "email": "sara.martinez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:49Z"
+    },
+    {
+        "user_id": "user_0395",
+        "first_name": "craig",
+        "last_name": "jimenez",
+        "username": "craig.jimenez29",
+        "role_id": "role_sysadmin",
+        "email": "craig.jimenez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:12Z"
+    },
+    {
+        "user_id": "user_0396",
+        "first_name": "nicholas",
+        "last_name": "bond",
+        "username": "nicholas.bond91",
+        "role_id": "role_finance",
+        "email": "nicholas.bond@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:31Z"
+    },
+    {
+        "user_id": "user_0397",
+        "first_name": "luis",
+        "last_name": "best",
+        "username": "luis.best27",
+        "role_id": "role_trader",
+        "email": "luis.best@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:13Z"
+    },
+    {
+        "user_id": "user_0398",
+        "first_name": "leslie",
+        "last_name": "boone",
+        "username": "leslie.boone9",
+        "role_id": "role_compliance",
+        "email": "leslie.boone@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:36Z"
+    },
+    {
+        "user_id": "user_0399",
+        "first_name": "raymond",
+        "last_name": "clarke",
+        "username": "raymond.clarke62",
+        "role_id": "role_fundmgr",
+        "email": "raymond.clarke@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:24Z"
+    },
+    {
+        "user_id": "user_0400",
+        "first_name": "dennis",
+        "last_name": "kelly",
+        "username": "dennis.kelly84",
+        "role_id": "role_finance",
+        "email": "dennis.kelly@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:43Z"
+    },
+    {
+        "user_id": "user_0401",
+        "first_name": "andrea",
+        "last_name": "mcconnell",
+        "username": "andrea.mcconnell85",
+        "role_id": "role_trader",
+        "email": "andrea.mcconnell@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:41Z"
+    },
+    {
+        "user_id": "user_0402",
+        "first_name": "paige",
+        "last_name": "kim",
+        "username": "paige.kim18",
+        "role_id": "role_finance",
+        "email": "paige.kim@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:22:05Z"
+    },
+    {
+        "user_id": "user_0403",
+        "first_name": "timothy",
+        "last_name": "carpenter",
+        "username": "timothy.carpenter5",
+        "role_id": "role_compliance",
+        "email": "timothy.carpenter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:16Z"
+    },
+    {
+        "user_id": "user_0404",
+        "first_name": "ashley",
+        "last_name": "jones",
+        "username": "ashley.jones91",
+        "role_id": "role_fundmgr",
+        "email": "ashley.jones@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:29Z"
+    },
+    {
+        "user_id": "user_0405",
+        "first_name": "melissa",
+        "last_name": "avila",
+        "username": "melissa.avila31",
+        "role_id": "role_sysadmin",
+        "email": "melissa.avila@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:08Z"
+    },
+    {
+        "user_id": "user_0406",
+        "first_name": "angelica",
+        "last_name": "reeves",
+        "username": "angelica.reeves9",
+        "role_id": "role_sysadmin",
+        "email": "angelica.reeves@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:19Z"
+    },
+    {
+        "user_id": "user_0407",
+        "first_name": "tamara",
+        "last_name": "ramirez",
+        "username": "tamara.ramirez72",
+        "role_id": "role_finance",
+        "email": "tamara.ramirez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:33Z"
+    },
+    {
+        "user_id": "user_0408",
+        "first_name": "jonathan",
+        "last_name": "nunez",
+        "username": "jonathan.nunez87",
+        "role_id": "role_trader",
+        "email": "jonathan.nunez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:45Z"
+    },
+    {
+        "user_id": "user_0409",
+        "first_name": "caleb",
+        "last_name": "burns",
+        "username": "caleb.burns27",
+        "role_id": "role_finance",
+        "email": "caleb.burns@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:26Z"
+    },
+    {
+        "user_id": "user_0410",
+        "first_name": "mrs.",
+        "last_name": "dds",
+        "username": "mrs..dds32",
+        "role_id": "role_fundmgr",
+        "email": "mrs..dds@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:41Z"
+    },
+    {
+        "user_id": "user_0411",
+        "first_name": "cynthia",
+        "last_name": "carpenter",
+        "username": "cynthia.carpenter99",
+        "role_id": "role_finance",
+        "email": "cynthia.carpenter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:29Z"
+    },
+    {
+        "user_id": "user_0412",
+        "first_name": "isaiah",
+        "last_name": "christensen",
+        "username": "isaiah.christensen35",
+        "role_id": "role_sysadmin",
+        "email": "isaiah.christensen@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:46Z"
+    },
+    {
+        "user_id": "user_0413",
+        "first_name": "victoria",
+        "last_name": "hunt",
+        "username": "victoria.hunt69",
+        "role_id": "role_fundmgr",
+        "email": "victoria.hunt@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:48Z"
+    },
+    {
+        "user_id": "user_0414",
+        "first_name": "robert",
+        "last_name": "morris",
+        "username": "robert.morris18",
+        "role_id": "role_sysadmin",
+        "email": "robert.morris@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:07Z"
+    },
+    {
+        "user_id": "user_0415",
+        "first_name": "gerald",
+        "last_name": "sutton",
+        "username": "gerald.sutton67",
+        "role_id": "role_fundmgr",
+        "email": "gerald.sutton@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:26Z"
+    },
+    {
+        "user_id": "user_0416",
+        "first_name": "dale",
+        "last_name": "ortiz",
+        "username": "dale.ortiz34",
+        "role_id": "role_trader",
+        "email": "dale.ortiz@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:11Z"
+    },
+    {
+        "user_id": "user_0417",
+        "first_name": "jesus",
+        "last_name": "rangel",
+        "username": "jesus.rangel21",
+        "role_id": "role_compliance",
+        "email": "jesus.rangel@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:39Z"
+    },
+    {
+        "user_id": "user_0418",
+        "first_name": "diane",
+        "last_name": "adams",
+        "username": "diane.adams65",
+        "role_id": "role_sysadmin",
+        "email": "diane.adams@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:49Z"
+    },
+    {
+        "user_id": "user_0419",
+        "first_name": "sarah",
+        "last_name": "bowers",
+        "username": "sarah.bowers19",
+        "role_id": "role_sysadmin",
+        "email": "sarah.bowers@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:48Z"
+    },
+    {
+        "user_id": "user_0420",
+        "first_name": "andrew",
+        "last_name": "sanchez",
+        "username": "andrew.sanchez60",
+        "role_id": "role_trader",
+        "email": "andrew.sanchez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:20Z"
+    },
+    {
+        "user_id": "user_0421",
+        "first_name": "linda",
+        "last_name": "marshall",
+        "username": "linda.marshall15",
+        "role_id": "role_trader",
+        "email": "linda.marshall@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:41Z"
+    },
+    {
+        "user_id": "user_0422",
+        "first_name": "laura",
+        "last_name": "hart",
+        "username": "laura.hart85",
+        "role_id": "role_trader",
+        "email": "laura.hart@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:31Z"
+    },
+    {
+        "user_id": "user_0423",
+        "first_name": "aaron",
+        "last_name": "phillips",
+        "username": "aaron.phillips78",
+        "role_id": "role_sysadmin",
+        "email": "aaron.phillips@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:35Z"
+    },
+    {
+        "user_id": "user_0424",
+        "first_name": "janice",
+        "last_name": "schmitt",
+        "username": "janice.schmitt18",
+        "role_id": "role_compliance",
+        "email": "janice.schmitt@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:05Z"
+    },
+    {
+        "user_id": "user_0425",
+        "first_name": "amanda",
+        "last_name": "rodriguez",
+        "username": "amanda.rodriguez63",
+        "role_id": "role_compliance",
+        "email": "amanda.rodriguez@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:10Z"
+    },
+    {
+        "user_id": "user_0426",
+        "first_name": "adam",
+        "last_name": "west",
+        "username": "adam.west11",
+        "role_id": "role_trader",
+        "email": "adam.west@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:33Z"
+    },
+    {
+        "user_id": "user_0427",
+        "first_name": "nathan",
+        "last_name": "bradford",
+        "username": "nathan.bradford35",
+        "role_id": "role_sysadmin",
+        "email": "nathan.bradford@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:01Z"
+    },
+    {
+        "user_id": "user_0428",
+        "first_name": "joel",
+        "last_name": "mcpherson",
+        "username": "joel.mcpherson87",
+        "role_id": "role_fundmgr",
+        "email": "joel.mcpherson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:59Z"
+    },
+    {
+        "user_id": "user_0429",
+        "first_name": "susan",
+        "last_name": "nguyen",
+        "username": "susan.nguyen68",
+        "role_id": "role_finance",
+        "email": "susan.nguyen@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:57Z"
+    },
+    {
+        "user_id": "user_0430",
+        "first_name": "julie",
+        "last_name": "dvm",
+        "username": "julie.dvm47",
+        "role_id": "role_fundmgr",
+        "email": "julie.dvm@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:28Z"
+    },
+    {
+        "user_id": "user_0431",
+        "first_name": "richard",
+        "last_name": "wilson",
+        "username": "richard.wilson97",
+        "role_id": "role_trader",
+        "email": "richard.wilson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:51Z"
+    },
+    {
+        "user_id": "user_0432",
+        "first_name": "nicole",
+        "last_name": "nelson",
+        "username": "nicole.nelson18",
+        "role_id": "role_compliance",
+        "email": "nicole.nelson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:20Z"
+    },
+    {
+        "user_id": "user_0433",
+        "first_name": "tim",
+        "last_name": "howe",
+        "username": "tim.howe58",
+        "role_id": "role_finance",
+        "email": "tim.howe@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:12Z"
+    },
+    {
+        "user_id": "user_0434",
+        "first_name": "thomas",
+        "last_name": "snyder",
+        "username": "thomas.snyder85",
+        "role_id": "role_finance",
+        "email": "thomas.snyder@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:19:01Z"
+    },
+    {
+        "user_id": "user_0435",
+        "first_name": "nicholas",
+        "last_name": "thomas",
+        "username": "nicholas.thomas58",
+        "role_id": "role_compliance",
+        "email": "nicholas.thomas@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:15Z"
+    },
+    {
+        "user_id": "user_0436",
+        "first_name": "cynthia",
+        "last_name": "md",
+        "username": "cynthia.md54",
+        "role_id": "role_sysadmin",
+        "email": "cynthia.md@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:56Z"
+    },
+    {
+        "user_id": "user_0437",
+        "first_name": "kimberly",
+        "last_name": "lewis",
+        "username": "kimberly.lewis13",
+        "role_id": "role_fundmgr",
+        "email": "kimberly.lewis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:21Z"
+    },
+    {
+        "user_id": "user_0438",
+        "first_name": "jason",
+        "last_name": "carr",
+        "username": "jason.carr99",
+        "role_id": "role_fundmgr",
+        "email": "jason.carr@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:33Z"
+    },
+    {
+        "user_id": "user_0439",
+        "first_name": "kenneth",
+        "last_name": "white",
+        "username": "kenneth.white87",
+        "role_id": "role_trader",
+        "email": "kenneth.white@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:28Z"
+    },
+    {
+        "user_id": "user_0440",
+        "first_name": "shawn",
+        "last_name": "stewart",
+        "username": "shawn.stewart99",
+        "role_id": "role_compliance",
+        "email": "shawn.stewart@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:13Z"
+    },
+    {
+        "user_id": "user_0441",
+        "first_name": "christina",
+        "last_name": "herrera",
+        "username": "christina.herrera55",
+        "role_id": "role_trader",
+        "email": "christina.herrera@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:10Z"
+    },
+    {
+        "user_id": "user_0442",
+        "first_name": "rebecca",
+        "last_name": "kerr",
+        "username": "rebecca.kerr28",
+        "role_id": "role_trader",
+        "email": "rebecca.kerr@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:42Z"
+    },
+    {
+        "user_id": "user_0443",
+        "first_name": "patricia",
+        "last_name": "wilkins",
+        "username": "patricia.wilkins46",
+        "role_id": "role_trader",
+        "email": "patricia.wilkins@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:06Z"
+    },
+    {
+        "user_id": "user_0444",
+        "first_name": "michael",
+        "last_name": "simon",
+        "username": "michael.simon1",
+        "role_id": "role_finance",
+        "email": "michael.simon@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:16Z"
+    },
+    {
+        "user_id": "user_0445",
+        "first_name": "eric",
+        "last_name": "johnson",
+        "username": "eric.johnson39",
+        "role_id": "role_trader",
+        "email": "eric.johnson@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:39Z"
+    },
+    {
+        "user_id": "user_0446",
+        "first_name": "danielle",
+        "last_name": "campbell",
+        "username": "danielle.campbell11",
+        "role_id": "role_compliance",
+        "email": "danielle.campbell@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:14Z"
+    },
+    {
+        "user_id": "user_0447",
+        "first_name": "nicholas",
+        "last_name": "dvm",
+        "username": "nicholas.dvm67",
+        "role_id": "role_sysadmin",
+        "email": "nicholas.dvm@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:27Z"
+    },
+    {
+        "user_id": "user_0448",
+        "first_name": "janice",
+        "last_name": "ramsey",
+        "username": "janice.ramsey31",
+        "role_id": "role_finance",
+        "email": "janice.ramsey@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:39Z"
+    },
+    {
+        "user_id": "user_0449",
+        "first_name": "megan",
+        "last_name": "terry",
+        "username": "megan.terry6",
+        "role_id": "role_compliance",
+        "email": "megan.terry@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:48Z"
+    },
+    {
+        "user_id": "user_0450",
+        "first_name": "kimberly",
+        "last_name": "rogers",
+        "username": "kimberly.rogers63",
+        "role_id": "role_trader",
+        "email": "kimberly.rogers@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:40Z"
+    },
+    {
+        "user_id": "user_0451",
+        "first_name": "john",
+        "last_name": "campos",
+        "username": "john.campos29",
+        "role_id": "role_fundmgr",
+        "email": "john.campos@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:48Z"
+    },
+    {
+        "user_id": "user_0452",
+        "first_name": "kaitlyn",
+        "last_name": "hall",
+        "username": "kaitlyn.hall1",
+        "role_id": "role_finance",
+        "email": "kaitlyn.hall@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:59Z"
+    },
+    {
+        "user_id": "user_0453",
+        "first_name": "melissa",
+        "last_name": "smith",
+        "username": "melissa.smith67",
+        "role_id": "role_compliance",
+        "email": "melissa.smith@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:25Z"
+    },
+    {
+        "user_id": "user_0454",
+        "first_name": "angel",
+        "last_name": "choi",
+        "username": "angel.choi62",
+        "role_id": "role_finance",
+        "email": "angel.choi@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:43Z"
+    },
+    {
+        "user_id": "user_0455",
+        "first_name": "alejandro",
+        "last_name": "morris",
+        "username": "alejandro.morris34",
+        "role_id": "role_trader",
+        "email": "alejandro.morris@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:47Z"
+    },
+    {
+        "user_id": "user_0456",
+        "first_name": "elizabeth",
+        "last_name": "burgess",
+        "username": "elizabeth.burgess98",
+        "role_id": "role_trader",
+        "email": "elizabeth.burgess@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:18Z"
+    },
+    {
+        "user_id": "user_0457",
+        "first_name": "tyler",
+        "last_name": "santana",
+        "username": "tyler.santana43",
+        "role_id": "role_sysadmin",
+        "email": "tyler.santana@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:49Z"
+    },
+    {
+        "user_id": "user_0458",
+        "first_name": "yolanda",
+        "last_name": "madden",
+        "username": "yolanda.madden59",
+        "role_id": "role_compliance",
+        "email": "yolanda.madden@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:49Z"
+    },
+    {
+        "user_id": "user_0459",
+        "first_name": "michael",
+        "last_name": "rich",
+        "username": "michael.rich14",
+        "role_id": "role_trader",
+        "email": "michael.rich@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:08Z"
+    },
+    {
+        "user_id": "user_0460",
+        "first_name": "william",
+        "last_name": "martinez",
+        "username": "william.martinez24",
+        "role_id": "role_finance",
+        "email": "william.martinez@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:53Z"
+    },
+    {
+        "user_id": "user_0461",
+        "first_name": "rachel",
+        "last_name": "gray",
+        "username": "rachel.gray73",
+        "role_id": "role_compliance",
+        "email": "rachel.gray@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:32Z"
+    },
+    {
+        "user_id": "user_0462",
+        "first_name": "patricia",
+        "last_name": "herrera",
+        "username": "patricia.herrera41",
+        "role_id": "role_sysadmin",
+        "email": "patricia.herrera@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:32Z"
+    },
+    {
+        "user_id": "user_0463",
+        "first_name": "sally",
+        "last_name": "porter",
+        "username": "sally.porter47",
+        "role_id": "role_finance",
+        "email": "sally.porter@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:13Z"
+    },
+    {
+        "user_id": "user_0464",
+        "first_name": "audrey",
+        "last_name": "hammond",
+        "username": "audrey.hammond68",
+        "role_id": "role_compliance",
+        "email": "audrey.hammond@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:11Z"
+    },
+    {
+        "user_id": "user_0465",
+        "first_name": "michael",
+        "last_name": "craig",
+        "username": "michael.craig22",
+        "role_id": "role_compliance",
+        "email": "michael.craig@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:10Z"
+    },
+    {
+        "user_id": "user_0466",
+        "first_name": "nicholas",
+        "last_name": "lewis",
+        "username": "nicholas.lewis42",
+        "role_id": "role_finance",
+        "email": "nicholas.lewis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:21Z"
+    },
+    {
+        "user_id": "user_0467",
+        "first_name": "daniel",
+        "last_name": "ward",
+        "username": "daniel.ward17",
+        "role_id": "role_sysadmin",
+        "email": "daniel.ward@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:27Z"
+    },
+    {
+        "user_id": "user_0468",
+        "first_name": "cody",
+        "last_name": "jones",
+        "username": "cody.jones80",
+        "role_id": "role_sysadmin",
+        "email": "cody.jones@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:45Z"
+    },
+    {
+        "user_id": "user_0469",
+        "first_name": "vincent",
+        "last_name": "jones",
+        "username": "vincent.jones77",
+        "role_id": "role_sysadmin",
+        "email": "vincent.jones@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:21:20Z"
+    },
+    {
+        "user_id": "user_0470",
+        "first_name": "rick",
+        "last_name": "alexander",
+        "username": "rick.alexander24",
+        "role_id": "role_fundmgr",
+        "email": "rick.alexander@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:18:04Z"
+    },
+    {
+        "user_id": "user_0471",
+        "first_name": "michael",
+        "last_name": "rosales",
+        "username": "michael.rosales53",
+        "role_id": "role_compliance",
+        "email": "michael.rosales@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:30Z"
+    },
+    {
+        "user_id": "user_0472",
+        "first_name": "matthew",
+        "last_name": "simmons",
+        "username": "matthew.simmons99",
+        "role_id": "role_fundmgr",
+        "email": "matthew.simmons@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:48Z"
+    },
+    {
+        "user_id": "user_0473",
+        "first_name": "sarah",
+        "last_name": "allen",
+        "username": "sarah.allen60",
+        "role_id": "role_sysadmin",
+        "email": "sarah.allen@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:40Z"
+    },
+    {
+        "user_id": "user_0474",
+        "first_name": "barry",
+        "last_name": "turner",
+        "username": "barry.turner21",
+        "role_id": "role_compliance",
+        "email": "barry.turner@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:30Z"
+    },
+    {
+        "user_id": "user_0475",
+        "first_name": "frank",
+        "last_name": "johnson",
+        "username": "frank.johnson52",
+        "role_id": "role_fundmgr",
+        "email": "frank.johnson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:43Z"
+    },
+    {
+        "user_id": "user_0476",
+        "first_name": "michael",
+        "last_name": "mckinney",
+        "username": "michael.mckinney23",
+        "role_id": "role_sysadmin",
+        "email": "michael.mckinney@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:41Z"
+    },
+    {
+        "user_id": "user_0477",
+        "first_name": "george",
+        "last_name": "kerr",
+        "username": "george.kerr47",
+        "role_id": "role_finance",
+        "email": "george.kerr@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:04Z"
+    },
+    {
+        "user_id": "user_0478",
+        "first_name": "thomas",
+        "last_name": "scott",
+        "username": "thomas.scott9",
+        "role_id": "role_compliance",
+        "email": "thomas.scott@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:29Z"
+    },
+    {
+        "user_id": "user_0479",
+        "first_name": "caleb",
+        "last_name": "conley",
+        "username": "caleb.conley16",
+        "role_id": "role_compliance",
+        "email": "caleb.conley@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:01Z"
+    },
+    {
+        "user_id": "user_0480",
+        "first_name": "bryan",
+        "last_name": "grant",
+        "username": "bryan.grant82",
+        "role_id": "role_sysadmin",
+        "email": "bryan.grant@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:18:56Z"
+    },
+    {
+        "user_id": "user_0481",
+        "first_name": "vincent",
+        "last_name": "mullins",
+        "username": "vincent.mullins68",
+        "role_id": "role_compliance",
+        "email": "vincent.mullins@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:05Z"
+    },
+    {
+        "user_id": "user_0482",
+        "first_name": "lisa",
+        "last_name": "davis",
+        "username": "lisa.davis77",
+        "role_id": "role_sysadmin",
+        "email": "lisa.davis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:20Z"
+    },
+    {
+        "user_id": "user_0483",
+        "first_name": "patrick",
+        "last_name": "buchanan",
+        "username": "patrick.buchanan57",
+        "role_id": "role_trader",
+        "email": "patrick.buchanan@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:16Z"
+    },
+    {
+        "user_id": "user_0484",
+        "first_name": "shaun",
+        "last_name": "wong",
+        "username": "shaun.wong72",
+        "role_id": "role_fundmgr",
+        "email": "shaun.wong@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:09Z"
+    },
+    {
+        "user_id": "user_0485",
+        "first_name": "antonio",
+        "last_name": "floyd",
+        "username": "antonio.floyd84",
+        "role_id": "role_fundmgr",
+        "email": "antonio.floyd@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:22:08Z"
+    },
+    {
+        "user_id": "user_0486",
+        "first_name": "richard",
+        "last_name": "smith",
+        "username": "richard.smith44",
+        "role_id": "role_trader",
+        "email": "richard.smith@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:20:47Z"
+    },
+    {
+        "user_id": "user_0487",
+        "first_name": "michele",
+        "last_name": "davis",
+        "username": "michele.davis20",
+        "role_id": "role_sysadmin",
+        "email": "michele.davis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:14Z"
+    },
+    {
+        "user_id": "user_0488",
+        "first_name": "jay",
+        "last_name": "smith",
+        "username": "jay.smith62",
+        "role_id": "role_sysadmin",
+        "email": "jay.smith@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:47Z"
+    },
+    {
+        "user_id": "user_0489",
+        "first_name": "pamela",
+        "last_name": "aguirre",
+        "username": "pamela.aguirre82",
+        "role_id": "role_sysadmin",
+        "email": "pamela.aguirre@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:17:52Z"
+    },
+    {
+        "user_id": "user_0490",
+        "first_name": "dennis",
+        "last_name": "brown",
+        "username": "dennis.brown75",
+        "role_id": "role_finance",
+        "email": "dennis.brown@example.com",
+        "active": false,
+        "created_at": "2025-09-14T21:16:30Z"
+    },
+    {
+        "user_id": "user_0491",
+        "first_name": "tara",
+        "last_name": "patterson",
+        "username": "tara.patterson20",
+        "role_id": "role_compliance",
+        "email": "tara.patterson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:49Z"
+    },
+    {
+        "user_id": "user_0492",
+        "first_name": "mr.",
+        "last_name": "dds",
+        "username": "mr..dds46",
+        "role_id": "role_fundmgr",
+        "email": "mr..dds@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:16:24Z"
+    },
+    {
+        "user_id": "user_0493",
+        "first_name": "herbert",
+        "last_name": "rosales",
+        "username": "herbert.rosales76",
+        "role_id": "role_trader",
+        "email": "herbert.rosales@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:17:41Z"
+    },
+    {
+        "user_id": "user_0494",
+        "first_name": "debra",
+        "last_name": "long",
+        "username": "debra.long27",
+        "role_id": "role_trader",
+        "email": "debra.long@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:09Z"
+    },
+    {
+        "user_id": "user_0495",
+        "first_name": "christopher",
+        "last_name": "wilkinson",
+        "username": "christopher.wilkinson96",
+        "role_id": "role_sysadmin",
+        "email": "christopher.wilkinson@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:56Z"
+    },
+    {
+        "user_id": "user_0496",
+        "first_name": "kathryn",
+        "last_name": "grant",
+        "username": "kathryn.grant69",
+        "role_id": "role_sysadmin",
+        "email": "kathryn.grant@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:19:59Z"
+    },
+    {
+        "user_id": "user_0497",
+        "first_name": "jesse",
+        "last_name": "brown",
+        "username": "jesse.brown40",
+        "role_id": "role_sysadmin",
+        "email": "jesse.brown@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:16Z"
+    },
+    {
+        "user_id": "user_0498",
+        "first_name": "lucas",
+        "last_name": "oliver",
+        "username": "lucas.oliver13",
+        "role_id": "role_finance",
+        "email": "lucas.oliver@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:05Z"
+    },
+    {
+        "user_id": "user_0499",
+        "first_name": "patrick",
+        "last_name": "md",
+        "username": "patrick.md75",
+        "role_id": "role_fundmgr",
+        "email": "patrick.md@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:21:36Z"
+    },
+    {
+        "user_id": "user_0500",
+        "first_name": "norman",
+        "last_name": "francis",
+        "username": "norman.francis43",
+        "role_id": "role_compliance",
+        "email": "norman.francis@example.com",
+        "active": true,
+        "created_at": "2025-09-14T21:20:45Z"
+    }
+]
